@@ -1,0 +1,1001 @@
+Order ID,Order Date,Ship Date,Customer ID,Customer Name,Segment,Region,State,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit,Ship Mode,Month,Year
+ORD-1001,2022-07-29,2022-08-04,CUST-858,William Taylor,Home Office,East,Illinois,Office Supplies,Paper,Paper,69.52,5,0.07,5.42,Same Day,July,2022
+ORD-1002,2023-02-12,2023-02-18,CUST-765,Julie Medina,Home Office,South,Texas,Furniture,Chairs,Chair,205.52,4,0.15,11.37,Same Day,February,2023
+ORD-1003,2024-05-15,2024-05-18,CUST-384,John White,Consumer,West,New York,Office Supplies,Binders,Binder,1622.67,1,0.23,132.95,First Class,May,2024
+ORD-1004,2024-07-29,2024-08-03,CUST-227,Timothy Massey,Corporate,East,Illinois,Furniture,Furnishings,Sofa,211.5,6,0.18,44.72,Standard Class,July,2024
+ORD-1005,2023-08-16,2023-08-17,CUST-975,Wanda Rogers,Consumer,East,Florida,Office Supplies,Binders,Binder,1163.16,2,0.01,111.17,Standard Class,August,2023
+ORD-1006,2022-05-27,2022-06-01,CUST-750,Frank Lopez,Consumer,West,Texas,Technology,Machines,Printer,342.06,6,0.06,35.37,Same Day,May,2022
+ORD-1007,2022-04-25,2022-04-27,CUST-941,Christy Edwards,Consumer,Central,Florida,Technology,Machines,Printer,1979.26,9,0.07,227.33,Standard Class,April,2022
+ORD-1008,2024-10-19,2024-10-23,CUST-758,Taylor Morales,Corporate,West,New York,Furniture,Tables,Table,1828.01,10,0.26,206.45,Second Class,October,2024
+ORD-1009,2023-03-26,2023-03-28,CUST-621,Kimberly Tran,Corporate,East,California,Furniture,Bookcases,Bookcase,1499.09,7,0.27,194.7,First Class,March,2023
+ORD-1010,2024-08-16,2024-08-21,CUST-357,Nathaniel Willis,Home Office,East,Maharashtra,Furniture,Tables,Table,1588.32,7,0.18,201.64,First Class,August,2024
+ORD-1011,2024-07-18,2024-07-19,CUST-839,Christopher Villa,Home Office,Central,Illinois,Office Supplies,Binders,Binder,1541.83,6,0.03,211.16,Second Class,July,2024
+ORD-1012,2023-02-12,2023-02-14,CUST-482,Kevin Porter,Consumer,East,Illinois,Office Supplies,Paper,Paper,1743.63,5,0.25,264.22,Standard Class,February,2023
+ORD-1013,2023-09-22,2023-09-24,CUST-159,Deborah Navarro,Consumer,East,California,Technology,Machines,Laptop,241.5,6,0.26,52.24,Same Day,September,2023
+ORD-1014,2024-12-16,2024-12-23,CUST-721,Shannon Pratt,Corporate,West,Illinois,Furniture,Tables,Table,274.22,8,0.28,22.77,Second Class,December,2024
+ORD-1015,2022-09-05,2022-09-07,CUST-330,Kristopher Lopez,Consumer,Central,California,Office Supplies,Binders,Binder,810.0,6,0.13,124.35,Second Class,September,2022
+ORD-1016,2023-11-08,2023-11-09,CUST-626,Tammy Reynolds,Consumer,Central,Maharashtra,Office Supplies,Art,Pen,34.24,1,0.07,7.91,Same Day,November,2023
+ORD-1017,2024-08-26,2024-09-02,CUST-516,Bobby Henry Jr.,Consumer,East,California,Furniture,Tables,Table,1452.24,10,0.17,143.19,Same Day,August,2024
+ORD-1018,2022-07-21,2022-07-22,CUST-512,Alexis Martinez,Home Office,Central,California,Technology,Accessories,Monitor,833.98,1,0.2,205.85,Second Class,July,2022
+ORD-1019,2023-05-27,2023-06-03,CUST-177,Mackenzie Perez,Corporate,East,California,Furniture,Tables,Table,1081.85,3,0.13,114.36,First Class,May,2023
+ORD-1020,2022-05-01,2022-05-03,CUST-488,Pam Wallace,Consumer,South,New York,Furniture,Tables,Table,349.3,8,0.14,77.87,Same Day,May,2022
+ORD-1021,2023-01-24,2023-01-27,CUST-322,Danny Fields Jr.,Consumer,East,Maharashtra,Technology,Accessories,Monitor,1399.25,9,0.2,206.16,Standard Class,January,2023
+ORD-1022,2022-04-27,2022-05-02,CUST-182,Monique Saunders,Consumer,East,Illinois,Furniture,Chairs,Chair,1176.67,9,0.28,183.83,First Class,April,2022
+ORD-1023,2022-06-17,2022-06-21,CUST-773,Dustin Wilkins,Home Office,Central,New York,Office Supplies,Art,Pen,819.48,10,0.07,138.41,Second Class,June,2022
+ORD-1024,2024-07-25,2024-07-28,CUST-869,Matthew Lee,Consumer,East,Florida,Office Supplies,Binders,Binder,492.6,7,0.04,88.22,First Class,July,2024
+ORD-1025,2023-05-16,2023-05-19,CUST-391,Cindy Villegas,Consumer,South,Illinois,Furniture,Tables,Table,1021.65,3,0.28,231.07,Standard Class,May,2023
+ORD-1026,2022-10-03,2022-10-06,CUST-218,Kimberly Thompson,Consumer,West,New York,Office Supplies,Paper,Paper,1342.37,9,0.09,245.22,Standard Class,October,2022
+ORD-1027,2024-11-01,2024-11-05,CUST-357,Autumn Esparza,Consumer,East,Maharashtra,Office Supplies,Art,Pen,1440.87,4,0.21,317.83,Same Day,November,2024
+ORD-1028,2024-06-23,2024-06-28,CUST-822,Cynthia Ortiz,Corporate,East,California,Technology,Machines,Laptop,27.02,3,0.19,2.77,First Class,June,2024
+ORD-1029,2022-09-19,2022-09-20,CUST-415,Claire Jones,Corporate,East,New York,Office Supplies,Art,Pen,1100.27,6,0.17,87.6,Second Class,September,2022
+ORD-1030,2024-04-12,2024-04-17,CUST-867,Danielle Mccarthy,Consumer,West,Texas,Office Supplies,Art,Pen,1340.53,6,0.23,304.07,Second Class,April,2024
+ORD-1031,2023-05-24,2023-05-27,CUST-263,Christopher Bowen,Home Office,East,Florida,Technology,Machines,Laptop,375.13,6,0.23,49.65,First Class,May,2023
+ORD-1032,2023-04-12,2023-04-14,CUST-124,John Thomas,Home Office,West,Florida,Technology,Phones,Phone,415.15,8,0.1,88.89,Standard Class,April,2023
+ORD-1033,2025-01-03,2025-01-06,CUST-128,David Walker,Consumer,Central,Texas,Technology,Machines,Laptop,1934.44,5,0.11,293.8,Standard Class,January,2025
+ORD-1034,2024-11-13,2024-11-14,CUST-494,Jacqueline Reid,Home Office,West,New York,Furniture,Chairs,Chair,1201.21,6,0.22,135.42,First Class,November,2024
+ORD-1035,2023-02-08,2023-02-11,CUST-541,Makayla Snow,Consumer,Central,Illinois,Office Supplies,Storage,Storage,23.35,9,0.21,5.56,Standard Class,February,2023
+ORD-1036,2023-10-31,2023-11-04,CUST-813,Hayden Farmer,Corporate,West,Texas,Office Supplies,Paper,Paper,1445.11,5,0.15,265.0,Same Day,October,2023
+ORD-1037,2025-01-27,2025-02-03,CUST-100,Anthony Singleton,Corporate,Central,Texas,Office Supplies,Storage,Storage,1361.09,3,0.18,149.98,Same Day,January,2025
+ORD-1038,2022-12-14,2022-12-20,CUST-186,Paul Warren,Corporate,Central,California,Office Supplies,Binders,Binder,940.68,8,0.2,143.2,Second Class,December,2022
+ORD-1039,2024-08-31,2024-09-05,CUST-970,William Austin,Consumer,South,Florida,Office Supplies,Binders,Binder,464.79,4,0.04,27.54,Second Class,August,2024
+ORD-1040,2022-08-07,2022-08-14,CUST-535,Christopher Oconnor,Consumer,West,Maharashtra,Office Supplies,Storage,Storage,998.87,4,0.04,187.31,Same Day,August,2022
+ORD-1041,2024-12-23,2024-12-28,CUST-709,Patrick Davidson,Corporate,South,Illinois,Furniture,Tables,Table,1836.59,2,0.14,386.2,Same Day,December,2024
+ORD-1042,2023-07-22,2023-07-29,CUST-896,Shawn Lucas,Home Office,South,Maharashtra,Office Supplies,Storage,Storage,1796.47,8,0.14,359.93,Second Class,July,2023
+ORD-1043,2025-01-11,2025-01-12,CUST-241,Cody Garcia,Consumer,West,Florida,Technology,Accessories,Monitor,173.42,5,0.07,20.32,Second Class,January,2025
+ORD-1044,2022-05-08,2022-05-10,CUST-952,Patrick Garza,Corporate,South,Illinois,Office Supplies,Art,Pen,147.17,7,0.1,21.07,First Class,May,2022
+ORD-1045,2024-05-08,2024-05-13,CUST-865,Denise Wells,Home Office,West,Florida,Office Supplies,Storage,Storage,964.42,6,0.09,123.44,Second Class,May,2024
+ORD-1046,2024-04-08,2024-04-14,CUST-269,Brent White,Corporate,West,Illinois,Technology,Accessories,Monitor,981.57,7,0.1,182.4,First Class,April,2024
+ORD-1047,2022-04-13,2022-04-16,CUST-488,Jacqueline Meyer,Corporate,West,Florida,Technology,Machines,Laptop,186.22,7,0.04,26.51,Standard Class,April,2022
+ORD-1048,2022-02-09,2022-02-15,CUST-652,Brandy Anderson,Consumer,Central,Texas,Technology,Accessories,Monitor,570.95,7,0.08,37.9,First Class,February,2022
+ORD-1049,2022-11-09,2022-11-11,CUST-229,Ashley Harper,Corporate,East,Illinois,Office Supplies,Paper,Paper,1513.38,4,0.06,81.84,Second Class,November,2022
+ORD-1050,2022-08-23,2022-08-30,CUST-938,Russell Nixon,Consumer,Central,California,Technology,Machines,Printer,1538.46,3,0.18,373.46,First Class,August,2022
+ORD-1051,2023-05-13,2023-05-14,CUST-813,Justin Brown,Corporate,East,Illinois,Technology,Accessories,Monitor,805.38,4,0.02,151.51,First Class,May,2023
+ORD-1052,2024-05-10,2024-05-17,CUST-601,Stephanie Watson,Consumer,South,New York,Technology,Accessories,Monitor,1329.81,2,0.15,157.25,Same Day,May,2024
+ORD-1053,2025-01-07,2025-01-14,CUST-595,Joshua Shelton,Corporate,South,Maharashtra,Office Supplies,Art,Pen,882.26,9,0.29,91.77,Standard Class,January,2025
+ORD-1054,2024-08-09,2024-08-14,CUST-724,Kelly Rivera,Home Office,South,New York,Technology,Phones,Phone,1664.85,2,0.08,233.35,First Class,August,2024
+ORD-1055,2023-07-27,2023-08-01,CUST-818,Kathleen Gibbs,Corporate,East,Illinois,Technology,Machines,Printer,380.04,4,0.11,38.64,Second Class,July,2023
+ORD-1056,2024-09-02,2024-09-08,CUST-828,Patricia Bailey,Corporate,South,California,Furniture,Tables,Table,1445.75,8,0.17,141.78,First Class,September,2024
+ORD-1057,2024-08-27,2024-09-01,CUST-643,Laurie Ferrell,Corporate,South,Maharashtra,Technology,Phones,Phone,820.71,4,0.09,136.49,Standard Class,August,2024
+ORD-1058,2023-10-09,2023-10-10,CUST-860,Leslie Miller,Home Office,West,Texas,Technology,Accessories,Monitor,556.41,5,0.07,108.09,Second Class,October,2023
+ORD-1059,2023-08-03,2023-08-04,CUST-952,Norman Jackson,Consumer,Central,Texas,Office Supplies,Storage,Storage,567.47,10,0.29,87.92,Standard Class,August,2023
+ORD-1060,2022-04-22,2022-04-27,CUST-399,Samantha Adams,Home Office,West,Maharashtra,Furniture,Bookcases,Bookcase,48.01,9,0.04,2.84,Same Day,April,2022
+ORD-1061,2022-04-16,2022-04-19,CUST-982,Matthew Blanchard,Corporate,East,California,Furniture,Chairs,Chair,1156.65,8,0.14,136.65,Same Day,April,2022
+ORD-1062,2023-09-15,2023-09-16,CUST-354,Carrie Aguilar,Consumer,South,Illinois,Technology,Machines,Laptop,1162.5,1,0.05,246.72,Second Class,September,2023
+ORD-1063,2024-05-28,2024-05-31,CUST-682,Christopher Bishop,Home Office,East,Illinois,Office Supplies,Storage,Storage,912.02,8,0.09,152.95,First Class,May,2024
+ORD-1064,2022-06-03,2022-06-05,CUST-102,Leslie Ryan,Corporate,South,Maharashtra,Furniture,Tables,Table,544.0,2,0.05,46.11,Same Day,June,2022
+ORD-1065,2023-04-24,2023-04-27,CUST-906,Michelle Woodard,Home Office,West,Florida,Technology,Machines,Laptop,478.32,5,0.21,67.35,First Class,April,2023
+ORD-1066,2022-12-06,2022-12-13,CUST-414,Teresa Williams,Home Office,Central,Florida,Office Supplies,Art,Pen,1302.32,5,0.25,83.72,First Class,December,2022
+ORD-1067,2022-06-14,2022-06-19,CUST-140,Edward Moore,Corporate,Central,Illinois,Technology,Machines,Printer,1405.47,5,0.15,209.08,Standard Class,June,2022
+ORD-1068,2023-07-06,2023-07-11,CUST-141,Gabrielle Carter,Consumer,South,Illinois,Furniture,Chairs,Chair,473.27,10,0.18,25.63,Same Day,July,2023
+ORD-1069,2022-07-06,2022-07-10,CUST-456,Amanda Greer,Corporate,Central,New York,Technology,Phones,Phone,1993.95,7,0.19,295.79,First Class,July,2022
+ORD-1070,2025-01-31,2025-02-01,CUST-565,Todd Barker,Consumer,Central,New York,Furniture,Bookcases,Bookcase,835.06,8,0.09,199.61,Standard Class,January,2025
+ORD-1071,2024-04-26,2024-04-27,CUST-292,Gregory West,Home Office,Central,Illinois,Furniture,Furnishings,Sofa,1732.52,1,0.2,274.64,Same Day,April,2024
+ORD-1072,2023-08-13,2023-08-17,CUST-815,Lisa Rangel,Corporate,East,California,Office Supplies,Storage,Storage,1524.78,4,0.08,116.19,Second Class,August,2023
+ORD-1073,2022-08-21,2022-08-25,CUST-220,John Allen,Home Office,West,Florida,Office Supplies,Art,Pen,635.29,1,0.17,43.61,Standard Class,August,2022
+ORD-1074,2025-02-02,2025-02-04,CUST-492,John Nicholson,Consumer,West,California,Office Supplies,Binders,Binder,842.67,8,0.29,83.21,Standard Class,February,2025
+ORD-1075,2023-09-04,2023-09-11,CUST-701,Patrick Marsh PhD,Home Office,South,Texas,Technology,Machines,Printer,1869.81,9,0.08,94.45,Same Day,September,2023
+ORD-1076,2023-10-22,2023-10-29,CUST-293,Laura Diaz,Home Office,West,Illinois,Office Supplies,Storage,Storage,703.35,9,0.23,88.23,Same Day,October,2023
+ORD-1077,2024-03-01,2024-03-07,CUST-911,Thomas Dean,Home Office,West,Florida,Furniture,Furnishings,Sofa,106.42,8,0.21,22.59,First Class,March,2024
+ORD-1078,2022-02-01,2022-02-07,CUST-247,Christine White,Corporate,West,California,Furniture,Bookcases,Bookcase,1742.01,8,0.03,404.3,Same Day,February,2022
+ORD-1079,2024-12-28,2025-01-01,CUST-424,Elizabeth Roman,Home Office,South,Illinois,Technology,Machines,Printer,1254.05,7,0.19,276.33,First Class,December,2024
+ORD-1080,2024-06-07,2024-06-08,CUST-878,Michael Mason,Home Office,East,Florida,Office Supplies,Paper,Paper,484.85,5,0.3,96.66,Second Class,June,2024
+ORD-1081,2024-01-05,2024-01-08,CUST-541,Maria Lee,Consumer,West,Illinois,Office Supplies,Binders,Binder,1808.78,1,0.1,110.74,Same Day,January,2024
+ORD-1082,2023-05-09,2023-05-13,CUST-697,Walter West,Consumer,West,Florida,Office Supplies,Art,Pen,356.57,2,0.18,45.11,Standard Class,May,2023
+ORD-1083,2022-11-20,2022-11-21,CUST-552,Amanda Fischer MD,Corporate,Central,Maharashtra,Technology,Machines,Printer,1340.34,8,0.27,248.66,Same Day,November,2022
+ORD-1084,2024-09-16,2024-09-17,CUST-342,Ryan Shaw,Corporate,Central,Illinois,Office Supplies,Binders,Binder,924.53,5,0.06,117.36,Standard Class,September,2024
+ORD-1085,2022-04-11,2022-04-16,CUST-863,Steven Patterson,Corporate,Central,Texas,Office Supplies,Binders,Binder,63.44,7,0.08,10.35,Standard Class,April,2022
+ORD-1086,2022-03-22,2022-03-25,CUST-907,Patty Martin,Corporate,East,Illinois,Furniture,Tables,Table,1249.36,3,0.19,288.2,Standard Class,March,2022
+ORD-1087,2023-02-16,2023-02-18,CUST-905,Paul Bailey,Home Office,Central,Illinois,Office Supplies,Art,Pen,198.46,5,0.1,26.42,Standard Class,February,2023
+ORD-1088,2023-11-25,2023-12-02,CUST-217,Bethany Gonzalez,Corporate,East,Texas,Furniture,Bookcases,Bookcase,1829.82,8,0.29,199.5,Second Class,November,2023
+ORD-1089,2022-01-29,2022-02-01,CUST-649,Mr. Seth Peck,Consumer,South,New York,Office Supplies,Storage,Storage,1935.19,9,0.11,402.78,Standard Class,January,2022
+ORD-1090,2022-02-21,2022-02-26,CUST-674,Angela Rice,Corporate,West,Maharashtra,Office Supplies,Storage,Storage,1648.39,6,0.03,159.51,First Class,February,2022
+ORD-1091,2022-04-03,2022-04-04,CUST-411,William Harrison,Corporate,East,California,Office Supplies,Storage,Storage,1820.59,5,0.19,133.51,Second Class,April,2022
+ORD-1092,2025-01-11,2025-01-15,CUST-701,Sherri Terry,Home Office,West,Florida,Office Supplies,Art,Pen,789.52,6,0.2,156.82,First Class,January,2025
+ORD-1093,2024-06-27,2024-07-01,CUST-341,Alexander Jimenez,Corporate,East,Maharashtra,Technology,Accessories,Monitor,1879.33,5,0.01,233.24,Standard Class,June,2024
+ORD-1094,2024-07-20,2024-07-21,CUST-778,Robert Duffy,Consumer,East,California,Office Supplies,Binders,Binder,139.89,5,0.06,10.41,Standard Class,July,2024
+ORD-1095,2023-03-01,2023-03-06,CUST-321,Julian Vance,Consumer,Central,Texas,Furniture,Tables,Table,1578.22,4,0.02,320.43,First Class,March,2023
+ORD-1096,2022-02-22,2022-02-24,CUST-115,Claudia Burton,Corporate,West,Illinois,Technology,Phones,Phone,1975.3,9,0.08,167.7,Standard Class,February,2022
+ORD-1097,2022-05-11,2022-05-15,CUST-559,Rebecca Wall,Corporate,East,Florida,Furniture,Tables,Table,545.43,3,0.22,84.66,Second Class,May,2022
+ORD-1098,2022-03-05,2022-03-06,CUST-590,Erik Hammond,Corporate,South,Maharashtra,Office Supplies,Paper,Paper,1459.94,9,0.09,260.84,First Class,March,2022
+ORD-1099,2022-09-16,2022-09-19,CUST-739,Eric Smith,Home Office,Central,Florida,Technology,Accessories,Monitor,165.51,2,0.1,13.19,Standard Class,September,2022
+ORD-1100,2025-02-03,2025-02-09,CUST-986,Alison Booker,Consumer,South,Florida,Technology,Accessories,Monitor,216.37,2,0.26,38.99,Second Class,February,2025
+ORD-1101,2024-05-24,2024-05-27,CUST-781,Frederick Wright,Corporate,Central,Texas,Technology,Machines,Printer,1658.29,7,0.12,114.45,Same Day,May,2024
+ORD-1102,2024-02-03,2024-02-10,CUST-233,Alexander Sherman,Home Office,East,Illinois,Furniture,Chairs,Chair,1666.91,2,0.13,331.58,Standard Class,February,2024
+ORD-1103,2023-08-13,2023-08-18,CUST-419,Tommy Hall,Corporate,East,Illinois,Office Supplies,Paper,Paper,833.4,7,0.26,161.86,Second Class,August,2023
+ORD-1104,2022-08-24,2022-08-31,CUST-385,Robert Welch,Home Office,West,Florida,Furniture,Furnishings,Sofa,464.0,2,0.11,74.82,First Class,August,2022
+ORD-1105,2023-11-27,2023-11-30,CUST-106,Tammy Burnett,Consumer,West,Illinois,Office Supplies,Binders,Binder,77.33,5,0.21,8.65,Same Day,November,2023
+ORD-1106,2024-02-10,2024-02-14,CUST-564,Alicia Lawrence,Corporate,West,New York,Furniture,Tables,Table,1487.12,1,0.03,232.13,Standard Class,February,2024
+ORD-1107,2022-11-15,2022-11-17,CUST-872,Kelly Burns,Home Office,East,Maharashtra,Office Supplies,Binders,Binder,1558.13,10,0.18,353.18,First Class,November,2022
+ORD-1108,2023-03-18,2023-03-25,CUST-624,Peter Matthews,Consumer,Central,Florida,Technology,Accessories,Monitor,1330.64,8,0.18,176.76,First Class,March,2023
+ORD-1109,2022-04-23,2022-04-24,CUST-309,Willie Tucker,Corporate,West,Texas,Technology,Accessories,Monitor,1063.33,5,0.01,137.23,Standard Class,April,2022
+ORD-1110,2024-02-18,2024-02-23,CUST-820,Suzanne Delacruz,Consumer,Central,California,Technology,Machines,Printer,257.57,8,0.22,21.93,Same Day,February,2024
+ORD-1111,2025-03-25,2025-03-29,CUST-687,Thomas King,Corporate,South,New York,Office Supplies,Paper,Paper,883.71,8,0.28,196.56,First Class,March,2025
+ORD-1112,2024-01-12,2024-01-13,CUST-547,Darren Crawford,Consumer,West,Florida,Technology,Machines,Laptop,1933.08,3,0.24,335.63,Same Day,January,2024
+ORD-1113,2022-12-11,2022-12-12,CUST-622,Jacob Walters,Home Office,East,Illinois,Office Supplies,Paper,Paper,803.62,5,0.22,75.79,Second Class,December,2022
+ORD-1114,2023-02-09,2023-02-11,CUST-716,Andre Jones,Consumer,East,Texas,Technology,Machines,Printer,1460.21,3,0.07,115.78,Same Day,February,2023
+ORD-1115,2023-10-24,2023-10-31,CUST-742,Jeffrey Andrews,Corporate,West,Florida,Technology,Accessories,Monitor,1368.64,10,0.19,338.47,First Class,October,2023
+ORD-1116,2022-06-01,2022-06-04,CUST-572,Brittany Greene,Corporate,East,California,Technology,Accessories,Monitor,1270.14,5,0.18,152.91,Standard Class,June,2022
+ORD-1117,2024-08-05,2024-08-10,CUST-667,Peggy Koch,Home Office,East,Florida,Technology,Machines,Laptop,1296.44,2,0.18,196.3,Second Class,August,2024
+ORD-1118,2023-12-05,2023-12-11,CUST-186,Amanda Soto,Home Office,West,California,Technology,Accessories,Monitor,1012.71,1,0.14,214.89,Second Class,December,2023
+ORD-1119,2024-02-03,2024-02-06,CUST-496,Julia Lopez,Corporate,Central,Maharashtra,Office Supplies,Storage,Storage,1982.15,9,0.16,162.04,First Class,February,2024
+ORD-1120,2023-06-01,2023-06-07,CUST-972,Juan Diaz,Home Office,West,New York,Office Supplies,Binders,Binder,150.51,2,0.17,19.16,First Class,June,2023
+ORD-1121,2024-03-13,2024-03-15,CUST-709,Sandra Vang,Home Office,East,New York,Office Supplies,Art,Pen,1835.16,5,0.29,348.12,Same Day,March,2024
+ORD-1122,2024-11-07,2024-11-10,CUST-118,Michael Young,Corporate,Central,Texas,Office Supplies,Binders,Binder,1630.11,9,0.03,300.09,Second Class,November,2024
+ORD-1123,2022-07-27,2022-08-01,CUST-889,Amy Gonzalez,Home Office,East,Maharashtra,Technology,Accessories,Monitor,400.17,3,0.05,43.68,Standard Class,July,2022
+ORD-1124,2022-12-06,2022-12-12,CUST-548,Richard Gilbert,Consumer,South,New York,Office Supplies,Art,Pen,1202.55,3,0.05,260.07,Second Class,December,2022
+ORD-1125,2024-08-18,2024-08-25,CUST-298,Sheila Jackson,Corporate,South,Florida,Technology,Machines,Printer,1509.73,8,0.07,147.7,Standard Class,August,2024
+ORD-1126,2023-05-28,2023-05-29,CUST-756,Maria Barrett,Corporate,Central,Illinois,Technology,Accessories,Monitor,1933.21,4,0.24,150.17,First Class,May,2023
+ORD-1127,2022-10-29,2022-11-05,CUST-547,Derek Garcia,Consumer,West,Florida,Office Supplies,Paper,Paper,584.42,3,0.08,135.04,Standard Class,October,2022
+ORD-1128,2022-06-17,2022-06-20,CUST-329,Paula Smith,Consumer,Central,California,Furniture,Furnishings,Sofa,125.45,9,0.11,15.96,Standard Class,June,2022
+ORD-1129,2024-08-18,2024-08-22,CUST-730,Cassandra Ortiz,Consumer,East,California,Furniture,Tables,Table,95.84,8,0.21,7.45,Standard Class,August,2024
+ORD-1130,2023-08-14,2023-08-16,CUST-408,Jay Young,Consumer,East,Texas,Furniture,Tables,Table,1106.63,10,0.16,79.94,Same Day,August,2023
+ORD-1131,2024-11-21,2024-11-26,CUST-347,Melissa Cohen,Home Office,West,New York,Office Supplies,Storage,Storage,144.36,8,0.18,7.69,Same Day,November,2024
+ORD-1132,2024-12-08,2024-12-11,CUST-169,Jonathan Stone,Home Office,East,Florida,Furniture,Bookcases,Bookcase,496.32,7,0.06,91.15,Same Day,December,2024
+ORD-1133,2022-05-19,2022-05-22,CUST-346,Morgan Elliott,Home Office,East,Illinois,Furniture,Furnishings,Sofa,1962.46,5,0.22,238.28,Standard Class,May,2022
+ORD-1134,2024-08-09,2024-08-15,CUST-590,Debbie Henderson,Home Office,West,Texas,Furniture,Chairs,Chair,717.55,6,0.24,61.0,First Class,August,2024
+ORD-1135,2022-03-27,2022-03-30,CUST-417,Todd Gibson,Home Office,South,Illinois,Office Supplies,Storage,Storage,93.23,4,0.01,8.38,Same Day,March,2022
+ORD-1136,2022-04-08,2022-04-15,CUST-771,Ann Hahn,Corporate,Central,California,Technology,Machines,Laptop,1511.52,4,0.09,336.2,Standard Class,April,2022
+ORD-1137,2024-10-15,2024-10-18,CUST-916,Dennis Delgado,Home Office,Central,California,Technology,Accessories,Monitor,1491.75,7,0.1,130.32,Same Day,October,2024
+ORD-1138,2022-06-13,2022-06-16,CUST-776,Michaela Garcia,Corporate,Central,Florida,Furniture,Furnishings,Sofa,1212.86,3,0.16,138.56,Same Day,June,2022
+ORD-1139,2024-06-09,2024-06-12,CUST-754,Joy Perez,Consumer,East,Maharashtra,Furniture,Furnishings,Sofa,716.06,1,0.22,166.36,Same Day,June,2024
+ORD-1140,2024-06-16,2024-06-17,CUST-229,Annette Gay,Consumer,West,Maharashtra,Technology,Phones,Phone,1906.52,3,0.25,353.88,Standard Class,June,2024
+ORD-1141,2024-01-30,2024-02-02,CUST-554,Erin Moore,Consumer,West,Illinois,Technology,Accessories,Monitor,1899.94,1,0.18,353.03,Standard Class,January,2024
+ORD-1142,2023-01-17,2023-01-21,CUST-630,Bryan Hopkins,Corporate,East,New York,Technology,Machines,Printer,1306.13,4,0.29,72.08,Standard Class,January,2023
+ORD-1143,2024-10-02,2024-10-04,CUST-225,Rachel Jones,Consumer,East,Florida,Office Supplies,Storage,Storage,444.85,10,0.09,103.78,Second Class,October,2024
+ORD-1144,2025-01-31,2025-02-05,CUST-397,Michael Price,Corporate,West,Maharashtra,Office Supplies,Storage,Storage,1994.58,6,0.2,382.78,Second Class,January,2025
+ORD-1145,2024-10-08,2024-10-09,CUST-469,Nicole Pierce,Home Office,Central,Florida,Technology,Phones,Phone,260.3,4,0.24,25.34,Second Class,October,2024
+ORD-1146,2024-12-12,2024-12-16,CUST-887,Nancy Sanders,Corporate,East,Texas,Office Supplies,Paper,Paper,150.18,7,0.3,29.1,Standard Class,December,2024
+ORD-1147,2025-02-03,2025-02-09,CUST-701,Leslie Gomez,Consumer,West,Florida,Office Supplies,Paper,Paper,910.95,9,0.1,205.5,First Class,February,2025
+ORD-1148,2023-12-10,2023-12-15,CUST-390,Alicia Clark,Consumer,Central,Texas,Furniture,Tables,Table,622.17,3,0.1,119.37,Standard Class,December,2023
+ORD-1149,2025-04-04,2025-04-06,CUST-275,Anna Ware,Home Office,Central,Illinois,Furniture,Bookcases,Bookcase,1236.57,2,0.15,103.53,First Class,April,2025
+ORD-1150,2025-03-17,2025-03-21,CUST-732,Rhonda Brown,Home Office,East,Florida,Furniture,Chairs,Chair,110.01,10,0.08,10.14,Standard Class,March,2025
+ORD-1151,2022-05-03,2022-05-05,CUST-550,Carrie Greene,Corporate,South,Florida,Office Supplies,Binders,Binder,976.23,7,0.09,63.06,Second Class,May,2022
+ORD-1152,2024-03-27,2024-03-29,CUST-878,Karen Davis,Corporate,East,New York,Technology,Phones,Phone,638.91,6,0.22,141.94,Second Class,March,2024
+ORD-1153,2024-02-26,2024-03-04,CUST-730,Richard Fowler,Corporate,West,Texas,Technology,Machines,Laptop,549.59,4,0.04,33.04,Standard Class,February,2024
+ORD-1154,2024-10-18,2024-10-21,CUST-609,Arthur Reed,Consumer,East,Florida,Office Supplies,Binders,Binder,395.87,3,0.15,60.55,Same Day,October,2024
+ORD-1155,2024-08-21,2024-08-24,CUST-649,Marcus Wilson,Consumer,East,Florida,Furniture,Tables,Table,1175.02,1,0.02,175.05,Second Class,August,2024
+ORD-1156,2025-02-24,2025-02-26,CUST-471,Alexander Thomas,Home Office,Central,California,Technology,Machines,Printer,1532.44,6,0.01,92.3,Same Day,February,2025
+ORD-1157,2022-09-01,2022-09-03,CUST-199,Amy Smith,Corporate,Central,New York,Office Supplies,Storage,Storage,1533.52,5,0.25,267.83,Standard Class,September,2022
+ORD-1158,2022-10-08,2022-10-14,CUST-441,Abigail Scott,Corporate,South,Texas,Furniture,Tables,Table,1212.88,7,0.15,71.63,Second Class,October,2022
+ORD-1159,2023-11-20,2023-11-25,CUST-948,Jonathan Snyder,Home Office,South,Maharashtra,Technology,Machines,Printer,341.75,10,0.22,37.54,Standard Class,November,2023
+ORD-1160,2022-02-24,2022-03-01,CUST-585,Dawn Lamb,Corporate,West,Maharashtra,Technology,Machines,Laptop,749.35,2,0.29,124.95,First Class,February,2022
+ORD-1161,2023-05-12,2023-05-13,CUST-686,Monica Thornton,Home Office,East,Texas,Office Supplies,Storage,Storage,357.61,10,0.23,45.07,First Class,May,2023
+ORD-1162,2024-08-23,2024-08-30,CUST-968,Erika Thomas,Home Office,East,Maharashtra,Technology,Machines,Printer,849.18,7,0.21,112.16,Second Class,August,2024
+ORD-1163,2022-12-21,2022-12-25,CUST-645,Jermaine Burton,Corporate,Central,Maharashtra,Office Supplies,Art,Pen,1130.56,8,0.16,127.47,Standard Class,December,2022
+ORD-1164,2023-09-02,2023-09-09,CUST-395,Joseph Oconnell,Home Office,West,Maharashtra,Office Supplies,Storage,Storage,400.68,4,0.08,43.95,Same Day,September,2023
+ORD-1165,2025-01-17,2025-01-21,CUST-504,Elizabeth Anderson,Corporate,West,New York,Technology,Accessories,Monitor,710.63,5,0.09,117.04,First Class,January,2025
+ORD-1166,2023-03-15,2023-03-17,CUST-947,Melissa Gay,Home Office,Central,Illinois,Technology,Machines,Laptop,705.8,8,0.2,140.78,Standard Class,March,2023
+ORD-1167,2024-12-23,2024-12-25,CUST-753,Ryan Fields,Consumer,East,California,Furniture,Chairs,Chair,1239.04,10,0.07,74.53,Same Day,December,2024
+ORD-1168,2022-11-20,2022-11-24,CUST-768,Brittany Olson,Corporate,South,Maharashtra,Technology,Accessories,Monitor,219.08,3,0.0,35.07,Second Class,November,2022
+ORD-1169,2025-03-21,2025-03-23,CUST-647,Sheila Irwin,Home Office,East,Texas,Technology,Machines,Printer,585.12,1,0.27,39.73,Same Day,March,2025
+ORD-1170,2023-08-16,2023-08-17,CUST-109,Tyler Yang,Corporate,East,New York,Furniture,Chairs,Chair,1994.4,7,0.24,174.04,Standard Class,August,2023
+ORD-1171,2023-01-30,2023-02-06,CUST-215,Dennis Williams,Corporate,West,Maharashtra,Technology,Accessories,Monitor,1780.73,3,0.26,255.72,Same Day,January,2023
+ORD-1172,2025-03-08,2025-03-14,CUST-875,Bethany Martin,Consumer,West,Illinois,Office Supplies,Binders,Binder,1442.82,1,0.22,300.33,Same Day,March,2025
+ORD-1173,2023-10-25,2023-10-27,CUST-106,Elizabeth Garcia,Corporate,South,Texas,Technology,Machines,Printer,191.74,2,0.06,14.98,Same Day,October,2023
+ORD-1174,2023-04-29,2023-04-30,CUST-783,Elizabeth Wilcox,Consumer,South,New York,Technology,Machines,Printer,617.85,10,0.0,111.67,Second Class,April,2023
+ORD-1175,2022-10-01,2022-10-05,CUST-256,Nicole Burns,Corporate,Central,Florida,Technology,Machines,Printer,1386.77,5,0.11,130.59,Same Day,October,2022
+ORD-1176,2024-07-03,2024-07-08,CUST-820,Paul Wu,Corporate,East,Illinois,Office Supplies,Art,Pen,1528.48,10,0.26,101.45,First Class,July,2024
+ORD-1177,2024-06-23,2024-06-24,CUST-796,John Lynn,Consumer,South,California,Furniture,Tables,Table,1153.95,3,0.05,254.9,Same Day,June,2024
+ORD-1178,2024-08-04,2024-08-10,CUST-926,Anna Fox,Corporate,East,Florida,Furniture,Furnishings,Sofa,281.25,7,0.14,17.31,Standard Class,August,2024
+ORD-1179,2025-01-13,2025-01-14,CUST-170,Ashley White,Corporate,East,New York,Furniture,Tables,Table,1165.06,1,0.13,221.45,Same Day,January,2025
+ORD-1180,2024-07-07,2024-07-14,CUST-486,Janet Thomas,Corporate,East,Maharashtra,Furniture,Tables,Table,1536.34,7,0.11,350.7,Second Class,July,2024
+ORD-1181,2023-04-02,2023-04-09,CUST-103,Ryan Brown,Consumer,Central,Florida,Office Supplies,Binders,Binder,254.89,9,0.12,19.24,Same Day,April,2023
+ORD-1182,2023-01-22,2023-01-28,CUST-883,David Crawford,Consumer,East,Maharashtra,Office Supplies,Storage,Storage,1650.25,4,0.14,133.71,Same Day,January,2023
+ORD-1183,2022-04-10,2022-04-12,CUST-858,Amanda Young,Consumer,South,Florida,Office Supplies,Paper,Paper,496.52,2,0.03,28.16,Second Class,April,2022
+ORD-1184,2023-04-25,2023-05-02,CUST-849,Timothy Lopez,Home Office,Central,Illinois,Office Supplies,Art,Pen,1513.68,1,0.04,376.45,Standard Class,April,2023
+ORD-1185,2022-05-05,2022-05-10,CUST-705,Jennifer Jones,Home Office,West,Maharashtra,Furniture,Bookcases,Bookcase,1754.99,9,0.07,193.22,Same Day,May,2022
+ORD-1186,2024-12-10,2024-12-13,CUST-813,Carly Jones,Corporate,South,Texas,Office Supplies,Storage,Storage,112.83,6,0.28,20.79,Standard Class,December,2024
+ORD-1187,2022-10-23,2022-10-30,CUST-574,Regina Taylor,Consumer,South,Florida,Technology,Phones,Phone,1513.74,8,0.07,143.91,Second Class,October,2022
+ORD-1188,2024-01-30,2024-01-31,CUST-648,Elizabeth Robbins,Home Office,West,California,Technology,Phones,Phone,524.89,6,0.19,123.06,Standard Class,January,2024
+ORD-1189,2025-02-18,2025-02-20,CUST-590,Michael Diaz,Consumer,Central,New York,Technology,Machines,Laptop,1749.77,4,0.24,293.12,First Class,February,2025
+ORD-1190,2023-05-12,2023-05-18,CUST-718,Adam Ray,Home Office,West,Florida,Furniture,Tables,Table,1924.91,2,0.22,386.65,Second Class,May,2023
+ORD-1191,2023-09-24,2023-09-27,CUST-468,Elizabeth Rivera,Home Office,South,Florida,Office Supplies,Binders,Binder,1555.52,7,0.14,279.6,First Class,September,2023
+ORD-1192,2024-04-27,2024-04-28,CUST-676,Daniel Zimmerman,Consumer,West,California,Office Supplies,Storage,Storage,1528.03,6,0.27,189.69,Standard Class,April,2024
+ORD-1193,2023-05-19,2023-05-23,CUST-663,Daniel Smith,Home Office,Central,New York,Office Supplies,Storage,Storage,604.48,4,0.1,76.15,Same Day,May,2023
+ORD-1194,2024-09-27,2024-09-29,CUST-655,Rebecca Montes,Home Office,East,Illinois,Office Supplies,Storage,Storage,932.44,6,0.05,180.95,First Class,September,2024
+ORD-1195,2022-05-20,2022-05-26,CUST-254,Richard Dunn,Consumer,West,Illinois,Furniture,Chairs,Chair,1533.39,7,0.04,270.09,Same Day,May,2022
+ORD-1196,2022-02-02,2022-02-03,CUST-644,Kyle Wright,Home Office,South,California,Technology,Machines,Laptop,1243.31,10,0.27,226.1,First Class,February,2022
+ORD-1197,2024-05-31,2024-06-07,CUST-283,Tiffany Meyers,Consumer,East,Illinois,Office Supplies,Binders,Binder,1080.76,5,0.01,229.8,Second Class,May,2024
+ORD-1198,2024-03-23,2024-03-24,CUST-482,Ashley Torres,Corporate,South,Illinois,Furniture,Tables,Table,1247.17,5,0.24,129.04,Second Class,March,2024
+ORD-1199,2022-03-06,2022-03-07,CUST-515,Steven Brown,Corporate,South,Illinois,Office Supplies,Art,Pen,613.95,2,0.2,136.08,Same Day,March,2022
+ORD-1200,2023-11-10,2023-11-15,CUST-978,Destiny Smith,Consumer,East,Texas,Furniture,Chairs,Chair,1411.63,2,0.15,193.09,Second Class,November,2023
+ORD-1201,2025-01-17,2025-01-22,CUST-773,Rodney Decker,Consumer,West,New York,Office Supplies,Storage,Storage,556.77,2,0.21,59.06,First Class,January,2025
+ORD-1202,2025-02-28,2025-03-02,CUST-680,Candice Willis,Corporate,Central,Florida,Furniture,Tables,Table,1509.46,7,0.28,165.82,Second Class,February,2025
+ORD-1203,2022-06-05,2022-06-08,CUST-719,Michael Miller,Home Office,South,New York,Office Supplies,Paper,Paper,1011.57,6,0.02,139.01,First Class,June,2022
+ORD-1204,2024-02-08,2024-02-12,CUST-290,Steven Acosta DDS,Home Office,South,California,Office Supplies,Binders,Binder,1571.43,8,0.15,190.4,Standard Class,February,2024
+ORD-1205,2022-11-12,2022-11-18,CUST-498,Rebecca Santana,Corporate,Central,California,Furniture,Chairs,Chair,182.44,3,0.11,37.72,First Class,November,2022
+ORD-1206,2024-06-01,2024-06-05,CUST-670,Anthony Lee,Home Office,South,California,Furniture,Bookcases,Bookcase,900.58,5,0.03,60.75,First Class,June,2024
+ORD-1207,2024-02-28,2024-02-29,CUST-398,Casey Long,Corporate,South,California,Furniture,Bookcases,Bookcase,1117.36,10,0.18,128.37,Second Class,February,2024
+ORD-1208,2024-10-06,2024-10-08,CUST-164,Julia Jones,Consumer,South,New York,Office Supplies,Art,Pen,1376.93,3,0.04,151.77,Same Day,October,2024
+ORD-1209,2024-10-12,2024-10-17,CUST-731,Samantha Heath,Consumer,South,California,Technology,Accessories,Monitor,1569.68,6,0.08,155.9,Second Class,October,2024
+ORD-1210,2023-11-06,2023-11-10,CUST-442,Carolyn Farley,Corporate,West,New York,Technology,Machines,Laptop,1898.67,6,0.25,239.19,Standard Class,November,2023
+ORD-1211,2023-08-20,2023-08-26,CUST-811,Andrew Pearson,Home Office,South,Illinois,Office Supplies,Art,Pen,968.44,3,0.29,236.05,Second Class,August,2023
+ORD-1212,2023-02-14,2023-02-19,CUST-658,Colleen Oliver,Consumer,East,Maharashtra,Technology,Accessories,Monitor,574.99,7,0.11,135.94,Same Day,February,2023
+ORD-1213,2024-04-17,2024-04-23,CUST-611,Susan Yates,Consumer,Central,Texas,Office Supplies,Art,Pen,888.14,5,0.25,56.69,Standard Class,April,2024
+ORD-1214,2024-09-08,2024-09-13,CUST-510,Danielle Parker,Home Office,South,Illinois,Office Supplies,Art,Pen,1436.17,7,0.02,356.37,First Class,September,2024
+ORD-1215,2022-04-01,2022-04-06,CUST-760,Stephanie Atkins,Home Office,South,New York,Technology,Machines,Laptop,236.55,4,0.2,28.62,Same Day,April,2022
+ORD-1216,2025-04-03,2025-04-09,CUST-689,Gavin Gray,Consumer,South,New York,Furniture,Chairs,Chair,215.24,4,0.15,33.1,Same Day,April,2025
+ORD-1217,2022-06-25,2022-06-26,CUST-951,Keith Wyatt,Home Office,West,New York,Technology,Phones,Phone,703.04,1,0.14,76.69,Standard Class,June,2022
+ORD-1218,2024-06-16,2024-06-22,CUST-813,Mary Henry,Corporate,Central,California,Technology,Accessories,Monitor,1572.85,9,0.14,228.43,Standard Class,June,2024
+ORD-1219,2022-12-03,2022-12-09,CUST-349,Elizabeth Johnson,Home Office,West,Illinois,Furniture,Chairs,Chair,64.72,6,0.19,12.0,Second Class,December,2022
+ORD-1220,2023-01-17,2023-01-23,CUST-773,Mrs. Jessica Ellis DDS,Corporate,South,California,Technology,Accessories,Monitor,1917.76,4,0.24,337.43,Second Class,January,2023
+ORD-1221,2022-05-09,2022-05-14,CUST-204,William Deleon,Home Office,West,New York,Technology,Accessories,Monitor,789.89,4,0.06,158.35,Standard Class,May,2022
+ORD-1222,2024-03-06,2024-03-11,CUST-501,Margaret Williams,Home Office,East,New York,Furniture,Furnishings,Sofa,245.63,8,0.16,43.68,Standard Class,March,2024
+ORD-1223,2022-10-02,2022-10-05,CUST-220,Michael Martin,Consumer,Central,California,Technology,Phones,Phone,1631.2,5,0.28,274.1,Second Class,October,2022
+ORD-1224,2024-05-16,2024-05-18,CUST-598,John Beck,Home Office,West,Illinois,Technology,Phones,Phone,1031.43,7,0.18,170.15,Second Class,May,2024
+ORD-1225,2024-01-06,2024-01-07,CUST-596,Shelley Anderson,Consumer,West,Florida,Technology,Machines,Printer,297.79,6,0.25,51.78,Same Day,January,2024
+ORD-1226,2022-03-05,2022-03-12,CUST-879,Linda Shepard,Consumer,Central,California,Technology,Accessories,Monitor,842.95,8,0.15,56.08,Standard Class,March,2022
+ORD-1227,2024-10-11,2024-10-16,CUST-623,Destiny Scott,Consumer,East,New York,Furniture,Bookcases,Bookcase,353.05,8,0.17,72.2,Standard Class,October,2024
+ORD-1228,2022-07-29,2022-08-04,CUST-949,Michael Crosby,Home Office,West,New York,Office Supplies,Paper,Paper,1524.81,8,0.16,378.08,First Class,July,2022
+ORD-1229,2023-05-01,2023-05-03,CUST-930,Nicholas Peterson,Home Office,Central,Maharashtra,Technology,Machines,Printer,710.18,2,0.13,176.69,Same Day,May,2023
+ORD-1230,2024-12-26,2024-12-29,CUST-711,William Long,Home Office,West,New York,Furniture,Tables,Table,1574.0,4,0.24,258.16,Standard Class,December,2024
+ORD-1231,2022-07-15,2022-07-17,CUST-868,Tracey Shaw,Corporate,East,New York,Technology,Machines,Printer,1905.75,9,0.3,354.2,Second Class,July,2022
+ORD-1232,2024-03-15,2024-03-19,CUST-245,Sarah Mccarthy,Home Office,Central,Maharashtra,Office Supplies,Art,Pen,514.36,6,0.25,104.05,Same Day,March,2024
+ORD-1233,2024-01-26,2024-01-30,CUST-599,Brittney Wright,Corporate,East,Maharashtra,Technology,Accessories,Monitor,169.52,2,0.12,33.9,First Class,January,2024
+ORD-1234,2024-03-25,2024-03-27,CUST-539,Dr. Kevin Patterson DDS,Consumer,South,New York,Office Supplies,Storage,Storage,1276.98,6,0.26,267.06,Standard Class,March,2024
+ORD-1235,2023-12-05,2023-12-11,CUST-880,Amanda Foster,Consumer,East,California,Technology,Machines,Printer,1103.67,3,0.17,162.31,Same Day,December,2023
+ORD-1236,2024-05-26,2024-05-28,CUST-805,Jennifer Osborne,Consumer,Central,Texas,Furniture,Chairs,Chair,1860.28,3,0.13,93.27,Standard Class,May,2024
+ORD-1237,2022-04-17,2022-04-21,CUST-740,Glenda Rojas,Corporate,West,Florida,Furniture,Bookcases,Bookcase,515.77,6,0.2,92.73,First Class,April,2022
+ORD-1238,2024-11-29,2024-12-05,CUST-555,Kevin Hill,Consumer,East,Maharashtra,Office Supplies,Paper,Paper,22.15,8,0.02,3.74,Standard Class,November,2024
+ORD-1239,2022-07-29,2022-07-30,CUST-420,Anthony Williams,Corporate,Central,Texas,Furniture,Furnishings,Sofa,1394.18,8,0.02,176.52,Same Day,July,2022
+ORD-1240,2024-06-20,2024-06-23,CUST-839,Tamara Lane,Consumer,West,Florida,Furniture,Tables,Table,155.45,10,0.0,27.98,Same Day,June,2024
+ORD-1241,2024-02-26,2024-02-29,CUST-539,Kim Adams,Corporate,West,Texas,Furniture,Chairs,Chair,1795.25,3,0.23,301.45,Standard Class,February,2024
+ORD-1242,2022-02-24,2022-03-03,CUST-967,Brian Morton,Home Office,Central,Texas,Office Supplies,Paper,Paper,511.37,10,0.18,87.71,Second Class,February,2022
+ORD-1243,2023-05-06,2023-05-10,CUST-495,Lindsey Scott,Consumer,West,Florida,Office Supplies,Storage,Storage,605.17,1,0.24,126.33,First Class,May,2023
+ORD-1244,2025-03-10,2025-03-14,CUST-474,Melissa Schwartz,Home Office,West,Florida,Office Supplies,Paper,Paper,1974.03,6,0.04,438.56,First Class,March,2025
+ORD-1245,2024-03-26,2024-03-31,CUST-393,Andrea Randall,Home Office,South,Florida,Furniture,Chairs,Chair,47.31,4,0.01,2.94,Same Day,March,2024
+ORD-1246,2022-11-15,2022-11-20,CUST-434,Shannon Fuller,Corporate,East,New York,Furniture,Tables,Table,569.39,5,0.02,133.34,Same Day,November,2022
+ORD-1247,2022-04-23,2022-04-26,CUST-782,Christopher Warren,Home Office,West,California,Office Supplies,Art,Pen,134.65,2,0.28,9.86,First Class,April,2022
+ORD-1248,2024-11-25,2024-12-02,CUST-942,Shaun Hill,Home Office,Central,Texas,Office Supplies,Art,Pen,1408.97,3,0.15,168.15,Standard Class,November,2024
+ORD-1249,2024-05-29,2024-06-01,CUST-636,Michael Russell,Consumer,Central,Maharashtra,Furniture,Bookcases,Bookcase,1471.21,2,0.23,82.2,First Class,May,2024
+ORD-1250,2024-01-24,2024-01-26,CUST-361,Daniel Mcgrath,Consumer,East,Texas,Technology,Accessories,Monitor,1031.35,1,0.15,168.5,First Class,January,2024
+ORD-1251,2023-01-02,2023-01-09,CUST-136,Patrick Davenport,Home Office,South,Texas,Furniture,Chairs,Chair,504.21,8,0.11,118.01,Standard Class,January,2023
+ORD-1252,2024-02-03,2024-02-04,CUST-614,Brittney Wilkins,Home Office,East,Texas,Furniture,Furnishings,Sofa,1833.39,6,0.08,120.23,Second Class,February,2024
+ORD-1253,2023-09-29,2023-10-02,CUST-188,Alexis Thomas,Home Office,South,California,Office Supplies,Paper,Paper,1909.08,2,0.26,426.12,Standard Class,September,2023
+ORD-1254,2024-01-25,2024-01-30,CUST-605,David Raymond,Consumer,West,Texas,Furniture,Bookcases,Bookcase,1136.34,5,0.22,111.95,First Class,January,2024
+ORD-1255,2022-01-20,2022-01-23,CUST-101,William Swanson,Home Office,South,Maharashtra,Technology,Machines,Laptop,481.34,6,0.19,90.83,Standard Class,January,2022
+ORD-1256,2022-10-19,2022-10-25,CUST-386,Kathleen Moreno,Consumer,East,Texas,Furniture,Tables,Table,1069.03,4,0.13,258.96,Same Day,October,2022
+ORD-1257,2024-03-18,2024-03-19,CUST-706,Steven Bennett,Home Office,East,Florida,Office Supplies,Binders,Binder,927.75,2,0.17,140.17,Second Class,March,2024
+ORD-1258,2023-10-31,2023-11-03,CUST-563,Robert Wolf,Corporate,West,California,Furniture,Bookcases,Bookcase,536.76,6,0.28,69.02,Second Class,October,2023
+ORD-1259,2022-09-05,2022-09-10,CUST-466,Brandi Jones,Consumer,South,New York,Furniture,Chairs,Chair,327.71,3,0.13,36.97,Same Day,September,2022
+ORD-1260,2022-03-24,2022-03-26,CUST-955,Allen Howell,Corporate,West,California,Technology,Machines,Laptop,199.03,5,0.25,37.69,Second Class,March,2022
+ORD-1261,2022-03-05,2022-03-09,CUST-975,William Turner,Corporate,West,California,Technology,Accessories,Monitor,1036.65,5,0.08,257.23,Same Day,March,2022
+ORD-1262,2022-09-25,2022-09-27,CUST-943,Carl Roberts,Corporate,Central,Maharashtra,Furniture,Tables,Table,260.48,1,0.25,64.21,First Class,September,2022
+ORD-1263,2024-06-27,2024-07-04,CUST-231,Pamela Martinez,Consumer,Central,California,Office Supplies,Binders,Binder,1836.51,2,0.01,115.51,First Class,June,2024
+ORD-1264,2024-10-13,2024-10-14,CUST-491,Brandon Bautista,Home Office,South,Texas,Technology,Machines,Laptop,352.62,10,0.13,68.72,Standard Class,October,2024
+ORD-1265,2023-05-19,2023-05-25,CUST-402,Hailey Lawrence,Corporate,South,Illinois,Furniture,Tables,Table,564.46,8,0.27,32.13,Same Day,May,2023
+ORD-1266,2024-12-12,2024-12-14,CUST-745,Beth Campbell,Home Office,East,Florida,Furniture,Chairs,Chair,573.96,3,0.13,102.47,Standard Class,December,2024
+ORD-1267,2023-01-04,2023-01-05,CUST-426,Daniel Gregory DDS,Home Office,West,California,Technology,Accessories,Monitor,701.19,10,0.15,89.53,Standard Class,January,2023
+ORD-1268,2022-07-25,2022-07-27,CUST-772,Andrea Ortiz,Consumer,Central,Illinois,Furniture,Furnishings,Sofa,1068.28,10,0.3,261.51,First Class,July,2022
+ORD-1269,2024-01-05,2024-01-10,CUST-128,Patrick Adams,Home Office,Central,Illinois,Furniture,Furnishings,Sofa,722.51,3,0.05,121.75,Second Class,January,2024
+ORD-1270,2022-03-19,2022-03-20,CUST-157,Ryan Figueroa,Consumer,West,California,Office Supplies,Art,Pen,1676.66,8,0.16,142.7,Same Day,March,2022
+ORD-1271,2022-12-30,2023-01-06,CUST-964,Crystal Herrera,Corporate,East,California,Furniture,Bookcases,Bookcase,1837.43,4,0.24,217.1,Second Class,December,2022
+ORD-1272,2024-02-05,2024-02-11,CUST-778,Laura Clark,Corporate,East,New York,Office Supplies,Art,Pen,1553.25,9,0.26,376.06,Standard Class,February,2024
+ORD-1273,2023-10-12,2023-10-14,CUST-824,Chloe Smith,Home Office,Central,Texas,Technology,Phones,Phone,1952.2,7,0.24,472.69,Second Class,October,2023
+ORD-1274,2025-03-19,2025-03-23,CUST-971,Whitney Vazquez,Home Office,East,Texas,Technology,Machines,Printer,1473.31,5,0.04,288.42,Standard Class,March,2025
+ORD-1275,2022-06-09,2022-06-11,CUST-455,Kevin Kim,Corporate,West,Maharashtra,Office Supplies,Art,Pen,1286.5,2,0.28,100.51,First Class,June,2022
+ORD-1276,2023-12-19,2023-12-22,CUST-905,Shawn Gregory,Consumer,East,California,Office Supplies,Binders,Binder,904.33,5,0.06,170.59,Same Day,December,2023
+ORD-1277,2025-01-23,2025-01-27,CUST-203,Melanie Ward,Corporate,West,Texas,Technology,Accessories,Monitor,1938.82,7,0.15,243.79,Same Day,January,2025
+ORD-1278,2023-12-02,2023-12-04,CUST-484,Joshua Palmer,Consumer,East,Illinois,Furniture,Chairs,Chair,603.92,6,0.08,42.85,First Class,December,2023
+ORD-1279,2024-06-08,2024-06-10,CUST-154,Erica Pollard,Consumer,Central,Texas,Technology,Accessories,Monitor,1414.92,7,0.28,117.44,Second Class,June,2024
+ORD-1280,2025-03-16,2025-03-21,CUST-960,Mrs. Dawn Fields,Corporate,West,California,Technology,Machines,Printer,1327.98,5,0.07,79.58,Standard Class,March,2025
+ORD-1281,2023-02-28,2023-03-02,CUST-753,George Hicks Jr.,Corporate,East,Florida,Furniture,Furnishings,Sofa,193.5,10,0.14,13.43,First Class,February,2023
+ORD-1282,2023-01-14,2023-01-17,CUST-490,Adam Boyd,Corporate,West,Florida,Technology,Accessories,Monitor,952.47,5,0.03,151.28,First Class,January,2023
+ORD-1283,2022-11-06,2022-11-13,CUST-813,Javier Bowman,Home Office,East,California,Technology,Accessories,Monitor,940.81,4,0.25,153.21,Standard Class,November,2022
+ORD-1284,2024-03-03,2024-03-10,CUST-635,Brian Weaver,Corporate,South,Illinois,Office Supplies,Storage,Storage,1942.0,10,0.07,120.79,Second Class,March,2024
+ORD-1285,2025-03-16,2025-03-22,CUST-735,Morgan Cook,Consumer,East,Florida,Technology,Machines,Printer,176.33,1,0.15,40.57,Second Class,March,2025
+ORD-1286,2024-06-10,2024-06-12,CUST-942,Amy Williams,Home Office,West,Illinois,Furniture,Tables,Table,1620.75,3,0.01,106.44,Standard Class,June,2024
+ORD-1287,2023-07-20,2023-07-25,CUST-569,Justin Watkins,Consumer,South,California,Technology,Machines,Laptop,192.31,9,0.12,22.16,Same Day,July,2023
+ORD-1288,2022-08-05,2022-08-10,CUST-898,Bethany Tucker,Consumer,Central,Illinois,Furniture,Tables,Table,1141.86,10,0.23,271.68,Standard Class,August,2022
+ORD-1289,2022-12-19,2022-12-22,CUST-512,Rachel Ali,Consumer,South,California,Technology,Machines,Printer,778.43,8,0.17,112.57,Same Day,December,2022
+ORD-1290,2022-02-11,2022-02-14,CUST-937,Alexa Baird,Corporate,Central,New York,Technology,Phones,Phone,117.6,8,0.28,26.98,Same Day,February,2022
+ORD-1291,2024-06-26,2024-07-03,CUST-945,Brian Ortega,Corporate,Central,Maharashtra,Office Supplies,Paper,Paper,1945.54,4,0.04,476.35,Same Day,June,2024
+ORD-1292,2024-09-19,2024-09-26,CUST-628,Ryan Solis,Corporate,East,Illinois,Office Supplies,Paper,Paper,392.11,4,0.27,51.54,Second Class,September,2024
+ORD-1293,2025-03-10,2025-03-11,CUST-277,Vanessa Hopkins,Consumer,West,California,Furniture,Bookcases,Bookcase,1424.95,7,0.04,313.86,Second Class,March,2025
+ORD-1294,2024-08-08,2024-08-13,CUST-506,Taylor Bishop,Home Office,East,Maharashtra,Furniture,Furnishings,Sofa,120.11,6,0.21,12.59,First Class,August,2024
+ORD-1295,2025-02-03,2025-02-06,CUST-452,Jenny Oliver,Consumer,Central,Maharashtra,Furniture,Bookcases,Bookcase,987.8,8,0.05,221.36,First Class,February,2025
+ORD-1296,2023-03-15,2023-03-22,CUST-326,James Long,Home Office,West,Maharashtra,Technology,Machines,Laptop,785.4,3,0.26,161.77,Second Class,March,2023
+ORD-1297,2022-12-21,2022-12-26,CUST-920,Heather Gentry,Consumer,West,New York,Technology,Accessories,Monitor,1036.3,1,0.14,79.24,Standard Class,December,2022
+ORD-1298,2023-03-23,2023-03-27,CUST-409,Kyle Randall,Home Office,South,Illinois,Office Supplies,Binders,Binder,859.14,7,0.26,121.83,First Class,March,2023
+ORD-1299,2022-08-10,2022-08-14,CUST-165,Michael Morris,Corporate,Central,Maharashtra,Furniture,Bookcases,Bookcase,1131.69,10,0.18,124.14,Standard Class,August,2022
+ORD-1300,2023-05-08,2023-05-09,CUST-924,Dustin Turner,Home Office,South,Maharashtra,Technology,Machines,Printer,1319.12,5,0.06,202.43,Standard Class,May,2023
+ORD-1301,2024-05-07,2024-05-11,CUST-497,Kathleen Velez,Home Office,East,Illinois,Office Supplies,Art,Pen,1448.14,8,0.3,147.54,Second Class,May,2024
+ORD-1302,2024-11-04,2024-11-07,CUST-965,Melanie Schmidt,Consumer,West,New York,Technology,Phones,Phone,1378.91,8,0.27,254.23,First Class,November,2024
+ORD-1303,2023-11-19,2023-11-25,CUST-191,Clifford Cole,Consumer,Central,Texas,Technology,Phones,Phone,1487.02,9,0.23,128.8,Standard Class,November,2023
+ORD-1304,2024-08-21,2024-08-22,CUST-987,Joseph Preston,Home Office,East,Florida,Technology,Machines,Printer,755.93,10,0.09,166.49,Second Class,August,2024
+ORD-1305,2022-11-05,2022-11-07,CUST-305,Eric Bernard DDS,Corporate,South,Illinois,Office Supplies,Paper,Paper,1737.65,7,0.16,230.45,Same Day,November,2022
+ORD-1306,2022-12-29,2023-01-01,CUST-749,Sarah Carter,Consumer,East,Florida,Furniture,Bookcases,Bookcase,1727.54,3,0.23,254.84,Standard Class,December,2022
+ORD-1307,2022-06-30,2022-07-02,CUST-729,Gregory Craig,Corporate,South,Florida,Furniture,Tables,Table,1161.03,3,0.15,235.36,Same Day,June,2022
+ORD-1308,2022-01-29,2022-02-01,CUST-875,Jacob Fitzgerald,Home Office,West,California,Technology,Accessories,Monitor,29.24,9,0.06,3.64,First Class,January,2022
+ORD-1309,2024-10-27,2024-11-01,CUST-413,Michelle Horton,Consumer,East,California,Office Supplies,Art,Pen,468.01,6,0.09,33.01,Standard Class,October,2024
+ORD-1310,2022-10-02,2022-10-05,CUST-601,Angela Ali,Corporate,West,Texas,Technology,Accessories,Monitor,1461.11,10,0.16,199.78,Same Day,October,2022
+ORD-1311,2024-10-30,2024-11-01,CUST-226,Jerry Suarez,Corporate,East,Florida,Furniture,Tables,Table,464.16,3,0.06,25.24,Standard Class,October,2024
+ORD-1312,2022-02-10,2022-02-11,CUST-806,Charles Walsh,Consumer,South,Florida,Office Supplies,Paper,Paper,1195.97,1,0.2,216.13,Same Day,February,2022
+ORD-1313,2022-01-20,2022-01-23,CUST-530,Rose Morton,Home Office,East,Maharashtra,Furniture,Bookcases,Bookcase,959.3,3,0.06,179.53,Standard Class,January,2022
+ORD-1314,2023-08-02,2023-08-03,CUST-903,Scott Thomas,Consumer,South,Texas,Office Supplies,Art,Pen,849.27,2,0.15,147.38,Second Class,August,2023
+ORD-1315,2024-10-13,2024-10-15,CUST-804,George Bauer,Corporate,Central,Texas,Technology,Phones,Phone,728.69,7,0.09,42.18,First Class,October,2024
+ORD-1316,2022-07-04,2022-07-11,CUST-623,Jamie Kim,Consumer,East,New York,Furniture,Chairs,Chair,1815.62,10,0.2,144.94,Second Class,July,2022
+ORD-1317,2022-03-22,2022-03-29,CUST-397,Michael Collins,Corporate,Central,Florida,Technology,Machines,Printer,542.97,1,0.03,46.12,First Class,March,2022
+ORD-1318,2024-01-03,2024-01-07,CUST-736,Alicia May,Corporate,East,New York,Furniture,Chairs,Chair,39.15,3,0.2,3.29,Standard Class,January,2024
+ORD-1319,2024-09-06,2024-09-13,CUST-531,Sean Ramirez,Home Office,West,California,Furniture,Chairs,Chair,813.54,8,0.08,103.44,Second Class,September,2024
+ORD-1320,2024-09-15,2024-09-22,CUST-682,John Phillips,Home Office,South,Texas,Office Supplies,Paper,Paper,1963.51,3,0.03,456.02,Same Day,September,2024
+ORD-1321,2024-04-22,2024-04-26,CUST-147,Amanda Scott,Consumer,Central,Maharashtra,Technology,Machines,Laptop,1727.9,3,0.14,255.08,Standard Class,April,2024
+ORD-1322,2022-07-15,2022-07-19,CUST-777,Brenda Benson,Home Office,West,Florida,Furniture,Tables,Table,1956.23,6,0.16,367.08,Standard Class,July,2022
+ORD-1323,2022-01-24,2022-01-30,CUST-260,Teresa Wilson,Home Office,South,Florida,Office Supplies,Storage,Storage,314.34,9,0.27,54.25,Second Class,January,2022
+ORD-1324,2023-04-02,2023-04-07,CUST-758,Adam Grimes,Corporate,South,Texas,Furniture,Furnishings,Sofa,654.85,6,0.29,39.34,First Class,April,2023
+ORD-1325,2023-10-10,2023-10-11,CUST-609,Dana Matthews,Home Office,East,California,Technology,Accessories,Monitor,1606.5,8,0.03,240.48,Same Day,October,2023
+ORD-1326,2023-09-16,2023-09-21,CUST-675,John Jimenez,Consumer,South,New York,Technology,Machines,Laptop,1123.12,1,0.25,234.01,Standard Class,September,2023
+ORD-1327,2024-08-26,2024-09-01,CUST-772,Matthew Simmons,Corporate,South,California,Furniture,Tables,Table,1691.75,6,0.17,294.28,First Class,August,2024
+ORD-1328,2023-08-21,2023-08-26,CUST-634,Carolyn Collins,Corporate,East,California,Office Supplies,Art,Pen,24.35,6,0.25,5.91,Second Class,August,2023
+ORD-1329,2023-01-20,2023-01-21,CUST-972,Aaron Fuller,Corporate,West,Florida,Technology,Phones,Phone,1647.24,7,0.03,283.61,Second Class,January,2023
+ORD-1330,2022-09-10,2022-09-17,CUST-561,Albert Green,Corporate,West,Florida,Office Supplies,Binders,Binder,233.38,7,0.01,41.23,First Class,September,2022
+ORD-1331,2024-11-07,2024-11-14,CUST-281,Sherry Moss,Home Office,West,Maharashtra,Office Supplies,Paper,Paper,1115.39,7,0.25,163.5,Second Class,November,2024
+ORD-1332,2024-02-27,2024-03-02,CUST-723,Dakota Waters,Home Office,West,New York,Furniture,Furnishings,Sofa,1321.89,10,0.26,199.37,Same Day,February,2024
+ORD-1333,2024-11-15,2024-11-18,CUST-963,Wayne Young,Home Office,Central,Maharashtra,Technology,Machines,Printer,916.63,3,0.04,156.29,Second Class,November,2024
+ORD-1334,2022-09-29,2022-10-05,CUST-765,Johnny Jackson,Consumer,Central,Maharashtra,Furniture,Tables,Table,1255.85,5,0.21,294.17,First Class,September,2022
+ORD-1335,2024-12-29,2025-01-01,CUST-998,Amanda Martin,Corporate,East,Illinois,Technology,Accessories,Monitor,1173.96,7,0.2,268.57,First Class,December,2024
+ORD-1336,2022-11-26,2022-11-29,CUST-799,Katrina Vance,Corporate,West,California,Furniture,Furnishings,Sofa,307.75,1,0.06,61.56,Standard Class,November,2022
+ORD-1337,2025-02-24,2025-03-03,CUST-329,Kelly Hurley,Home Office,South,Texas,Furniture,Chairs,Chair,730.19,8,0.03,163.28,Standard Class,February,2025
+ORD-1338,2023-10-03,2023-10-08,CUST-155,Ronald Villegas,Consumer,Central,Texas,Office Supplies,Paper,Paper,1854.44,7,0.12,385.02,Same Day,October,2023
+ORD-1339,2023-02-01,2023-02-04,CUST-559,Scott Doyle,Consumer,East,Texas,Furniture,Bookcases,Bookcase,1515.11,9,0.22,135.29,Second Class,February,2023
+ORD-1340,2022-11-26,2022-12-01,CUST-966,Michelle Smith,Corporate,East,New York,Office Supplies,Paper,Paper,766.85,7,0.08,78.87,Same Day,November,2022
+ORD-1341,2023-09-09,2023-09-13,CUST-908,Mary Franco,Home Office,Central,California,Office Supplies,Art,Pen,99.08,6,0.18,20.28,Standard Class,September,2023
+ORD-1342,2024-05-01,2024-05-06,CUST-649,Jean Anderson,Corporate,East,New York,Office Supplies,Art,Pen,1914.84,9,0.02,289.19,Second Class,May,2024
+ORD-1343,2024-12-22,2024-12-26,CUST-674,Julia Watson,Home Office,East,California,Furniture,Bookcases,Bookcase,675.51,5,0.07,135.46,Standard Class,December,2024
+ORD-1344,2022-03-23,2022-03-29,CUST-428,Greg Griffin,Corporate,East,Florida,Technology,Phones,Phone,1810.9,10,0.28,178.85,Standard Class,March,2022
+ORD-1345,2024-11-07,2024-11-11,CUST-598,Claudia Carroll,Consumer,Central,Maharashtra,Office Supplies,Binders,Binder,68.92,9,0.25,8.61,Second Class,November,2024
+ORD-1346,2024-12-28,2024-12-29,CUST-741,Ashley Stephens,Consumer,West,Maharashtra,Technology,Machines,Laptop,1897.46,3,0.29,388.34,Second Class,December,2024
+ORD-1347,2024-06-10,2024-06-16,CUST-936,Mr. Ruben Payne MD,Consumer,West,California,Office Supplies,Storage,Storage,1674.62,4,0.16,319.1,Same Day,June,2024
+ORD-1348,2025-02-16,2025-02-17,CUST-688,Laura Guerra,Consumer,Central,Florida,Office Supplies,Binders,Binder,95.01,2,0.02,19.84,Same Day,February,2025
+ORD-1349,2022-01-13,2022-01-19,CUST-837,George Sanders,Home Office,East,Maharashtra,Technology,Accessories,Monitor,877.39,1,0.12,64.63,First Class,January,2022
+ORD-1350,2023-09-10,2023-09-15,CUST-188,Kevin Martinez,Corporate,South,Florida,Office Supplies,Paper,Paper,728.25,9,0.03,151.02,Same Day,September,2023
+ORD-1351,2025-01-22,2025-01-25,CUST-749,Mrs. Ashley Glenn,Consumer,Central,Maharashtra,Office Supplies,Paper,Paper,958.5,9,0.07,191.08,Standard Class,January,2025
+ORD-1352,2025-01-26,2025-01-27,CUST-412,Julie Christensen,Consumer,Central,Texas,Furniture,Tables,Table,264.01,1,0.17,34.01,Same Day,January,2025
+ORD-1353,2022-08-23,2022-08-25,CUST-787,Stephen Martin,Home Office,East,Illinois,Office Supplies,Art,Pen,338.69,4,0.19,34.05,Same Day,August,2022
+ORD-1354,2025-04-04,2025-04-08,CUST-438,Courtney Lucas,Corporate,West,Maharashtra,Office Supplies,Paper,Paper,595.49,2,0.08,53.29,Second Class,April,2025
+ORD-1355,2023-09-19,2023-09-25,CUST-698,Russell Johnson,Consumer,Central,New York,Furniture,Bookcases,Bookcase,1246.64,4,0.1,174.69,Same Day,September,2023
+ORD-1356,2023-07-21,2023-07-28,CUST-468,Doris Horton,Consumer,Central,Florida,Furniture,Chairs,Chair,640.17,4,0.21,114.06,Same Day,July,2023
+ORD-1357,2022-06-17,2022-06-24,CUST-387,Russell Jones,Consumer,West,New York,Technology,Machines,Printer,1554.04,8,0.17,132.33,First Class,June,2022
+ORD-1358,2025-03-31,2025-04-04,CUST-887,Jennifer Mendoza,Home Office,West,California,Office Supplies,Paper,Paper,1786.37,9,0.19,379.65,Standard Class,March,2025
+ORD-1359,2023-08-19,2023-08-21,CUST-575,Steven Cooper,Home Office,East,Florida,Office Supplies,Storage,Storage,1314.74,3,0.11,124.46,Standard Class,August,2023
+ORD-1360,2022-10-15,2022-10-19,CUST-263,Wendy Clark,Consumer,West,Maharashtra,Office Supplies,Paper,Paper,1332.1,10,0.21,268.34,Same Day,October,2022
+ORD-1361,2023-04-25,2023-04-26,CUST-784,Taylor Pierce,Consumer,Central,Florida,Technology,Machines,Laptop,453.26,8,0.07,46.63,Same Day,April,2023
+ORD-1362,2023-07-15,2023-07-22,CUST-859,Jamie Mitchell,Corporate,West,Florida,Technology,Machines,Laptop,99.01,6,0.03,24.13,Same Day,July,2023
+ORD-1363,2024-04-11,2024-04-14,CUST-936,Dakota Roach,Corporate,South,Florida,Technology,Machines,Laptop,1042.99,7,0.29,98.65,First Class,April,2024
+ORD-1364,2023-03-10,2023-03-12,CUST-291,Christopher Colon,Consumer,Central,Illinois,Office Supplies,Art,Pen,891.0,4,0.02,159.22,First Class,March,2023
+ORD-1365,2024-09-07,2024-09-11,CUST-315,Darrell Simmons,Home Office,West,Maharashtra,Office Supplies,Art,Pen,840.94,6,0.22,123.03,Same Day,September,2024
+ORD-1366,2024-11-15,2024-11-16,CUST-686,Laura Johnson,Consumer,East,Texas,Furniture,Tables,Table,105.43,10,0.18,8.11,Standard Class,November,2024
+ORD-1367,2023-08-04,2023-08-05,CUST-321,Jeff Dennis,Corporate,South,Florida,Furniture,Furnishings,Sofa,1206.73,10,0.19,272.36,Second Class,August,2023
+ORD-1368,2024-11-12,2024-11-15,CUST-271,Shelly Harris,Home Office,Central,Florida,Furniture,Furnishings,Sofa,1209.66,10,0.25,104.49,First Class,November,2024
+ORD-1369,2024-10-29,2024-11-04,CUST-529,Alexander Russell,Consumer,East,Texas,Furniture,Furnishings,Sofa,783.21,2,0.0,121.04,Same Day,October,2024
+ORD-1370,2024-09-14,2024-09-20,CUST-233,John James,Home Office,East,Maharashtra,Office Supplies,Paper,Paper,1757.95,9,0.15,129.22,Same Day,September,2024
+ORD-1371,2024-09-14,2024-09-21,CUST-887,Donna Brady,Corporate,Central,Illinois,Office Supplies,Storage,Storage,753.35,1,0.21,102.3,First Class,September,2024
+ORD-1372,2025-01-18,2025-01-22,CUST-363,Julie Smith,Consumer,East,Maharashtra,Technology,Phones,Phone,523.95,4,0.27,34.98,First Class,January,2025
+ORD-1373,2023-10-09,2023-10-13,CUST-470,Amanda Hanson,Consumer,West,Florida,Office Supplies,Paper,Paper,1049.13,7,0.2,196.77,Standard Class,October,2023
+ORD-1374,2023-02-22,2023-02-26,CUST-665,Mckenzie Salinas,Home Office,South,Texas,Technology,Accessories,Monitor,1138.05,10,0.08,211.82,Standard Class,February,2023
+ORD-1375,2024-03-26,2024-04-01,CUST-241,Michael Flores,Home Office,East,Maharashtra,Office Supplies,Storage,Storage,522.48,5,0.17,107.02,Second Class,March,2024
+ORD-1376,2025-02-01,2025-02-06,CUST-813,Darlene Thomas,Home Office,East,Texas,Technology,Phones,Phone,218.55,9,0.12,25.72,Same Day,February,2025
+ORD-1377,2022-06-30,2022-07-01,CUST-369,Alexis Lopez,Consumer,Central,California,Office Supplies,Paper,Paper,1612.65,3,0.14,274.23,First Class,June,2022
+ORD-1378,2022-04-28,2022-05-05,CUST-939,Lindsay Porter,Consumer,South,Florida,Office Supplies,Storage,Storage,1862.76,7,0.18,287.24,First Class,April,2022
+ORD-1379,2022-12-14,2022-12-20,CUST-136,Marilyn Perkins,Corporate,West,Maharashtra,Furniture,Bookcases,Bookcase,405.6,10,0.15,76.94,First Class,December,2022
+ORD-1380,2025-04-15,2025-04-17,CUST-630,Megan Ross,Consumer,East,California,Furniture,Chairs,Chair,1993.7,7,0.11,257.24,Standard Class,April,2025
+ORD-1381,2024-07-20,2024-07-24,CUST-688,Jerome Flores,Consumer,Central,Texas,Office Supplies,Binders,Binder,708.0,5,0.07,171.77,Same Day,July,2024
+ORD-1382,2024-11-17,2024-11-20,CUST-997,Bonnie Garcia,Home Office,Central,Maharashtra,Office Supplies,Paper,Paper,1126.09,9,0.09,269.59,Same Day,November,2024
+ORD-1383,2024-08-01,2024-08-06,CUST-982,Willie Coleman,Consumer,South,California,Technology,Accessories,Monitor,1544.54,6,0.29,218.97,Standard Class,August,2024
+ORD-1384,2023-10-09,2023-10-13,CUST-461,James Macias,Home Office,East,Maharashtra,Furniture,Furnishings,Sofa,1274.65,4,0.2,122.35,Standard Class,October,2023
+ORD-1385,2024-09-02,2024-09-05,CUST-462,Elizabeth Bell,Consumer,Central,Texas,Furniture,Bookcases,Bookcase,204.16,6,0.02,48.24,Second Class,September,2024
+ORD-1386,2023-02-20,2023-02-27,CUST-355,Robert Sweeney,Home Office,Central,Texas,Technology,Phones,Phone,485.03,4,0.26,44.31,First Class,February,2023
+ORD-1387,2025-01-13,2025-01-14,CUST-968,Mary Bryan,Corporate,Central,Illinois,Furniture,Chairs,Chair,1358.11,8,0.18,275.49,Standard Class,January,2025
+ORD-1388,2025-03-27,2025-03-29,CUST-155,Brooke Lewis,Home Office,South,Florida,Technology,Machines,Printer,991.79,9,0.08,93.64,First Class,March,2025
+ORD-1389,2024-11-27,2024-12-01,CUST-423,Roy Zimmerman,Home Office,East,California,Office Supplies,Binders,Binder,799.56,3,0.14,59.23,Second Class,November,2024
+ORD-1390,2023-06-23,2023-06-25,CUST-375,David Maxwell,Corporate,Central,New York,Technology,Machines,Laptop,664.36,10,0.26,58.09,Second Class,June,2023
+ORD-1391,2024-07-12,2024-07-14,CUST-685,Amy Jackson,Consumer,West,California,Technology,Accessories,Monitor,436.85,6,0.11,56.84,Standard Class,July,2024
+ORD-1392,2022-11-03,2022-11-07,CUST-925,Spencer Boyd,Consumer,West,Florida,Furniture,Furnishings,Sofa,1715.49,4,0.04,414.86,Same Day,November,2022
+ORD-1393,2022-04-08,2022-04-12,CUST-201,Lisa Gould,Home Office,West,California,Furniture,Bookcases,Bookcase,1574.96,5,0.08,349.17,Second Class,April,2022
+ORD-1394,2024-01-10,2024-01-13,CUST-673,Jamie Trevino,Home Office,Central,New York,Technology,Accessories,Monitor,1681.16,2,0.13,196.58,First Class,January,2024
+ORD-1395,2025-01-07,2025-01-09,CUST-899,Albert Burke,Corporate,Central,New York,Technology,Machines,Laptop,715.16,10,0.06,118.13,Same Day,January,2025
+ORD-1396,2022-10-24,2022-10-31,CUST-271,Joseph Gutierrez,Home Office,Central,Florida,Office Supplies,Storage,Storage,1781.47,7,0.18,254.31,Same Day,October,2022
+ORD-1397,2023-07-02,2023-07-07,CUST-760,Aaron Shah,Corporate,Central,Florida,Furniture,Chairs,Chair,340.76,4,0.09,61.54,Standard Class,July,2023
+ORD-1398,2023-04-26,2023-05-02,CUST-357,Kayla Walls,Home Office,East,Texas,Office Supplies,Storage,Storage,839.7,3,0.26,62.98,Second Class,April,2023
+ORD-1399,2024-03-24,2024-03-29,CUST-883,Karen Wallace,Consumer,East,New York,Technology,Machines,Laptop,209.2,8,0.16,11.56,Second Class,March,2024
+ORD-1400,2022-09-16,2022-09-18,CUST-639,Russell Harris,Consumer,East,California,Furniture,Furnishings,Sofa,632.55,4,0.22,87.69,Standard Class,September,2022
+ORD-1401,2022-10-04,2022-10-10,CUST-652,Andrea Jennings,Consumer,South,Maharashtra,Technology,Accessories,Monitor,945.04,9,0.28,150.93,Same Day,October,2022
+ORD-1402,2024-06-23,2024-06-26,CUST-474,Micheal Simon,Corporate,Central,Texas,Office Supplies,Binders,Binder,1819.67,8,0.16,383.84,Standard Class,June,2024
+ORD-1403,2022-01-18,2022-01-24,CUST-603,Patricia Brady,Corporate,Central,California,Furniture,Chairs,Chair,1056.17,3,0.1,151.92,Same Day,January,2022
+ORD-1404,2025-02-22,2025-02-26,CUST-504,James Bennett,Consumer,West,Maharashtra,Technology,Phones,Phone,1597.6,9,0.11,211.44,Same Day,February,2025
+ORD-1405,2023-07-11,2023-07-14,CUST-764,Sean Harris,Home Office,Central,Florida,Technology,Phones,Phone,540.7,7,0.19,82.9,Second Class,July,2023
+ORD-1406,2023-07-12,2023-07-18,CUST-737,Patricia Watts,Corporate,West,New York,Furniture,Tables,Table,290.52,2,0.19,50.42,First Class,July,2023
+ORD-1407,2023-07-06,2023-07-08,CUST-832,Jody Morrow,Corporate,East,Texas,Furniture,Chairs,Chair,1940.04,1,0.06,136.68,First Class,July,2023
+ORD-1408,2024-10-17,2024-10-20,CUST-574,David Leon,Home Office,East,New York,Furniture,Chairs,Chair,997.29,6,0.13,206.58,First Class,October,2024
+ORD-1409,2023-01-29,2023-02-05,CUST-356,Mrs. Denise Thompson PhD,Corporate,East,California,Furniture,Chairs,Chair,547.68,7,0.02,78.88,Second Class,January,2023
+ORD-1410,2022-07-12,2022-07-17,CUST-781,Lisa Lewis,Consumer,South,Florida,Technology,Accessories,Monitor,509.38,1,0.06,100.38,Standard Class,July,2022
+ORD-1411,2022-09-08,2022-09-11,CUST-592,Micheal Riley,Home Office,Central,Texas,Technology,Phones,Phone,1265.75,1,0.22,202.41,Standard Class,September,2022
+ORD-1412,2022-12-09,2022-12-16,CUST-382,Juan Copeland,Home Office,East,Florida,Furniture,Tables,Table,1947.08,4,0.19,223.72,Second Class,December,2022
+ORD-1413,2022-07-03,2022-07-05,CUST-261,Charlene Jones,Corporate,East,Maharashtra,Furniture,Chairs,Chair,1170.53,8,0.21,94.81,Standard Class,July,2022
+ORD-1414,2022-09-15,2022-09-19,CUST-338,Jessica Thompson,Corporate,Central,Florida,Office Supplies,Paper,Paper,138.35,3,0.21,28.82,Second Class,September,2022
+ORD-1415,2024-06-15,2024-06-20,CUST-401,Mark Collins,Home Office,South,Texas,Furniture,Furnishings,Sofa,729.17,3,0.08,42.22,Second Class,June,2024
+ORD-1416,2025-02-09,2025-02-11,CUST-170,Mark Shah,Home Office,West,Florida,Office Supplies,Binders,Binder,660.89,8,0.08,142.93,Standard Class,February,2025
+ORD-1417,2022-02-08,2022-02-13,CUST-977,Emily Martin,Corporate,West,New York,Technology,Machines,Printer,919.08,9,0.11,80.06,First Class,February,2022
+ORD-1418,2023-08-03,2023-08-06,CUST-519,Kelly Smith,Home Office,Central,California,Office Supplies,Storage,Storage,395.94,8,0.23,32.0,First Class,August,2023
+ORD-1419,2022-08-08,2022-08-12,CUST-296,Debbie Richardson,Consumer,East,Illinois,Office Supplies,Paper,Paper,106.68,3,0.05,6.0,Same Day,August,2022
+ORD-1420,2022-05-26,2022-05-27,CUST-313,Sarah Smith,Home Office,South,California,Office Supplies,Storage,Storage,1061.13,10,0.08,130.81,Same Day,May,2022
+ORD-1421,2022-04-30,2022-05-07,CUST-731,John Garza,Corporate,East,Maharashtra,Office Supplies,Paper,Paper,734.63,7,0.25,153.43,First Class,April,2022
+ORD-1422,2024-12-24,2024-12-28,CUST-294,Lynn Robinson,Consumer,West,Illinois,Technology,Machines,Laptop,1890.31,9,0.03,368.68,Second Class,December,2024
+ORD-1423,2024-05-24,2024-05-25,CUST-270,Diana Thomas,Consumer,South,Illinois,Office Supplies,Storage,Storage,1497.29,10,0.11,212.23,Standard Class,May,2024
+ORD-1424,2023-10-08,2023-10-13,CUST-432,Shannon Stephens,Corporate,South,Maharashtra,Office Supplies,Art,Pen,1077.12,10,0.13,129.76,Same Day,October,2023
+ORD-1425,2025-01-31,2025-02-06,CUST-360,Jay Lewis,Corporate,South,Florida,Office Supplies,Binders,Binder,1224.66,10,0.16,153.1,Same Day,January,2025
+ORD-1426,2023-09-11,2023-09-12,CUST-407,Joanne Haas,Consumer,West,New York,Furniture,Chairs,Chair,1966.25,10,0.0,151.43,First Class,September,2023
+ORD-1427,2022-11-13,2022-11-14,CUST-138,Noah Mahoney,Corporate,Central,Texas,Office Supplies,Binders,Binder,1839.84,9,0.17,432.7,Second Class,November,2022
+ORD-1428,2022-07-08,2022-07-13,CUST-509,Nicole Compton,Home Office,West,Maharashtra,Technology,Machines,Printer,1781.46,4,0.07,378.05,First Class,July,2022
+ORD-1429,2025-03-26,2025-04-02,CUST-197,Jesse Wade,Home Office,Central,California,Office Supplies,Binders,Binder,1589.95,3,0.15,365.38,Same Day,March,2025
+ORD-1430,2024-05-03,2024-05-10,CUST-223,Cassandra Davis,Consumer,East,Maharashtra,Furniture,Chairs,Chair,1845.31,6,0.1,393.84,Same Day,May,2024
+ORD-1431,2024-10-25,2024-10-31,CUST-326,Ashley Walters,Consumer,East,Maharashtra,Furniture,Bookcases,Bookcase,1058.28,6,0.16,84.57,Same Day,October,2024
+ORD-1432,2023-11-20,2023-11-21,CUST-587,Cole Patton,Home Office,East,Illinois,Technology,Machines,Laptop,459.73,5,0.24,36.6,Same Day,November,2023
+ORD-1433,2022-10-04,2022-10-08,CUST-672,Kathy Thompson,Consumer,South,Florida,Technology,Machines,Laptop,809.08,7,0.23,61.55,Second Class,October,2022
+ORD-1434,2025-03-25,2025-03-26,CUST-215,Claudia Baird,Home Office,South,Florida,Office Supplies,Art,Pen,499.78,5,0.23,57.32,Standard Class,March,2025
+ORD-1435,2022-12-13,2022-12-16,CUST-731,Terry Crane,Corporate,West,Florida,Technology,Phones,Phone,655.06,10,0.2,133.59,First Class,December,2022
+ORD-1436,2022-08-19,2022-08-25,CUST-155,Mr. Roger Adams PhD,Consumer,West,New York,Furniture,Tables,Table,1377.01,3,0.23,303.7,First Class,August,2022
+ORD-1437,2025-01-06,2025-01-08,CUST-308,Kayla Mora,Home Office,Central,Illinois,Technology,Machines,Laptop,624.13,8,0.01,57.3,Same Day,January,2025
+ORD-1438,2024-12-14,2024-12-15,CUST-361,Kathryn Roberts,Consumer,East,New York,Office Supplies,Art,Pen,1396.24,1,0.11,322.82,Second Class,December,2024
+ORD-1439,2024-01-08,2024-01-15,CUST-210,Christina Deleon,Consumer,Central,Maharashtra,Office Supplies,Binders,Binder,125.11,1,0.02,22.78,Same Day,January,2024
+ORD-1440,2024-12-24,2024-12-25,CUST-290,James Gonzalez,Consumer,South,Illinois,Furniture,Furnishings,Sofa,1026.91,2,0.27,150.89,First Class,December,2024
+ORD-1441,2022-11-18,2022-11-19,CUST-455,Dr. Justin White,Home Office,Central,New York,Furniture,Tables,Table,1846.09,5,0.1,237.55,Standard Class,November,2022
+ORD-1442,2022-03-02,2022-03-07,CUST-386,Sarah Li,Consumer,West,New York,Furniture,Bookcases,Bookcase,1627.55,5,0.26,371.21,Same Day,March,2022
+ORD-1443,2023-04-11,2023-04-15,CUST-346,Sarah Harris,Home Office,West,Florida,Office Supplies,Art,Pen,193.83,7,0.16,35.97,Standard Class,April,2023
+ORD-1444,2025-01-13,2025-01-19,CUST-919,Amanda Jensen,Consumer,West,New York,Office Supplies,Binders,Binder,909.35,3,0.06,70.67,Second Class,January,2025
+ORD-1445,2025-02-15,2025-02-20,CUST-836,Rebecca Thompson,Consumer,West,New York,Technology,Phones,Phone,1319.34,10,0.28,149.74,Second Class,February,2025
+ORD-1446,2023-07-15,2023-07-17,CUST-897,David King,Consumer,East,Texas,Office Supplies,Paper,Paper,1535.56,7,0.29,169.94,Second Class,July,2023
+ORD-1447,2022-02-23,2022-02-26,CUST-181,Juan Romero,Home Office,South,Texas,Furniture,Bookcases,Bookcase,1219.1,10,0.07,117.57,Same Day,February,2022
+ORD-1448,2023-01-31,2023-02-02,CUST-133,Thomas Austin,Corporate,East,New York,Office Supplies,Binders,Binder,384.27,7,0.15,29.78,Same Day,January,2023
+ORD-1449,2024-06-18,2024-06-25,CUST-731,Kevin Williams,Corporate,Central,Florida,Furniture,Tables,Table,1520.4,2,0.05,366.32,Second Class,June,2024
+ORD-1450,2023-10-03,2023-10-07,CUST-726,Chad Wiley,Home Office,East,Illinois,Technology,Accessories,Monitor,1556.91,10,0.22,196.29,First Class,October,2023
+ORD-1451,2025-01-06,2025-01-10,CUST-852,Jeffrey Kline,Consumer,South,Illinois,Technology,Accessories,Monitor,1657.48,1,0.26,164.33,First Class,January,2025
+ORD-1452,2022-12-07,2022-12-11,CUST-401,John Becker,Home Office,East,Maharashtra,Furniture,Bookcases,Bookcase,890.32,5,0.23,95.43,Second Class,December,2022
+ORD-1453,2025-01-24,2025-01-26,CUST-502,Karen Marquez,Corporate,Central,Florida,Technology,Accessories,Monitor,199.07,9,0.03,40.96,First Class,January,2025
+ORD-1454,2023-10-26,2023-11-01,CUST-764,William Dawson,Home Office,West,Maharashtra,Furniture,Furnishings,Sofa,1188.82,4,0.26,80.88,First Class,October,2023
+ORD-1455,2024-11-13,2024-11-18,CUST-263,Thomas Powell Jr.,Corporate,South,California,Furniture,Chairs,Chair,1418.33,6,0.03,271.55,Second Class,November,2024
+ORD-1456,2024-05-09,2024-05-12,CUST-416,Catherine Ramos,Home Office,South,New York,Technology,Phones,Phone,341.01,3,0.05,65.61,Second Class,May,2024
+ORD-1457,2024-07-28,2024-08-01,CUST-975,Cynthia White,Corporate,East,Illinois,Furniture,Tables,Table,1921.66,1,0.19,193.36,Same Day,July,2024
+ORD-1458,2022-01-14,2022-01-16,CUST-660,Michael Torres,Corporate,West,California,Furniture,Tables,Table,1185.95,8,0.14,164.11,Second Class,January,2022
+ORD-1459,2025-03-29,2025-04-05,CUST-717,Diana Rodriguez,Corporate,Central,California,Furniture,Chairs,Chair,1313.49,1,0.04,74.19,First Class,March,2025
+ORD-1460,2025-03-18,2025-03-25,CUST-675,Nicholas Ray,Consumer,South,Maharashtra,Furniture,Furnishings,Sofa,1987.6,3,0.2,342.3,Standard Class,March,2025
+ORD-1461,2022-05-19,2022-05-26,CUST-537,Andrew Ochoa,Home Office,East,New York,Furniture,Chairs,Chair,1541.65,6,0.11,193.92,Same Day,May,2022
+ORD-1462,2023-03-06,2023-03-12,CUST-314,William Bradford,Home Office,East,California,Furniture,Chairs,Chair,1395.35,5,0.1,185.23,First Class,March,2023
+ORD-1463,2023-12-26,2023-12-28,CUST-729,Nicholas Decker,Home Office,South,Illinois,Technology,Machines,Printer,865.57,6,0.08,142.84,Same Day,December,2023
+ORD-1464,2022-01-04,2022-01-05,CUST-124,Brenda Hunter,Corporate,East,Maharashtra,Technology,Phones,Phone,1769.65,4,0.21,435.07,Second Class,January,2022
+ORD-1465,2023-03-11,2023-03-12,CUST-755,Kevin Garrett,Consumer,Central,New York,Office Supplies,Storage,Storage,839.8,6,0.1,177.37,First Class,March,2023
+ORD-1466,2023-11-14,2023-11-17,CUST-505,Brian Powers,Home Office,East,Texas,Technology,Machines,Printer,1023.25,6,0.23,74.46,Second Class,November,2023
+ORD-1467,2022-10-06,2022-10-10,CUST-259,Dana Acevedo,Home Office,South,Illinois,Technology,Machines,Printer,1846.11,8,0.27,386.67,Standard Class,October,2022
+ORD-1468,2023-10-09,2023-10-14,CUST-648,Michelle Miller,Consumer,West,Illinois,Technology,Accessories,Monitor,1857.02,1,0.25,204.03,Standard Class,October,2023
+ORD-1469,2024-02-08,2024-02-14,CUST-647,Sandra Montes,Consumer,South,Texas,Technology,Machines,Laptop,1939.83,5,0.25,228.57,First Class,February,2024
+ORD-1470,2023-05-02,2023-05-05,CUST-562,Michael Newman,Corporate,West,Illinois,Technology,Machines,Printer,1425.48,5,0.12,212.98,Standard Class,May,2023
+ORD-1471,2024-06-27,2024-07-02,CUST-125,Michael Lewis,Corporate,West,Texas,Furniture,Chairs,Chair,760.95,1,0.23,177.05,Standard Class,June,2024
+ORD-1472,2024-11-23,2024-11-29,CUST-235,Lisa Coffey,Consumer,East,Florida,Technology,Machines,Printer,1555.56,3,0.23,108.35,Same Day,November,2024
+ORD-1473,2022-06-28,2022-07-01,CUST-578,Kevin Poole,Consumer,East,Illinois,Office Supplies,Paper,Paper,28.14,1,0.21,4.75,Standard Class,June,2022
+ORD-1474,2023-07-21,2023-07-26,CUST-426,Craig Davis,Corporate,East,New York,Furniture,Bookcases,Bookcase,1284.92,4,0.1,113.73,Second Class,July,2023
+ORD-1475,2025-01-16,2025-01-19,CUST-662,Caitlin West DDS,Corporate,Central,Texas,Furniture,Bookcases,Bookcase,246.63,10,0.17,17.38,Standard Class,January,2025
+ORD-1476,2024-06-27,2024-06-28,CUST-233,Carol Keller,Consumer,South,Maharashtra,Office Supplies,Art,Pen,359.12,5,0.18,42.29,First Class,June,2024
+ORD-1477,2024-07-02,2024-07-07,CUST-464,Melissa Hawkins,Corporate,Central,Texas,Furniture,Furnishings,Sofa,126.52,7,0.12,24.16,First Class,July,2024
+ORD-1478,2024-08-11,2024-08-15,CUST-337,Peter Scott,Consumer,West,Illinois,Technology,Phones,Phone,203.97,8,0.03,22.86,Standard Class,August,2024
+ORD-1479,2024-07-17,2024-07-21,CUST-130,Ryan Smith,Consumer,South,California,Technology,Accessories,Monitor,383.04,6,0.24,86.75,Standard Class,July,2024
+ORD-1480,2022-09-18,2022-09-23,CUST-205,Kelly Barton,Corporate,East,New York,Technology,Accessories,Monitor,1694.62,5,0.23,289.59,First Class,September,2022
+ORD-1481,2022-11-22,2022-11-26,CUST-493,Brendan Spencer,Consumer,Central,Texas,Technology,Accessories,Monitor,813.62,7,0.07,80.34,Same Day,November,2022
+ORD-1482,2025-03-21,2025-03-28,CUST-598,Anna Wagner DDS,Consumer,South,New York,Technology,Machines,Printer,1098.16,4,0.05,201.97,First Class,March,2025
+ORD-1483,2024-02-16,2024-02-19,CUST-606,Victoria Landry,Home Office,East,California,Technology,Phones,Phone,629.91,7,0.02,45.2,Second Class,February,2024
+ORD-1484,2025-03-29,2025-04-02,CUST-300,Sandra Green,Consumer,Central,New York,Furniture,Chairs,Chair,1519.01,3,0.14,164.51,Standard Class,March,2025
+ORD-1485,2024-04-07,2024-04-14,CUST-230,Linda Foster,Corporate,East,New York,Technology,Machines,Printer,1980.77,10,0.0,489.81,First Class,April,2024
+ORD-1486,2024-03-18,2024-03-24,CUST-425,Martin Jennings,Home Office,South,Florida,Furniture,Bookcases,Bookcase,237.2,5,0.26,23.02,Same Day,March,2024
+ORD-1487,2024-01-08,2024-01-15,CUST-527,Roberto Bradley,Consumer,Central,Maharashtra,Technology,Phones,Phone,1331.73,8,0.04,214.52,Second Class,January,2024
+ORD-1488,2024-06-13,2024-06-15,CUST-186,Fernando Rush,Consumer,South,Florida,Furniture,Chairs,Chair,162.06,1,0.04,36.78,Same Day,June,2024
+ORD-1489,2023-12-29,2023-12-31,CUST-290,Michael Valdez,Corporate,East,Illinois,Office Supplies,Art,Pen,919.7,7,0.17,128.77,Same Day,December,2023
+ORD-1490,2024-01-22,2024-01-23,CUST-138,Janice Wilson,Home Office,South,Maharashtra,Office Supplies,Art,Pen,1430.02,5,0.12,227.71,Standard Class,January,2024
+ORD-1491,2023-07-27,2023-07-31,CUST-629,Michael Pearson DDS,Consumer,East,Texas,Furniture,Furnishings,Sofa,1924.24,2,0.04,377.65,Same Day,July,2023
+ORD-1492,2022-04-19,2022-04-22,CUST-647,Lindsey Anderson,Consumer,South,Florida,Office Supplies,Paper,Paper,1374.47,9,0.24,154.63,Same Day,April,2022
+ORD-1493,2023-09-15,2023-09-21,CUST-903,Edward Benton,Home Office,Central,California,Office Supplies,Binders,Binder,853.61,5,0.09,48.71,Same Day,September,2023
+ORD-1494,2023-08-11,2023-08-15,CUST-184,Chris Hancock,Consumer,East,New York,Office Supplies,Art,Pen,1154.26,5,0.24,201.84,Standard Class,August,2023
+ORD-1495,2022-12-24,2022-12-29,CUST-856,Diane Waters,Consumer,South,New York,Furniture,Bookcases,Bookcase,564.93,5,0.0,40.85,Second Class,December,2022
+ORD-1496,2022-06-22,2022-06-24,CUST-709,Brittany Duncan,Consumer,South,Florida,Technology,Phones,Phone,980.14,9,0.26,116.21,Same Day,June,2022
+ORD-1497,2023-12-08,2023-12-09,CUST-757,Scott Lopez,Corporate,East,California,Furniture,Furnishings,Sofa,1457.48,3,0.06,286.94,Second Class,December,2023
+ORD-1498,2024-12-26,2024-12-28,CUST-488,Ruben Jones,Home Office,South,Florida,Technology,Accessories,Monitor,962.94,8,0.22,193.06,Standard Class,December,2024
+ORD-1499,2024-12-21,2024-12-27,CUST-142,Kristen Foster,Consumer,Central,Florida,Furniture,Furnishings,Sofa,43.49,8,0.11,4.92,Standard Class,December,2024
+ORD-1500,2024-08-02,2024-08-09,CUST-791,Sheila Morris,Home Office,West,Maharashtra,Technology,Machines,Printer,548.83,2,0.08,91.56,Second Class,August,2024
+ORD-1501,2022-01-18,2022-01-25,CUST-169,Michelle Mcdonald,Consumer,South,California,Office Supplies,Binders,Binder,1361.88,3,0.09,70.98,First Class,January,2022
+ORD-1502,2022-07-08,2022-07-09,CUST-708,Shirley Waters,Home Office,West,Illinois,Office Supplies,Storage,Storage,716.0,5,0.08,40.67,First Class,July,2022
+ORD-1503,2025-03-05,2025-03-12,CUST-289,Brittany King,Consumer,West,New York,Office Supplies,Paper,Paper,191.05,10,0.04,34.63,Standard Class,March,2025
+ORD-1504,2023-10-25,2023-10-28,CUST-265,Debra Nguyen,Consumer,Central,California,Technology,Machines,Laptop,1284.79,5,0.23,242.11,Same Day,October,2023
+ORD-1505,2024-06-21,2024-06-22,CUST-603,Andrea Scott,Consumer,South,Texas,Technology,Machines,Printer,1992.0,5,0.29,205.04,Same Day,June,2024
+ORD-1506,2024-06-23,2024-06-29,CUST-365,Heather Bruce,Consumer,East,California,Furniture,Tables,Table,1090.45,7,0.07,194.83,First Class,June,2024
+ORD-1507,2022-01-02,2022-01-03,CUST-780,David Browning,Corporate,Central,Texas,Office Supplies,Binders,Binder,1558.93,1,0.27,124.36,Standard Class,January,2022
+ORD-1508,2022-05-24,2022-05-29,CUST-331,Sarah Baker,Consumer,South,Maharashtra,Technology,Machines,Laptop,1040.46,8,0.14,136.07,Same Day,May,2022
+ORD-1509,2022-07-05,2022-07-08,CUST-647,Jody Avery,Corporate,East,Florida,Furniture,Bookcases,Bookcase,680.21,5,0.12,120.03,Standard Class,July,2022
+ORD-1510,2023-09-05,2023-09-11,CUST-499,Charles Moore,Consumer,Central,Florida,Office Supplies,Art,Pen,369.7,1,0.29,67.34,First Class,September,2023
+ORD-1511,2023-05-04,2023-05-08,CUST-498,Juan Dennis,Consumer,Central,Florida,Office Supplies,Storage,Storage,1475.94,3,0.01,81.28,Same Day,May,2023
+ORD-1512,2022-08-31,2022-09-02,CUST-926,Christopher Jones,Home Office,South,Maharashtra,Furniture,Chairs,Chair,691.78,6,0.24,40.51,Second Class,August,2022
+ORD-1513,2022-02-09,2022-02-13,CUST-733,Jill Castro DVM,Consumer,West,Maharashtra,Office Supplies,Art,Pen,1851.14,1,0.22,273.56,Second Class,February,2022
+ORD-1514,2022-12-16,2022-12-23,CUST-705,Katherine Fisher,Consumer,East,California,Furniture,Tables,Table,1272.67,5,0.25,88.4,Same Day,December,2022
+ORD-1515,2024-04-03,2024-04-06,CUST-223,Ms. Amanda Rowe,Home Office,West,New York,Office Supplies,Art,Pen,144.96,4,0.13,30.78,Second Class,April,2024
+ORD-1516,2022-12-11,2022-12-17,CUST-478,Anthony Turner,Home Office,West,Florida,Furniture,Tables,Table,684.3,2,0.08,137.89,Second Class,December,2022
+ORD-1517,2024-09-24,2024-09-25,CUST-106,Cynthia Bailey,Consumer,West,California,Office Supplies,Paper,Paper,284.07,10,0.11,23.17,Standard Class,September,2024
+ORD-1518,2024-07-11,2024-07-15,CUST-344,Gary Robinson,Consumer,East,Illinois,Technology,Accessories,Monitor,1390.87,4,0.04,144.91,Second Class,July,2024
+ORD-1519,2023-12-14,2023-12-18,CUST-104,Taylor Rodriguez,Home Office,West,Texas,Office Supplies,Storage,Storage,1231.86,2,0.19,254.4,First Class,December,2023
+ORD-1520,2023-03-03,2023-03-06,CUST-154,Michael Wilson,Consumer,East,Texas,Office Supplies,Paper,Paper,1245.46,9,0.15,177.91,Same Day,March,2023
+ORD-1521,2023-03-06,2023-03-10,CUST-357,Mitchell Sanchez,Corporate,South,California,Technology,Phones,Phone,336.32,1,0.02,41.31,First Class,March,2023
+ORD-1522,2024-11-20,2024-11-21,CUST-172,Heather Trevino,Consumer,South,Illinois,Office Supplies,Paper,Paper,1851.23,3,0.05,103.32,Standard Class,November,2024
+ORD-1523,2023-04-12,2023-04-13,CUST-342,Charles Dunn,Home Office,South,Texas,Technology,Phones,Phone,1499.23,6,0.07,107.98,Same Day,April,2023
+ORD-1524,2023-03-19,2023-03-24,CUST-565,Shannon Fletcher,Consumer,South,New York,Furniture,Chairs,Chair,952.56,8,0.02,130.67,Second Class,March,2023
+ORD-1525,2025-03-10,2025-03-11,CUST-387,Julie Scott,Consumer,East,Florida,Technology,Phones,Phone,1271.4,5,0.06,95.92,Same Day,March,2025
+ORD-1526,2022-12-15,2022-12-20,CUST-666,Tara Clark,Consumer,East,Florida,Technology,Phones,Phone,1525.47,4,0.27,260.44,Same Day,December,2022
+ORD-1527,2023-05-21,2023-05-23,CUST-435,William Martin,Corporate,West,Illinois,Furniture,Furnishings,Sofa,1677.24,5,0.0,227.47,Second Class,May,2023
+ORD-1528,2024-10-29,2024-10-30,CUST-535,Mr. Steven Tucker,Home Office,South,Florida,Office Supplies,Paper,Paper,847.19,1,0.01,122.11,First Class,October,2024
+ORD-1529,2024-04-12,2024-04-14,CUST-235,Natasha Kennedy,Corporate,Central,Texas,Technology,Accessories,Monitor,496.21,9,0.23,93.6,First Class,April,2024
+ORD-1530,2025-04-10,2025-04-11,CUST-565,Jason Wright,Corporate,West,Maharashtra,Furniture,Furnishings,Sofa,1344.69,3,0.21,297.96,Same Day,April,2025
+ORD-1531,2023-11-13,2023-11-18,CUST-133,Peggy Patterson,Corporate,South,New York,Furniture,Bookcases,Bookcase,1261.09,1,0.26,80.89,Second Class,November,2023
+ORD-1532,2024-01-16,2024-01-17,CUST-213,Sheri Yu,Corporate,Central,Florida,Office Supplies,Paper,Paper,1248.5,6,0.22,76.11,First Class,January,2024
+ORD-1533,2023-02-24,2023-02-26,CUST-442,Pamela Lee,Consumer,East,Maharashtra,Technology,Machines,Printer,367.03,9,0.21,59.51,Same Day,February,2023
+ORD-1534,2024-10-28,2024-11-03,CUST-533,Keith Miller,Corporate,East,California,Office Supplies,Art,Pen,1511.28,4,0.1,346.97,Standard Class,October,2024
+ORD-1535,2024-12-25,2024-12-31,CUST-945,Daniel Taylor,Home Office,Central,Florida,Technology,Accessories,Monitor,982.73,9,0.25,141.55,Standard Class,December,2024
+ORD-1536,2023-01-02,2023-01-05,CUST-178,Lynn Davis,Consumer,West,New York,Office Supplies,Paper,Paper,392.94,8,0.03,50.35,First Class,January,2023
+ORD-1537,2023-08-24,2023-08-28,CUST-798,Kevin Anderson,Home Office,West,Florida,Office Supplies,Art,Pen,1002.73,4,0.16,175.93,Standard Class,August,2023
+ORD-1538,2023-04-21,2023-04-28,CUST-632,Megan Buck,Home Office,Central,Florida,Technology,Accessories,Monitor,1480.66,1,0.09,92.67,Standard Class,April,2023
+ORD-1539,2023-09-15,2023-09-20,CUST-235,Travis Lawrence,Corporate,West,New York,Office Supplies,Binders,Binder,982.57,9,0.25,136.63,Second Class,September,2023
+ORD-1540,2022-12-07,2022-12-12,CUST-264,Aaron Wood,Home Office,Central,Texas,Technology,Machines,Printer,1942.03,1,0.04,207.56,Second Class,December,2022
+ORD-1541,2022-09-17,2022-09-21,CUST-366,Scott Garcia,Corporate,West,Texas,Office Supplies,Art,Pen,339.28,2,0.01,38.45,First Class,September,2022
+ORD-1542,2022-11-29,2022-12-04,CUST-408,Brendan Rollins,Consumer,East,Florida,Office Supplies,Binders,Binder,1956.48,3,0.11,309.07,Same Day,November,2022
+ORD-1543,2024-11-05,2024-11-08,CUST-762,Reginald Odom,Home Office,Central,Florida,Furniture,Furnishings,Sofa,1857.07,3,0.0,367.14,Standard Class,November,2024
+ORD-1544,2024-09-07,2024-09-08,CUST-242,James Glenn,Home Office,East,New York,Office Supplies,Art,Pen,1603.16,8,0.1,116.17,First Class,September,2024
+ORD-1545,2023-02-04,2023-02-09,CUST-639,John Whitney,Consumer,Central,Texas,Technology,Phones,Phone,903.03,2,0.1,154.99,First Class,February,2023
+ORD-1546,2024-10-01,2024-10-04,CUST-717,Mary Houston,Home Office,East,Maharashtra,Furniture,Furnishings,Sofa,1360.59,2,0.29,175.36,Standard Class,October,2024
+ORD-1547,2023-08-06,2023-08-09,CUST-459,Kristen Savage,Corporate,South,Illinois,Technology,Phones,Phone,1437.61,7,0.11,179.08,First Class,August,2023
+ORD-1548,2024-05-18,2024-05-24,CUST-524,Mary Johnson,Consumer,East,Texas,Furniture,Furnishings,Sofa,1488.22,7,0.24,160.32,Second Class,May,2024
+ORD-1549,2024-02-09,2024-02-10,CUST-106,Dan Morris,Corporate,Central,Florida,Technology,Accessories,Monitor,1977.0,9,0.3,124.99,Second Class,February,2024
+ORD-1550,2023-08-16,2023-08-21,CUST-602,Michael Johnson,Consumer,Central,Illinois,Office Supplies,Storage,Storage,1426.29,3,0.06,308.73,Standard Class,August,2023
+ORD-1551,2024-08-25,2024-08-26,CUST-769,Amanda Jones,Home Office,Central,Florida,Technology,Accessories,Monitor,464.55,1,0.05,51.12,Second Class,August,2024
+ORD-1552,2024-01-11,2024-01-16,CUST-592,Elizabeth Hernandez,Home Office,South,New York,Technology,Phones,Phone,76.32,5,0.15,18.63,Same Day,January,2024
+ORD-1553,2025-04-06,2025-04-07,CUST-249,Derek Johns,Corporate,South,Maharashtra,Office Supplies,Paper,Paper,758.94,10,0.01,77.34,Second Class,April,2025
+ORD-1554,2023-12-31,2024-01-01,CUST-396,Jonathan Jones,Corporate,East,Illinois,Technology,Phones,Phone,124.72,6,0.13,28.99,Second Class,December,2023
+ORD-1555,2023-10-10,2023-10-17,CUST-965,Alexandra Hansen,Home Office,Central,New York,Office Supplies,Art,Pen,1534.08,10,0.23,243.52,Standard Class,October,2023
+ORD-1556,2024-09-20,2024-09-24,CUST-448,Carlos Bradley,Consumer,East,Texas,Furniture,Bookcases,Bookcase,1650.16,1,0.04,175.38,Second Class,September,2024
+ORD-1557,2024-12-12,2024-12-19,CUST-644,Jenna Jennings,Home Office,East,Florida,Office Supplies,Art,Pen,1666.52,9,0.18,360.44,Same Day,December,2024
+ORD-1558,2024-01-13,2024-01-15,CUST-936,George Lucas,Corporate,Central,Texas,Furniture,Chairs,Chair,1641.31,1,0.14,184.34,Standard Class,January,2024
+ORD-1559,2023-03-06,2023-03-08,CUST-180,Richard Collins,Corporate,East,California,Furniture,Chairs,Chair,460.27,3,0.21,51.31,First Class,March,2023
+ORD-1560,2022-05-02,2022-05-06,CUST-221,Hunter Murphy,Corporate,East,California,Technology,Accessories,Monitor,104.18,2,0.01,18.96,Standard Class,May,2022
+ORD-1561,2023-02-14,2023-02-16,CUST-786,Katherine Richardson,Corporate,East,California,Office Supplies,Paper,Paper,1514.01,2,0.28,137.9,Second Class,February,2023
+ORD-1562,2023-05-11,2023-05-16,CUST-683,Michael Gomez,Consumer,East,Illinois,Office Supplies,Binders,Binder,1898.61,6,0.11,419.65,First Class,May,2023
+ORD-1563,2022-01-09,2022-01-15,CUST-201,Jane Elliott,Consumer,South,New York,Office Supplies,Art,Pen,1437.31,5,0.05,288.62,Second Class,January,2022
+ORD-1564,2024-11-19,2024-11-21,CUST-517,Andrea Sandoval,Consumer,Central,California,Technology,Machines,Laptop,378.08,6,0.29,50.97,Same Day,November,2024
+ORD-1565,2022-03-25,2022-03-26,CUST-435,Christina Garza,Corporate,East,Florida,Furniture,Tables,Table,1001.72,6,0.21,161.7,Standard Class,March,2022
+ORD-1566,2024-05-26,2024-05-28,CUST-977,Daniel Morton,Consumer,South,Maharashtra,Technology,Machines,Printer,1380.35,8,0.07,181.46,Standard Class,May,2024
+ORD-1567,2024-12-06,2024-12-12,CUST-792,Denise Wood,Consumer,East,Texas,Furniture,Chairs,Chair,1997.47,8,0.2,258.22,Same Day,December,2024
+ORD-1568,2023-11-25,2023-11-27,CUST-709,Jose Bailey,Corporate,East,Texas,Technology,Machines,Laptop,1488.04,3,0.02,364.63,Same Day,November,2023
+ORD-1569,2024-03-30,2024-04-02,CUST-587,Dustin Baker,Home Office,South,Florida,Office Supplies,Storage,Storage,571.47,10,0.18,115.01,Standard Class,March,2024
+ORD-1570,2022-10-03,2022-10-04,CUST-201,Andrea Johnson,Home Office,East,California,Furniture,Furnishings,Sofa,233.91,5,0.15,22.49,Same Day,October,2022
+ORD-1571,2023-09-13,2023-09-18,CUST-738,Angela Park,Consumer,East,Maharashtra,Office Supplies,Paper,Paper,1944.7,7,0.18,224.4,Same Day,September,2023
+ORD-1572,2023-12-05,2023-12-12,CUST-980,Leslie Case,Home Office,East,California,Technology,Phones,Phone,601.25,8,0.15,61.53,Same Day,December,2023
+ORD-1573,2022-12-29,2023-01-03,CUST-775,Daniel West,Corporate,West,Florida,Furniture,Furnishings,Sofa,911.23,7,0.13,52.12,Same Day,December,2022
+ORD-1574,2024-10-01,2024-10-07,CUST-667,Jennifer Thompson,Home Office,South,Florida,Furniture,Bookcases,Bookcase,1437.13,8,0.23,235.36,Second Class,October,2024
+ORD-1575,2023-12-24,2023-12-31,CUST-391,Kimberly Brown,Corporate,East,California,Office Supplies,Paper,Paper,794.94,8,0.18,99.81,First Class,December,2023
+ORD-1576,2023-11-30,2023-12-04,CUST-199,Andrea Ramos,Corporate,Central,New York,Furniture,Bookcases,Bookcase,710.78,10,0.01,162.25,Same Day,November,2023
+ORD-1577,2022-06-23,2022-06-29,CUST-167,Mrs. Michelle Crane PhD,Corporate,East,New York,Technology,Machines,Laptop,1329.26,4,0.07,149.44,Second Class,June,2022
+ORD-1578,2023-07-01,2023-07-02,CUST-812,Teresa Allen,Corporate,East,New York,Furniture,Bookcases,Bookcase,94.01,7,0.17,21.65,Same Day,July,2023
+ORD-1579,2023-02-26,2023-03-01,CUST-608,Richard Norman,Home Office,Central,Texas,Office Supplies,Storage,Storage,658.39,2,0.24,46.09,Standard Class,February,2023
+ORD-1580,2023-08-12,2023-08-15,CUST-148,Robert Collins,Corporate,South,Texas,Technology,Accessories,Monitor,419.48,2,0.25,65.93,First Class,August,2023
+ORD-1581,2024-08-31,2024-09-04,CUST-314,Russell Rivera,Corporate,East,Maharashtra,Office Supplies,Paper,Paper,1191.89,5,0.02,250.58,Standard Class,August,2024
+ORD-1582,2023-05-30,2023-06-04,CUST-627,Sarah Graham,Corporate,West,California,Office Supplies,Binders,Binder,877.16,9,0.09,116.54,Second Class,May,2023
+ORD-1583,2024-06-07,2024-06-12,CUST-844,Colin Thomas,Home Office,East,Illinois,Office Supplies,Storage,Storage,441.65,8,0.08,78.43,Second Class,June,2024
+ORD-1584,2024-06-10,2024-06-14,CUST-426,Carol Sherman MD,Consumer,West,Florida,Technology,Accessories,Monitor,312.53,3,0.22,63.48,Standard Class,June,2024
+ORD-1585,2022-11-04,2022-11-06,CUST-128,Richard Valencia,Consumer,Central,Florida,Technology,Phones,Phone,527.76,10,0.07,51.56,Same Day,November,2022
+ORD-1586,2022-03-01,2022-03-04,CUST-908,Michelle Vaughn,Corporate,West,Maharashtra,Office Supplies,Storage,Storage,855.6,1,0.06,89.45,First Class,March,2022
+ORD-1587,2023-09-03,2023-09-10,CUST-165,Zachary Lester,Corporate,Central,Maharashtra,Office Supplies,Storage,Storage,1568.82,1,0.26,104.78,First Class,September,2023
+ORD-1588,2024-12-04,2024-12-10,CUST-948,Amber Flores,Home Office,Central,Florida,Technology,Phones,Phone,487.36,10,0.22,115.3,First Class,December,2024
+ORD-1589,2024-03-09,2024-03-16,CUST-866,Emily Espinoza,Home Office,West,Florida,Furniture,Chairs,Chair,1550.92,6,0.1,258.79,Second Class,March,2024
+ORD-1590,2022-04-25,2022-04-29,CUST-646,William Carroll,Corporate,East,New York,Furniture,Chairs,Chair,366.81,5,0.13,37.0,Same Day,April,2022
+ORD-1591,2023-09-24,2023-09-25,CUST-760,Shane Barr,Home Office,East,Maharashtra,Technology,Phones,Phone,1927.36,3,0.11,372.24,First Class,September,2023
+ORD-1592,2024-01-14,2024-01-21,CUST-801,Traci Adams,Consumer,West,Florida,Office Supplies,Art,Pen,520.91,7,0.09,125.9,Same Day,January,2024
+ORD-1593,2023-04-28,2023-05-01,CUST-315,Raymond Terrell,Consumer,South,Maharashtra,Furniture,Furnishings,Sofa,1856.46,5,0.09,440.47,Standard Class,April,2023
+ORD-1594,2024-10-03,2024-10-07,CUST-854,Amanda Allen,Corporate,Central,Maharashtra,Office Supplies,Storage,Storage,1582.85,5,0.26,339.74,Same Day,October,2024
+ORD-1595,2025-01-26,2025-02-01,CUST-434,Paul Williams,Corporate,East,California,Furniture,Tables,Table,1402.99,9,0.02,188.24,Second Class,January,2025
+ORD-1596,2023-09-18,2023-09-21,CUST-689,Angela Ayala,Consumer,East,Texas,Office Supplies,Storage,Storage,1586.22,3,0.0,142.78,Second Class,September,2023
+ORD-1597,2024-09-06,2024-09-13,CUST-852,Wayne Vang,Consumer,Central,Texas,Office Supplies,Art,Pen,1696.98,7,0.24,193.25,Standard Class,September,2024
+ORD-1598,2025-03-14,2025-03-16,CUST-121,Kimberly Abbott,Consumer,West,California,Technology,Phones,Phone,187.11,6,0.05,42.15,Same Day,March,2025
+ORD-1599,2023-06-17,2023-06-19,CUST-191,Thomas Perry,Corporate,West,Illinois,Furniture,Bookcases,Bookcase,1408.5,3,0.01,244.52,First Class,June,2023
+ORD-1600,2023-04-05,2023-04-11,CUST-308,Daniel Richards,Consumer,Central,New York,Furniture,Furnishings,Sofa,1551.25,8,0.25,230.87,Same Day,April,2023
+ORD-1601,2023-08-03,2023-08-09,CUST-793,Donna Nelson,Consumer,South,Texas,Technology,Phones,Phone,873.99,4,0.18,217.66,Same Day,August,2023
+ORD-1602,2023-05-24,2023-05-27,CUST-696,Mary Chapman,Home Office,South,California,Furniture,Chairs,Chair,594.58,5,0.07,83.36,First Class,May,2023
+ORD-1603,2024-05-16,2024-05-22,CUST-711,Jimmy Johnson,Corporate,East,California,Technology,Phones,Phone,1745.46,7,0.21,336.29,First Class,May,2024
+ORD-1604,2022-04-04,2022-04-05,CUST-359,Jason Harrington,Home Office,South,New York,Furniture,Bookcases,Bookcase,1863.51,8,0.27,464.66,Same Day,April,2022
+ORD-1605,2022-12-14,2022-12-19,CUST-604,Sonya Mayer,Corporate,South,Texas,Office Supplies,Binders,Binder,281.83,9,0.01,24.2,First Class,December,2022
+ORD-1606,2024-10-19,2024-10-26,CUST-954,Thomas Boyd,Corporate,Central,Florida,Technology,Accessories,Monitor,300.76,2,0.09,73.9,Standard Class,October,2024
+ORD-1607,2024-10-03,2024-10-10,CUST-254,Richard Holmes,Home Office,South,California,Technology,Machines,Printer,1043.61,7,0.27,118.04,Second Class,October,2024
+ORD-1608,2024-08-14,2024-08-18,CUST-218,Russell Chambers,Corporate,East,Florida,Furniture,Chairs,Chair,475.12,1,0.14,39.3,Standard Class,August,2024
+ORD-1609,2022-09-11,2022-09-14,CUST-195,Nicholas Martinez,Consumer,Central,Texas,Office Supplies,Storage,Storage,926.36,2,0.25,206.93,Second Class,September,2022
+ORD-1610,2022-01-09,2022-01-14,CUST-885,Casey Arnold,Home Office,West,Florida,Office Supplies,Binders,Binder,1135.23,10,0.06,283.35,First Class,January,2022
+ORD-1611,2022-09-07,2022-09-11,CUST-482,Calvin Adkins,Home Office,East,New York,Furniture,Furnishings,Sofa,1360.28,6,0.01,253.37,Second Class,September,2022
+ORD-1612,2022-01-12,2022-01-15,CUST-144,Gerald Coleman,Home Office,South,New York,Furniture,Chairs,Chair,931.26,8,0.14,224.47,Second Class,January,2022
+ORD-1613,2022-05-25,2022-05-30,CUST-716,Barbara Williams,Corporate,East,Florida,Furniture,Chairs,Chair,1607.08,5,0.1,98.2,Standard Class,May,2022
+ORD-1614,2022-11-30,2022-12-04,CUST-898,Brian Garcia,Corporate,Central,Maharashtra,Furniture,Tables,Table,1930.8,7,0.03,425.68,Second Class,November,2022
+ORD-1615,2022-09-26,2022-09-29,CUST-781,Steven Williams,Consumer,Central,Illinois,Furniture,Bookcases,Bookcase,991.87,7,0.22,232.43,Second Class,September,2022
+ORD-1616,2022-07-04,2022-07-11,CUST-532,John Pollard,Corporate,West,Florida,Technology,Accessories,Monitor,1773.12,8,0.08,301.55,Same Day,July,2022
+ORD-1617,2022-11-14,2022-11-18,CUST-639,Jennifer Bowman,Home Office,East,New York,Furniture,Chairs,Chair,1036.42,8,0.2,186.06,Same Day,November,2022
+ORD-1618,2023-09-08,2023-09-15,CUST-354,Daniel Parrish,Home Office,South,New York,Technology,Machines,Laptop,1816.27,8,0.09,448.32,First Class,September,2023
+ORD-1619,2022-07-13,2022-07-17,CUST-776,Jessica Jennings,Home Office,Central,New York,Office Supplies,Paper,Paper,1836.26,9,0.03,247.86,Standard Class,July,2022
+ORD-1620,2023-01-03,2023-01-10,CUST-286,Jason Parker,Corporate,East,California,Office Supplies,Paper,Paper,1541.92,1,0.03,281.12,Same Day,January,2023
+ORD-1621,2023-06-27,2023-06-30,CUST-992,Gail Patterson,Consumer,West,Texas,Office Supplies,Binders,Binder,641.61,8,0.23,89.82,First Class,June,2023
+ORD-1622,2024-03-19,2024-03-20,CUST-113,Barbara Matthews,Consumer,South,Florida,Office Supplies,Binders,Binder,1745.8,2,0.13,93.55,Same Day,March,2024
+ORD-1623,2024-03-19,2024-03-26,CUST-409,Maria Wright,Consumer,West,Texas,Office Supplies,Storage,Storage,619.54,10,0.11,114.47,First Class,March,2024
+ORD-1624,2022-10-25,2022-10-31,CUST-347,Dana Curtis,Corporate,West,California,Furniture,Chairs,Chair,1635.62,4,0.26,150.22,Standard Class,October,2022
+ORD-1625,2024-06-30,2024-07-04,CUST-582,Carl Cruz,Consumer,South,Illinois,Technology,Phones,Phone,958.5,1,0.03,220.92,Second Class,June,2024
+ORD-1626,2024-06-03,2024-06-07,CUST-968,Shawna Cox,Corporate,Central,California,Furniture,Bookcases,Bookcase,1147.47,7,0.02,59.18,Same Day,June,2024
+ORD-1627,2024-09-26,2024-09-28,CUST-831,Melissa Davis,Consumer,East,Florida,Technology,Accessories,Monitor,1036.44,10,0.28,239.43,Standard Class,September,2024
+ORD-1628,2023-12-12,2023-12-16,CUST-814,William Russo,Corporate,East,Texas,Office Supplies,Paper,Paper,550.34,7,0.27,40.39,Standard Class,December,2023
+ORD-1629,2023-11-26,2023-12-01,CUST-973,Bill Wilson,Home Office,South,Texas,Office Supplies,Art,Pen,949.1,8,0.07,89.16,Standard Class,November,2023
+ORD-1630,2022-11-28,2022-12-03,CUST-312,Christopher Murray,Corporate,East,Maharashtra,Office Supplies,Storage,Storage,1920.41,6,0.24,403.19,Same Day,November,2022
+ORD-1631,2024-10-08,2024-10-11,CUST-340,Robert Murphy,Consumer,East,California,Furniture,Tables,Table,414.98,10,0.15,86.6,Standard Class,October,2024
+ORD-1632,2022-03-07,2022-03-14,CUST-165,Courtney Stein,Corporate,South,California,Technology,Machines,Printer,1360.32,3,0.25,311.37,Second Class,March,2022
+ORD-1633,2025-02-14,2025-02-17,CUST-254,Patricia Mendez,Home Office,East,Maharashtra,Furniture,Tables,Table,983.0,6,0.24,200.41,First Class,February,2025
+ORD-1634,2022-07-28,2022-08-04,CUST-675,Dennis Miller,Consumer,East,Texas,Technology,Accessories,Monitor,1926.04,2,0.29,397.4,First Class,July,2022
+ORD-1635,2024-10-17,2024-10-23,CUST-991,Dr. David Calhoun DDS,Consumer,West,Maharashtra,Furniture,Bookcases,Bookcase,330.92,5,0.21,66.98,Standard Class,October,2024
+ORD-1636,2022-01-14,2022-01-16,CUST-954,Deanna Shields,Corporate,Central,New York,Technology,Phones,Phone,263.51,4,0.13,35.09,Second Class,January,2022
+ORD-1637,2022-11-07,2022-11-14,CUST-871,Sean Cross,Home Office,South,Texas,Furniture,Bookcases,Bookcase,757.42,7,0.11,138.61,Second Class,November,2022
+ORD-1638,2024-01-11,2024-01-12,CUST-553,Gabriel Curtis,Consumer,East,Maharashtra,Technology,Accessories,Monitor,1837.68,8,0.29,281.59,First Class,January,2024
+ORD-1639,2022-03-17,2022-03-23,CUST-756,Emily Pineda,Consumer,East,Maharashtra,Furniture,Bookcases,Bookcase,643.31,3,0.13,82.76,Standard Class,March,2022
+ORD-1640,2023-10-05,2023-10-08,CUST-108,Beth Lane,Corporate,West,Maharashtra,Technology,Accessories,Monitor,1773.85,9,0.26,344.68,Same Day,October,2023
+ORD-1641,2023-12-09,2023-12-16,CUST-900,Anthony Bush,Home Office,South,Texas,Technology,Phones,Phone,1777.41,10,0.24,320.66,Standard Class,December,2023
+ORD-1642,2022-09-16,2022-09-21,CUST-653,Jennifer Middleton,Corporate,West,California,Furniture,Chairs,Chair,1084.12,7,0.22,214.67,Standard Class,September,2022
+ORD-1643,2025-01-10,2025-01-15,CUST-364,Hailey Taylor,Consumer,Central,Maharashtra,Office Supplies,Binders,Binder,1518.95,3,0.01,346.42,Same Day,January,2025
+ORD-1644,2022-09-11,2022-09-12,CUST-874,Dylan Carter,Home Office,East,Florida,Office Supplies,Paper,Paper,1469.33,6,0.08,222.6,Standard Class,September,2022
+ORD-1645,2025-03-04,2025-03-10,CUST-742,Tiffany White,Home Office,West,New York,Office Supplies,Paper,Paper,917.23,4,0.24,227.29,Standard Class,March,2025
+ORD-1646,2024-11-23,2024-11-28,CUST-297,Amanda Gonzalez,Corporate,South,California,Technology,Phones,Phone,1434.41,9,0.22,101.91,Second Class,November,2024
+ORD-1647,2022-09-24,2022-09-28,CUST-319,Douglas Wells,Corporate,East,New York,Office Supplies,Storage,Storage,1660.31,2,0.03,224.1,Same Day,September,2022
+ORD-1648,2024-06-20,2024-06-26,CUST-601,Angel Collins,Home Office,South,Texas,Office Supplies,Storage,Storage,1746.59,10,0.15,235.24,Second Class,June,2024
+ORD-1649,2024-12-19,2024-12-20,CUST-811,Mrs. Victoria Flores MD,Consumer,South,Florida,Office Supplies,Art,Pen,979.83,8,0.04,187.05,First Class,December,2024
+ORD-1650,2024-04-16,2024-04-17,CUST-223,Mr. Connor Campbell,Corporate,Central,California,Office Supplies,Art,Pen,1889.26,6,0.28,139.34,Second Class,April,2024
+ORD-1651,2022-10-20,2022-10-22,CUST-902,Logan Monroe,Home Office,South,California,Furniture,Bookcases,Bookcase,623.75,6,0.09,91.81,Standard Class,October,2022
+ORD-1652,2022-05-19,2022-05-26,CUST-145,Virginia Thornton,Corporate,South,Illinois,Technology,Phones,Phone,382.49,8,0.0,61.01,Standard Class,May,2022
+ORD-1653,2022-09-29,2022-10-06,CUST-241,Ashley Johnson,Home Office,South,Florida,Office Supplies,Storage,Storage,1802.57,7,0.14,349.71,Same Day,September,2022
+ORD-1654,2023-04-22,2023-04-26,CUST-447,Lisa Marshall,Home Office,East,Maharashtra,Furniture,Bookcases,Bookcase,196.84,10,0.2,25.97,Same Day,April,2023
+ORD-1655,2023-09-25,2023-09-30,CUST-760,Audrey Jones,Consumer,East,Texas,Office Supplies,Binders,Binder,1298.91,3,0.21,213.54,First Class,September,2023
+ORD-1656,2024-12-25,2024-12-27,CUST-119,James Fleming,Corporate,West,Texas,Office Supplies,Art,Pen,1506.11,9,0.27,111.54,Same Day,December,2024
+ORD-1657,2023-11-28,2023-12-02,CUST-284,Keith Hayes,Corporate,East,Illinois,Furniture,Bookcases,Bookcase,815.56,1,0.15,193.1,Standard Class,November,2023
+ORD-1658,2023-01-10,2023-01-13,CUST-886,Kim Richardson,Consumer,West,New York,Technology,Machines,Printer,200.23,2,0.16,21.44,Same Day,January,2023
+ORD-1659,2023-09-03,2023-09-07,CUST-201,Chad Gardner,Corporate,West,Florida,Office Supplies,Art,Pen,136.65,6,0.05,26.33,Standard Class,September,2023
+ORD-1660,2025-04-15,2025-04-17,CUST-604,Robert James,Home Office,South,California,Technology,Accessories,Monitor,1884.32,2,0.02,184.52,Standard Class,April,2025
+ORD-1661,2023-04-24,2023-04-25,CUST-375,Kelly Rodriguez,Home Office,East,Texas,Furniture,Bookcases,Bookcase,940.35,7,0.02,52.45,Second Class,April,2023
+ORD-1662,2024-02-04,2024-02-09,CUST-272,Erin Ford,Consumer,South,Illinois,Technology,Accessories,Monitor,903.04,9,0.06,219.96,Same Day,February,2024
+ORD-1663,2022-01-02,2022-01-03,CUST-593,Brittany Mosley,Corporate,Central,Maharashtra,Furniture,Chairs,Chair,1629.03,10,0.09,398.16,Same Day,January,2022
+ORD-1664,2024-12-29,2025-01-03,CUST-171,Sarah Thompson,Corporate,East,Florida,Technology,Phones,Phone,1178.62,9,0.08,96.98,First Class,December,2024
+ORD-1665,2023-10-14,2023-10-20,CUST-450,Lisa Norman,Home Office,Central,Maharashtra,Furniture,Bookcases,Bookcase,1758.99,4,0.18,424.77,Same Day,October,2023
+ORD-1666,2023-11-04,2023-11-05,CUST-808,Lindsey Burns,Consumer,East,Illinois,Technology,Phones,Phone,1331.31,6,0.1,188.99,Same Day,November,2023
+ORD-1667,2024-09-28,2024-10-05,CUST-502,Larry Miranda,Home Office,East,Maharashtra,Furniture,Chairs,Chair,1351.96,7,0.17,255.92,First Class,September,2024
+ORD-1668,2024-02-10,2024-02-17,CUST-715,Krista Simon,Corporate,South,Texas,Office Supplies,Paper,Paper,1787.29,8,0.2,215.55,First Class,February,2024
+ORD-1669,2022-02-10,2022-02-17,CUST-387,Hannah Everett,Home Office,Central,Texas,Furniture,Furnishings,Sofa,753.55,4,0.13,71.06,First Class,February,2022
+ORD-1670,2024-01-14,2024-01-15,CUST-387,Melissa Walker,Corporate,West,California,Office Supplies,Binders,Binder,1620.66,4,0.07,241.09,Second Class,January,2024
+ORD-1671,2025-02-04,2025-02-06,CUST-775,Matthew Guerra MD,Home Office,West,California,Office Supplies,Storage,Storage,239.67,5,0.17,35.66,Second Class,February,2025
+ORD-1672,2023-07-16,2023-07-18,CUST-968,Peggy Garcia,Home Office,East,Maharashtra,Office Supplies,Paper,Paper,272.31,10,0.26,61.6,Standard Class,July,2023
+ORD-1673,2022-04-17,2022-04-24,CUST-430,Gwendolyn Conway,Corporate,South,New York,Office Supplies,Storage,Storage,23.87,7,0.19,5.7,First Class,April,2022
+ORD-1674,2023-04-05,2023-04-06,CUST-384,Alyssa Martin,Corporate,South,New York,Office Supplies,Storage,Storage,1001.24,9,0.23,227.04,First Class,April,2023
+ORD-1675,2023-04-08,2023-04-14,CUST-533,Ian Lee,Consumer,West,Texas,Technology,Phones,Phone,682.72,10,0.24,169.35,Second Class,April,2023
+ORD-1676,2022-02-19,2022-02-24,CUST-916,Angelica Hamilton,Home Office,Central,New York,Technology,Machines,Printer,144.43,2,0.01,19.7,Second Class,February,2022
+ORD-1677,2024-11-30,2024-12-07,CUST-342,Angelica Mcintyre,Consumer,South,California,Furniture,Furnishings,Sofa,491.95,6,0.25,105.44,Same Day,November,2024
+ORD-1678,2022-05-14,2022-05-21,CUST-230,Michael Lindsey,Consumer,South,California,Office Supplies,Paper,Paper,189.36,1,0.28,23.76,Standard Class,May,2022
+ORD-1679,2024-02-21,2024-02-25,CUST-198,Jeffrey Hansen,Home Office,South,Texas,Office Supplies,Storage,Storage,150.26,1,0.17,16.38,First Class,February,2024
+ORD-1680,2023-11-27,2023-12-03,CUST-791,Bill Gutierrez,Consumer,South,Illinois,Technology,Accessories,Monitor,939.13,7,0.26,163.26,Standard Class,November,2023
+ORD-1681,2023-02-01,2023-02-06,CUST-229,Matthew Alexander,Home Office,Central,New York,Office Supplies,Art,Pen,233.85,1,0.18,14.85,Same Day,February,2023
+ORD-1682,2023-10-01,2023-10-06,CUST-546,Martin Vang,Home Office,Central,New York,Technology,Accessories,Monitor,388.13,3,0.24,24.1,Second Class,October,2023
+ORD-1683,2024-11-26,2024-12-01,CUST-773,Mark Park DDS,Home Office,West,California,Furniture,Furnishings,Sofa,631.18,6,0.09,154.04,Second Class,November,2024
+ORD-1684,2023-02-17,2023-02-24,CUST-170,Jenna King,Corporate,West,Maharashtra,Office Supplies,Paper,Paper,855.68,4,0.29,152.41,Same Day,February,2023
+ORD-1685,2023-11-19,2023-11-24,CUST-406,Hector White,Corporate,Central,Texas,Office Supplies,Storage,Storage,1207.53,6,0.26,197.09,First Class,November,2023
+ORD-1686,2024-08-13,2024-08-18,CUST-318,David Cook,Consumer,South,Maharashtra,Technology,Machines,Laptop,1001.94,1,0.19,189.01,Standard Class,August,2024
+ORD-1687,2022-01-21,2022-01-22,CUST-466,Todd Vasquez,Consumer,East,Texas,Office Supplies,Storage,Storage,426.53,3,0.25,21.9,Standard Class,January,2022
+ORD-1688,2023-02-10,2023-02-13,CUST-278,Ashlee Martinez,Consumer,Central,Maharashtra,Technology,Phones,Phone,1270.04,6,0.01,71.04,Second Class,February,2023
+ORD-1689,2022-07-27,2022-07-28,CUST-951,Connor Schneider,Home Office,West,Florida,Technology,Phones,Phone,373.51,1,0.05,38.23,First Class,July,2022
+ORD-1690,2022-12-17,2022-12-22,CUST-918,Michelle Sanchez,Home Office,South,Maharashtra,Technology,Phones,Phone,624.04,4,0.11,77.67,First Class,December,2022
+ORD-1691,2024-02-14,2024-02-20,CUST-483,Kevin Shaw,Corporate,South,Maharashtra,Furniture,Tables,Table,1767.79,3,0.24,156.16,Second Class,February,2024
+ORD-1692,2022-04-20,2022-04-26,CUST-914,Judith Cunningham,Corporate,West,Illinois,Furniture,Tables,Table,1711.78,5,0.24,197.77,Same Day,April,2022
+ORD-1693,2024-11-08,2024-11-11,CUST-610,Heidi Schmidt,Home Office,South,Texas,Furniture,Chairs,Chair,1573.64,10,0.02,238.76,Standard Class,November,2024
+ORD-1694,2023-07-04,2023-07-09,CUST-510,Stephen Martinez,Home Office,East,Texas,Office Supplies,Binders,Binder,1060.44,8,0.21,157.96,Second Class,July,2023
+ORD-1695,2024-02-12,2024-02-17,CUST-260,James Cooper,Corporate,Central,Illinois,Furniture,Furnishings,Sofa,1729.07,7,0.07,233.43,First Class,February,2024
+ORD-1696,2024-08-10,2024-08-15,CUST-736,Jane Potts,Corporate,South,Florida,Furniture,Chairs,Chair,604.2,9,0.11,100.78,Same Day,August,2024
+ORD-1697,2023-01-03,2023-01-07,CUST-339,Drew Edwards,Corporate,East,New York,Technology,Accessories,Monitor,747.67,8,0.1,94.56,First Class,January,2023
+ORD-1698,2022-03-20,2022-03-25,CUST-305,Jessica Mckinney,Corporate,West,Maharashtra,Technology,Machines,Laptop,1576.03,4,0.03,101.29,Standard Class,March,2022
+ORD-1699,2022-10-10,2022-10-17,CUST-870,Kathryn Blankenship,Home Office,Central,California,Technology,Machines,Printer,1495.52,5,0.06,255.44,Standard Class,October,2022
+ORD-1700,2022-01-25,2022-01-29,CUST-769,Paul Long,Home Office,West,Florida,Technology,Machines,Printer,1570.59,7,0.28,336.69,Second Class,January,2022
+ORD-1701,2024-08-17,2024-08-23,CUST-933,Frank Dyer,Corporate,Central,California,Furniture,Tables,Table,959.39,9,0.18,154.0,Standard Class,August,2024
+ORD-1702,2025-02-17,2025-02-18,CUST-483,Michelle Robbins,Consumer,West,New York,Furniture,Furnishings,Sofa,1544.86,7,0.06,216.27,First Class,February,2025
+ORD-1703,2025-01-06,2025-01-09,CUST-433,Debra Gutierrez,Home Office,East,Illinois,Technology,Machines,Printer,692.85,7,0.13,138.93,First Class,January,2025
+ORD-1704,2025-03-21,2025-03-28,CUST-500,Jonathan Wilson,Corporate,West,Florida,Furniture,Tables,Table,1954.94,6,0.17,410.2,First Class,March,2025
+ORD-1705,2023-09-16,2023-09-17,CUST-275,Christine Wilson,Consumer,West,California,Office Supplies,Storage,Storage,392.91,2,0.1,95.24,Same Day,September,2023
+ORD-1706,2024-12-09,2024-12-10,CUST-565,Cameron Calderon,Consumer,Central,Illinois,Furniture,Tables,Table,414.02,7,0.09,40.0,First Class,December,2024
+ORD-1707,2022-09-22,2022-09-27,CUST-528,Melanie Flores DVM,Corporate,East,Florida,Furniture,Bookcases,Bookcase,1722.22,7,0.12,426.97,Second Class,September,2022
+ORD-1708,2023-09-28,2023-10-03,CUST-307,Warren Williams,Home Office,South,New York,Furniture,Tables,Table,633.32,8,0.05,104.51,Second Class,September,2023
+ORD-1709,2023-11-05,2023-11-10,CUST-602,Steven Castillo,Corporate,South,Illinois,Furniture,Tables,Table,902.55,7,0.18,89.68,First Class,November,2023
+ORD-1710,2023-09-02,2023-09-06,CUST-727,Derek Cannon,Consumer,South,Texas,Office Supplies,Paper,Paper,590.07,8,0.1,128.95,Second Class,September,2023
+ORD-1711,2022-03-31,2022-04-02,CUST-991,Brittany Allen,Consumer,Central,Maharashtra,Office Supplies,Storage,Storage,926.5,3,0.21,64.03,Standard Class,March,2022
+ORD-1712,2025-02-06,2025-02-07,CUST-477,Cody Stark,Consumer,East,Illinois,Office Supplies,Paper,Paper,1402.13,4,0.27,185.44,Standard Class,February,2025
+ORD-1713,2022-05-30,2022-06-05,CUST-811,John Weaver DDS,Home Office,South,Florida,Technology,Accessories,Monitor,346.38,4,0.15,49.34,Standard Class,May,2022
+ORD-1714,2022-10-07,2022-10-10,CUST-786,Sydney Ball,Home Office,South,Florida,Office Supplies,Storage,Storage,1714.43,7,0.01,171.65,Same Day,October,2022
+ORD-1715,2024-08-22,2024-08-29,CUST-385,Wendy Stevens,Consumer,West,California,Furniture,Chairs,Chair,1105.89,4,0.21,152.11,First Class,August,2024
+ORD-1716,2022-01-23,2022-01-29,CUST-379,Juan Taylor,Consumer,South,New York,Furniture,Bookcases,Bookcase,265.82,7,0.05,48.98,Second Class,January,2022
+ORD-1717,2024-12-06,2024-12-12,CUST-778,Edward Arnold,Home Office,East,Florida,Furniture,Chairs,Chair,1787.52,9,0.06,338.46,Standard Class,December,2024
+ORD-1718,2023-05-27,2023-05-30,CUST-344,George Medina,Consumer,East,California,Technology,Machines,Laptop,1204.45,1,0.23,245.01,Same Day,May,2023
+ORD-1719,2022-07-17,2022-07-24,CUST-955,Melinda Montes,Home Office,West,Maharashtra,Furniture,Chairs,Chair,687.49,4,0.2,43.06,Second Class,July,2022
+ORD-1720,2023-03-01,2023-03-06,CUST-504,Fred Reed,Corporate,East,Texas,Furniture,Furnishings,Sofa,1034.75,6,0.1,181.45,Second Class,March,2023
+ORD-1721,2024-03-08,2024-03-10,CUST-569,Anna West,Consumer,East,Maharashtra,Furniture,Bookcases,Bookcase,660.27,1,0.12,74.77,Standard Class,March,2024
+ORD-1722,2024-10-20,2024-10-21,CUST-829,Kathy Hall,Home Office,West,New York,Office Supplies,Binders,Binder,107.0,4,0.12,21.78,First Class,October,2024
+ORD-1723,2022-09-30,2022-10-03,CUST-279,Michael Jacobs,Home Office,Central,Maharashtra,Office Supplies,Binders,Binder,1963.2,7,0.2,479.95,Same Day,September,2022
+ORD-1724,2023-04-22,2023-04-27,CUST-701,Kristie Chavez,Home Office,East,Texas,Furniture,Bookcases,Bookcase,54.94,10,0.13,8.36,First Class,April,2023
+ORD-1725,2022-05-03,2022-05-05,CUST-483,Heather Clark,Corporate,Central,Texas,Office Supplies,Paper,Paper,631.52,7,0.23,109.85,Second Class,May,2022
+ORD-1726,2024-06-27,2024-07-03,CUST-998,Jonathan Bush,Corporate,West,New York,Technology,Phones,Phone,1291.24,4,0.28,219.01,Standard Class,June,2024
+ORD-1727,2022-02-18,2022-02-20,CUST-967,Heather Thomas,Home Office,Central,New York,Office Supplies,Paper,Paper,1051.33,7,0.19,113.22,Second Class,February,2022
+ORD-1728,2023-04-01,2023-04-06,CUST-993,Bailey Poole,Corporate,Central,Texas,Furniture,Chairs,Chair,1815.13,4,0.24,343.52,Same Day,April,2023
+ORD-1729,2022-10-17,2022-10-19,CUST-228,Troy Cooper,Consumer,West,Illinois,Office Supplies,Paper,Paper,147.94,8,0.02,13.09,Second Class,October,2022
+ORD-1730,2023-05-17,2023-05-21,CUST-280,Melissa Acosta,Home Office,West,New York,Furniture,Chairs,Chair,863.95,8,0.09,167.9,Standard Class,May,2023
+ORD-1731,2022-06-13,2022-06-16,CUST-507,Justin Anderson,Corporate,West,Florida,Office Supplies,Storage,Storage,1936.1,4,0.08,399.34,Same Day,June,2022
+ORD-1732,2022-06-20,2022-06-27,CUST-407,Margaret Ross,Home Office,West,Illinois,Technology,Accessories,Monitor,1525.44,8,0.01,192.64,Second Class,June,2022
+ORD-1733,2024-09-11,2024-09-12,CUST-441,Dawn Shannon,Consumer,South,Texas,Technology,Accessories,Monitor,938.03,8,0.08,152.36,Second Class,September,2024
+ORD-1734,2024-04-08,2024-04-12,CUST-504,Andre Robertson,Home Office,Central,Florida,Furniture,Chairs,Chair,45.41,9,0.22,5.67,Same Day,April,2024
+ORD-1735,2025-03-04,2025-03-06,CUST-298,Michael Campbell,Corporate,Central,Maharashtra,Technology,Machines,Laptop,829.4,1,0.3,62.12,Standard Class,March,2025
+ORD-1736,2024-05-18,2024-05-24,CUST-352,Jennifer Mason,Consumer,South,California,Office Supplies,Storage,Storage,1277.26,6,0.21,230.14,Standard Class,May,2024
+ORD-1737,2022-10-29,2022-11-01,CUST-353,James Morrow,Home Office,West,California,Office Supplies,Paper,Paper,1400.99,3,0.08,197.67,First Class,October,2022
+ORD-1738,2023-01-22,2023-01-26,CUST-269,Keith Bailey,Corporate,Central,Maharashtra,Furniture,Furnishings,Sofa,807.38,10,0.29,53.34,Standard Class,January,2023
+ORD-1739,2022-07-02,2022-07-03,CUST-751,Brittany Hayden,Home Office,Central,Texas,Office Supplies,Storage,Storage,1180.44,7,0.23,277.24,Standard Class,July,2022
+ORD-1740,2022-12-11,2022-12-18,CUST-603,Nichole Vance,Consumer,East,California,Office Supplies,Art,Pen,1861.43,7,0.21,95.46,Same Day,December,2022
+ORD-1741,2022-10-03,2022-10-05,CUST-598,Phillip Scott,Consumer,East,Florida,Office Supplies,Storage,Storage,1315.95,7,0.05,164.4,Second Class,October,2022
+ORD-1742,2024-04-17,2024-04-21,CUST-741,Michael Prince,Home Office,East,Maharashtra,Furniture,Tables,Table,136.78,3,0.24,12.09,Second Class,April,2024
+ORD-1743,2025-04-14,2025-04-16,CUST-589,John Wood,Corporate,East,California,Furniture,Bookcases,Bookcase,189.7,2,0.08,22.47,First Class,April,2025
+ORD-1744,2022-01-15,2022-01-19,CUST-717,Aaron Oliver,Home Office,Central,Florida,Technology,Machines,Laptop,1337.34,1,0.03,206.57,Same Day,January,2022
+ORD-1745,2024-01-10,2024-01-16,CUST-508,Kelly Avery,Corporate,East,New York,Technology,Accessories,Monitor,686.37,6,0.3,146.45,Standard Class,January,2024
+ORD-1746,2022-10-12,2022-10-13,CUST-716,Chelsea Mercado,Consumer,Central,Maharashtra,Furniture,Chairs,Chair,924.7,7,0.22,210.46,Second Class,October,2022
+ORD-1747,2022-01-07,2022-01-13,CUST-932,Tracey Serrano,Corporate,East,Maharashtra,Technology,Accessories,Monitor,1244.34,8,0.15,226.53,Standard Class,January,2022
+ORD-1748,2022-06-16,2022-06-19,CUST-538,Angela Jones,Corporate,East,Maharashtra,Furniture,Bookcases,Bookcase,1362.3,4,0.18,177.14,Same Day,June,2022
+ORD-1749,2024-10-30,2024-10-31,CUST-230,Barry Landry,Corporate,East,New York,Technology,Phones,Phone,1429.65,9,0.26,295.9,Same Day,October,2024
+ORD-1750,2023-03-10,2023-03-12,CUST-871,Christopher Serrano,Home Office,East,California,Furniture,Furnishings,Sofa,1911.0,8,0.2,187.62,Same Day,March,2023
+ORD-1751,2023-03-28,2023-04-03,CUST-363,Deborah Taylor,Home Office,South,Maharashtra,Office Supplies,Paper,Paper,337.27,6,0.27,68.55,First Class,March,2023
+ORD-1752,2023-04-04,2023-04-09,CUST-884,Heidi Morris,Home Office,East,Maharashtra,Office Supplies,Art,Pen,1847.02,8,0.03,347.9,Standard Class,April,2023
+ORD-1753,2023-04-23,2023-04-25,CUST-365,Jennifer Richard,Consumer,Central,California,Technology,Accessories,Monitor,1314.76,9,0.29,180.64,First Class,April,2023
+ORD-1754,2024-01-24,2024-01-26,CUST-973,Catherine Reyes,Corporate,South,Illinois,Furniture,Bookcases,Bookcase,1486.35,4,0.22,108.83,First Class,January,2024
+ORD-1755,2023-10-17,2023-10-24,CUST-473,Wendy Horton,Home Office,West,Illinois,Technology,Machines,Laptop,1188.32,4,0.25,292.29,Second Class,October,2023
+ORD-1756,2023-08-31,2023-09-07,CUST-324,Manuel Norris,Corporate,South,Texas,Furniture,Furnishings,Sofa,38.19,8,0.09,8.14,Standard Class,August,2023
+ORD-1757,2023-07-15,2023-07-22,CUST-823,Rodney Obrien,Home Office,South,Maharashtra,Furniture,Chairs,Chair,1205.78,5,0.15,226.35,Second Class,July,2023
+ORD-1758,2022-11-09,2022-11-16,CUST-833,Cassidy Khan,Consumer,West,Maharashtra,Technology,Machines,Printer,1414.2,7,0.02,299.87,First Class,November,2022
+ORD-1759,2022-11-23,2022-11-24,CUST-661,Diane Ford,Corporate,Central,Florida,Furniture,Furnishings,Sofa,1460.24,5,0.3,265.54,Same Day,November,2022
+ORD-1760,2023-02-04,2023-02-10,CUST-976,James Martin,Home Office,South,California,Technology,Accessories,Monitor,794.3,9,0.22,84.57,Second Class,February,2023
+ORD-1761,2022-10-09,2022-10-13,CUST-812,Chad Johnson,Corporate,Central,Texas,Technology,Machines,Laptop,1702.62,5,0.14,140.87,Second Class,October,2022
+ORD-1762,2022-07-28,2022-08-03,CUST-904,Joshua Gross,Consumer,South,Florida,Furniture,Tables,Table,1475.93,1,0.11,326.52,Second Class,July,2022
+ORD-1763,2024-11-21,2024-11-27,CUST-446,Lynn Williams,Home Office,South,Texas,Furniture,Chairs,Chair,724.06,8,0.05,43.8,Same Day,November,2024
+ORD-1764,2022-12-20,2022-12-26,CUST-863,Scott Morris,Corporate,East,Florida,Furniture,Chairs,Chair,255.23,7,0.15,47.88,Same Day,December,2022
+ORD-1765,2024-11-09,2024-11-11,CUST-123,Jeffrey Smith,Home Office,South,New York,Technology,Accessories,Monitor,747.3,2,0.03,55.61,First Class,November,2024
+ORD-1766,2023-10-29,2023-10-30,CUST-830,Nathan Williams,Home Office,West,Florida,Office Supplies,Art,Pen,780.24,7,0.09,58.55,First Class,October,2023
+ORD-1767,2022-09-12,2022-09-19,CUST-871,Michael Johnston,Consumer,East,Texas,Technology,Accessories,Monitor,146.58,10,0.16,31.33,Second Class,September,2022
+ORD-1768,2022-11-27,2022-11-28,CUST-675,John Rodriguez,Corporate,East,California,Furniture,Furnishings,Sofa,1605.02,2,0.01,264.85,First Class,November,2022
+ORD-1769,2022-01-01,2022-01-03,CUST-407,John Joseph,Consumer,Central,Maharashtra,Office Supplies,Binders,Binder,739.85,9,0.05,181.57,Same Day,January,2022
+ORD-1770,2025-01-07,2025-01-12,CUST-314,Robert Richardson,Home Office,East,Maharashtra,Furniture,Furnishings,Sofa,1396.3,9,0.27,348.18,First Class,January,2025
+ORD-1771,2022-10-02,2022-10-07,CUST-665,Ronnie Callahan,Consumer,Central,New York,Furniture,Chairs,Chair,392.39,5,0.26,36.51,Second Class,October,2022
+ORD-1772,2022-12-01,2022-12-05,CUST-567,Lauren Rodgers,Consumer,Central,Maharashtra,Office Supplies,Storage,Storage,167.23,5,0.08,30.09,Same Day,December,2022
+ORD-1773,2023-01-30,2023-02-05,CUST-481,Melinda Burton,Home Office,West,Florida,Office Supplies,Art,Pen,1081.09,2,0.19,112.3,Second Class,January,2023
+ORD-1774,2024-12-24,2024-12-25,CUST-800,Mrs. Desiree Valencia,Home Office,South,California,Technology,Accessories,Monitor,770.3,10,0.07,80.13,Standard Class,December,2024
+ORD-1775,2023-04-08,2023-04-11,CUST-110,Rebecca Butler,Consumer,South,Texas,Office Supplies,Paper,Paper,738.38,6,0.23,58.53,Same Day,April,2023
+ORD-1776,2022-07-15,2022-07-20,CUST-457,Sarah Perez,Home Office,Central,Illinois,Furniture,Chairs,Chair,367.95,5,0.18,77.77,Standard Class,July,2022
+ORD-1777,2023-01-06,2023-01-09,CUST-925,Jacqueline Walsh,Home Office,South,Florida,Office Supplies,Paper,Paper,1795.21,3,0.1,359.71,Second Class,January,2023
+ORD-1778,2025-03-08,2025-03-14,CUST-373,Elizabeth Burgess,Consumer,Central,Maharashtra,Technology,Machines,Laptop,1379.58,3,0.2,108.34,Second Class,March,2025
+ORD-1779,2024-08-17,2024-08-22,CUST-393,Robert Harrison,Corporate,South,Illinois,Office Supplies,Storage,Storage,1419.44,3,0.13,171.47,Second Class,August,2024
+ORD-1780,2022-06-12,2022-06-13,CUST-847,Rickey Stein,Consumer,East,Texas,Technology,Machines,Laptop,1895.96,7,0.23,415.31,First Class,June,2022
+ORD-1781,2024-05-18,2024-05-24,CUST-620,Bridget Clark,Home Office,West,Florida,Furniture,Bookcases,Bookcase,1117.24,8,0.24,58.25,Same Day,May,2024
+ORD-1782,2022-01-15,2022-01-21,CUST-535,Tracy Harris,Home Office,Central,Texas,Office Supplies,Paper,Paper,822.83,10,0.06,177.96,First Class,January,2022
+ORD-1783,2024-01-22,2024-01-29,CUST-236,John Washington,Home Office,Central,California,Office Supplies,Storage,Storage,1930.0,9,0.27,163.98,Same Day,January,2024
+ORD-1784,2025-01-09,2025-01-16,CUST-884,Christopher Warren,Consumer,Central,New York,Technology,Accessories,Monitor,357.56,2,0.1,66.44,Same Day,January,2025
+ORD-1785,2024-11-21,2024-11-28,CUST-136,Thomas Hurst,Corporate,South,California,Technology,Machines,Printer,441.87,10,0.12,103.67,Standard Class,November,2024
+ORD-1786,2023-01-17,2023-01-21,CUST-463,Judith Duke,Consumer,East,Florida,Furniture,Furnishings,Sofa,670.53,6,0.03,80.43,Same Day,January,2023
+ORD-1787,2022-01-15,2022-01-17,CUST-887,Alexandria Rose,Home Office,Central,Texas,Furniture,Chairs,Chair,1067.61,3,0.12,248.35,Same Day,January,2022
+ORD-1788,2023-07-06,2023-07-07,CUST-549,Scott Walsh,Home Office,South,Texas,Technology,Machines,Printer,612.58,7,0.27,96.35,Second Class,July,2023
+ORD-1789,2022-10-01,2022-10-05,CUST-531,Laura Gonzales,Home Office,Central,California,Technology,Accessories,Monitor,31.5,4,0.03,3.37,Second Class,October,2022
+ORD-1790,2024-10-11,2024-10-18,CUST-798,Antonio Wilson,Home Office,West,New York,Office Supplies,Art,Pen,1897.78,5,0.04,280.52,Same Day,October,2024
+ORD-1791,2023-12-06,2023-12-11,CUST-113,Travis Wallace,Home Office,West,California,Office Supplies,Storage,Storage,280.21,2,0.24,21.08,Standard Class,December,2023
+ORD-1792,2024-05-28,2024-05-30,CUST-732,John Thomas,Consumer,West,Texas,Technology,Machines,Laptop,879.97,5,0.08,58.54,Standard Class,May,2024
+ORD-1793,2024-08-28,2024-09-03,CUST-901,Lisa Bullock,Consumer,West,Texas,Furniture,Bookcases,Bookcase,1988.63,4,0.2,270.12,Second Class,August,2024
+ORD-1794,2022-10-27,2022-10-31,CUST-118,Lauren Delacruz,Home Office,West,California,Furniture,Chairs,Chair,281.95,1,0.08,24.93,First Class,October,2022
+ORD-1795,2022-05-06,2022-05-11,CUST-537,Stephanie Alvarez,Home Office,East,New York,Technology,Accessories,Monitor,1059.44,4,0.07,143.25,First Class,May,2022
+ORD-1796,2022-04-08,2022-04-10,CUST-141,Annette Murphy,Consumer,East,Maharashtra,Technology,Machines,Printer,575.5,6,0.21,57.2,Standard Class,April,2022
+ORD-1797,2024-10-03,2024-10-06,CUST-442,Tonya Johnson,Corporate,East,California,Furniture,Bookcases,Bookcase,954.68,10,0.03,83.03,First Class,October,2024
+ORD-1798,2024-02-01,2024-02-03,CUST-765,Brandon Murphy,Corporate,West,Illinois,Office Supplies,Art,Pen,675.8,6,0.22,113.39,Same Day,February,2024
+ORD-1799,2023-01-26,2023-01-28,CUST-821,Dale Zuniga,Corporate,East,California,Furniture,Chairs,Chair,278.36,10,0.04,46.57,Standard Class,January,2023
+ORD-1800,2022-09-19,2022-09-21,CUST-528,Rachel Moore,Home Office,Central,Illinois,Technology,Accessories,Monitor,1979.5,4,0.16,159.81,Standard Class,September,2022
+ORD-1801,2024-05-08,2024-05-13,CUST-615,Maria Singleton,Consumer,West,Illinois,Technology,Accessories,Monitor,1267.13,2,0.27,80.52,Standard Class,May,2024
+ORD-1802,2023-01-25,2023-01-31,CUST-934,Katherine Martin,Corporate,South,Maharashtra,Office Supplies,Art,Pen,593.52,10,0.02,145.11,First Class,January,2023
+ORD-1803,2023-07-11,2023-07-13,CUST-288,Jason Nelson DDS,Consumer,West,Illinois,Furniture,Furnishings,Sofa,1506.44,7,0.17,192.9,Second Class,July,2023
+ORD-1804,2024-12-11,2024-12-14,CUST-410,William Lamb,Consumer,Central,Maharashtra,Office Supplies,Paper,Paper,1760.73,9,0.14,337.27,Standard Class,December,2024
+ORD-1805,2022-10-31,2022-11-03,CUST-236,Christopher Maldonado,Corporate,East,Maharashtra,Office Supplies,Paper,Paper,358.8,1,0.16,38.88,Second Class,October,2022
+ORD-1806,2023-10-27,2023-10-28,CUST-822,Dr. David Hansen,Home Office,Central,Maharashtra,Furniture,Chairs,Chair,22.77,6,0.19,5.57,Second Class,October,2023
+ORD-1807,2023-12-30,2024-01-01,CUST-848,Nicholas James,Corporate,West,New York,Technology,Machines,Printer,662.78,1,0.19,34.52,First Class,December,2023
+ORD-1808,2025-02-02,2025-02-04,CUST-936,Colin Moreno,Corporate,West,New York,Office Supplies,Paper,Paper,1450.75,7,0.28,147.21,Standard Class,February,2025
+ORD-1809,2022-10-31,2022-11-04,CUST-195,Aaron Benson,Corporate,West,Florida,Furniture,Furnishings,Sofa,328.17,4,0.22,44.89,Second Class,October,2022
+ORD-1810,2022-11-30,2022-12-02,CUST-937,Nicholas Martinez,Corporate,West,California,Furniture,Tables,Table,1147.92,3,0.19,62.23,Second Class,November,2022
+ORD-1811,2022-01-25,2022-01-30,CUST-202,Lisa Cherry,Corporate,South,California,Furniture,Furnishings,Sofa,505.6,7,0.03,78.55,First Class,January,2022
+ORD-1812,2022-01-28,2022-02-04,CUST-109,Patricia Garcia,Consumer,Central,Maharashtra,Furniture,Chairs,Chair,281.71,2,0.08,66.97,First Class,January,2022
+ORD-1813,2023-09-22,2023-09-25,CUST-590,Amanda White,Consumer,West,California,Furniture,Tables,Table,971.24,10,0.27,206.96,Standard Class,September,2023
+ORD-1814,2024-11-13,2024-11-20,CUST-525,Seth Riley,Consumer,East,Texas,Office Supplies,Paper,Paper,61.99,1,0.03,6.78,First Class,November,2024
+ORD-1815,2024-02-27,2024-03-04,CUST-832,Joshua Williams,Consumer,South,Texas,Furniture,Furnishings,Sofa,783.06,6,0.2,74.53,First Class,February,2024
+ORD-1816,2022-08-31,2022-09-03,CUST-186,David Henry,Consumer,West,Texas,Furniture,Chairs,Chair,1913.8,5,0.11,331.35,Same Day,August,2022
+ORD-1817,2023-09-10,2023-09-15,CUST-937,Paul Reed,Corporate,Central,California,Office Supplies,Binders,Binder,1207.23,7,0.05,221.47,Standard Class,September,2023
+ORD-1818,2022-11-01,2022-11-08,CUST-771,Kelsey Owens,Consumer,Central,Texas,Technology,Machines,Printer,1867.11,2,0.24,415.14,Same Day,November,2022
+ORD-1819,2023-07-25,2023-07-27,CUST-192,Jason Graham,Corporate,West,Texas,Technology,Accessories,Monitor,1633.01,2,0.17,395.05,Same Day,July,2023
+ORD-1820,2023-11-14,2023-11-16,CUST-921,Henry Allen,Home Office,West,Florida,Technology,Machines,Printer,998.53,8,0.21,132.59,Same Day,November,2023
+ORD-1821,2024-02-27,2024-02-28,CUST-694,Alyssa Torres,Home Office,South,Illinois,Office Supplies,Storage,Storage,1086.72,8,0.16,232.86,Second Class,February,2024
+ORD-1822,2024-01-13,2024-01-18,CUST-585,Sean Carter,Consumer,East,California,Office Supplies,Paper,Paper,485.68,1,0.06,106.91,Standard Class,January,2024
+ORD-1823,2024-05-12,2024-05-14,CUST-315,Lisa Navarro,Consumer,East,Maharashtra,Technology,Phones,Phone,603.5,3,0.25,96.74,Second Class,May,2024
+ORD-1824,2022-04-21,2022-04-27,CUST-208,Crystal Manning,Home Office,East,Florida,Furniture,Tables,Table,767.37,1,0.21,103.55,Second Class,April,2022
+ORD-1825,2024-05-02,2024-05-04,CUST-883,David Camacho,Consumer,South,Maharashtra,Furniture,Tables,Table,743.18,2,0.07,39.01,Second Class,May,2024
+ORD-1826,2022-01-28,2022-01-31,CUST-213,Paul Newman,Consumer,East,Maharashtra,Office Supplies,Binders,Binder,950.97,6,0.13,170.19,First Class,January,2022
+ORD-1827,2024-07-19,2024-07-24,CUST-828,Tara Jackson,Corporate,Central,Maharashtra,Office Supplies,Art,Pen,1016.52,1,0.12,136.95,Second Class,July,2024
+ORD-1828,2022-09-14,2022-09-20,CUST-316,Charles Harvey,Corporate,East,Texas,Technology,Phones,Phone,558.22,2,0.16,137.09,Same Day,September,2022
+ORD-1829,2024-04-09,2024-04-16,CUST-489,Michael Valenzuela,Consumer,East,New York,Furniture,Chairs,Chair,1636.79,8,0.14,295.51,Same Day,April,2024
+ORD-1830,2023-11-19,2023-11-20,CUST-345,Brittany Williams,Corporate,West,Illinois,Furniture,Bookcases,Bookcase,234.63,2,0.11,48.28,First Class,November,2023
+ORD-1831,2022-03-08,2022-03-10,CUST-375,Stacie Hamilton,Consumer,East,Illinois,Furniture,Tables,Table,1202.28,5,0.06,108.62,Same Day,March,2022
+ORD-1832,2023-08-02,2023-08-06,CUST-612,Tamara Thomas,Consumer,Central,Florida,Furniture,Chairs,Chair,642.87,5,0.0,78.0,Standard Class,August,2023
+ORD-1833,2022-11-04,2022-11-05,CUST-701,Adam Moon,Corporate,South,Illinois,Furniture,Chairs,Chair,676.01,9,0.03,142.98,First Class,November,2022
+ORD-1834,2023-04-20,2023-04-22,CUST-926,Megan Marsh,Home Office,West,Maharashtra,Technology,Phones,Phone,320.04,8,0.02,56.07,Second Class,April,2023
+ORD-1835,2024-06-01,2024-06-02,CUST-829,Pamela Hill,Home Office,South,Texas,Office Supplies,Binders,Binder,906.01,3,0.1,110.59,Second Class,June,2024
+ORD-1836,2022-01-31,2022-02-02,CUST-884,David Ballard,Corporate,East,Florida,Office Supplies,Paper,Paper,1916.87,10,0.19,286.58,First Class,January,2022
+ORD-1837,2024-01-15,2024-01-18,CUST-191,Anthony Frye,Consumer,West,Maharashtra,Technology,Machines,Printer,356.04,5,0.05,37.75,Same Day,January,2024
+ORD-1838,2022-09-11,2022-09-16,CUST-599,Kathy Pacheco,Consumer,Central,New York,Technology,Accessories,Monitor,1957.4,8,0.2,152.85,Same Day,September,2022
+ORD-1839,2024-02-05,2024-02-06,CUST-798,Jessica Espinoza,Corporate,South,New York,Technology,Phones,Phone,892.84,9,0.25,214.65,First Class,February,2024
+ORD-1840,2022-11-13,2022-11-20,CUST-207,Stephanie Hernandez,Corporate,South,Texas,Office Supplies,Paper,Paper,1487.26,4,0.21,241.17,Same Day,November,2022
+ORD-1841,2024-08-17,2024-08-23,CUST-647,Ryan Davis,Corporate,East,California,Furniture,Tables,Table,788.68,8,0.2,94.47,Second Class,August,2024
+ORD-1842,2023-11-05,2023-11-06,CUST-424,Cheryl Larson,Corporate,South,Texas,Office Supplies,Paper,Paper,1836.57,7,0.23,165.1,Same Day,November,2023
+ORD-1843,2023-03-14,2023-03-17,CUST-681,Lynn Osborne,Consumer,South,California,Furniture,Bookcases,Bookcase,920.07,9,0.05,132.48,Standard Class,March,2023
+ORD-1844,2024-05-16,2024-05-19,CUST-358,Brandi Nelson,Home Office,West,California,Technology,Accessories,Monitor,442.57,4,0.26,106.45,Second Class,May,2024
+ORD-1845,2024-05-09,2024-05-14,CUST-319,Marc Khan,Home Office,Central,Texas,Furniture,Bookcases,Bookcase,822.04,5,0.26,115.32,First Class,May,2024
+ORD-1846,2024-05-08,2024-05-12,CUST-586,Kevin Johnson MD,Home Office,West,Maharashtra,Furniture,Furnishings,Sofa,697.2,5,0.05,83.56,Same Day,May,2024
+ORD-1847,2022-06-09,2022-06-15,CUST-783,Deborah Key,Home Office,West,New York,Technology,Accessories,Monitor,1649.57,9,0.23,279.48,Standard Class,June,2022
+ORD-1848,2024-04-12,2024-04-15,CUST-633,Patricia Vasquez,Home Office,East,Florida,Furniture,Tables,Table,1795.07,3,0.15,203.35,Second Class,April,2024
+ORD-1849,2023-01-20,2023-01-24,CUST-813,David Pena PhD,Home Office,West,Illinois,Office Supplies,Storage,Storage,1285.05,10,0.03,120.44,Same Day,January,2023
+ORD-1850,2022-01-30,2022-02-02,CUST-933,Anthony Freeman,Corporate,East,New York,Furniture,Bookcases,Bookcase,435.33,4,0.29,71.99,Standard Class,January,2022
+ORD-1851,2025-01-15,2025-01-19,CUST-635,Andrew Wells,Corporate,East,Texas,Office Supplies,Paper,Paper,1404.65,8,0.12,169.04,Same Day,January,2025
+ORD-1852,2023-08-07,2023-08-14,CUST-775,Brooke Barton,Home Office,South,Maharashtra,Technology,Machines,Printer,370.25,10,0.05,50.79,Standard Class,August,2023
+ORD-1853,2024-04-22,2024-04-23,CUST-608,Gina Bennett,Home Office,East,Maharashtra,Office Supplies,Paper,Paper,1990.82,2,0.03,106.08,Same Day,April,2024
+ORD-1854,2025-02-03,2025-02-07,CUST-217,Bobby Clark,Consumer,South,California,Office Supplies,Paper,Paper,1342.07,7,0.06,275.63,Standard Class,February,2025
+ORD-1855,2023-04-04,2023-04-09,CUST-390,Katie Graham,Corporate,Central,New York,Technology,Accessories,Monitor,1817.83,7,0.0,227.1,Same Day,April,2023
+ORD-1856,2024-02-06,2024-02-13,CUST-936,Mark Brown,Home Office,Central,New York,Office Supplies,Art,Pen,28.23,7,0.01,1.56,Second Class,February,2024
+ORD-1857,2022-04-16,2022-04-23,CUST-691,Edwin Davis,Corporate,West,Maharashtra,Office Supplies,Storage,Storage,498.83,7,0.06,89.23,Same Day,April,2022
+ORD-1858,2022-07-23,2022-07-29,CUST-920,Matthew Fletcher,Consumer,East,Maharashtra,Office Supplies,Art,Pen,818.18,6,0.16,112.48,Same Day,July,2022
+ORD-1859,2022-07-11,2022-07-12,CUST-547,Trevor Delgado,Consumer,West,California,Office Supplies,Binders,Binder,1677.93,3,0.28,152.28,First Class,July,2022
+ORD-1860,2024-01-04,2024-01-06,CUST-345,Caroline Harris,Home Office,West,New York,Office Supplies,Storage,Storage,70.07,3,0.3,12.39,Second Class,January,2024
+ORD-1861,2023-07-18,2023-07-19,CUST-247,Erika Thomas,Home Office,East,Maharashtra,Office Supplies,Art,Pen,1458.1,7,0.23,265.16,First Class,July,2023
+ORD-1862,2023-01-05,2023-01-06,CUST-179,Alexandra Medina,Corporate,Central,Texas,Furniture,Furnishings,Sofa,1855.85,2,0.03,197.63,Same Day,January,2023
+ORD-1863,2022-06-06,2022-06-08,CUST-803,Kristin Frey,Corporate,South,New York,Furniture,Furnishings,Sofa,1594.97,7,0.02,385.73,Same Day,June,2022
+ORD-1864,2022-03-06,2022-03-07,CUST-451,David Clark,Corporate,South,Illinois,Furniture,Tables,Table,611.53,3,0.2,107.78,First Class,March,2022
+ORD-1865,2024-11-26,2024-12-01,CUST-879,Rodney Nguyen,Consumer,West,New York,Furniture,Bookcases,Bookcase,1854.63,4,0.18,291.53,First Class,November,2024
+ORD-1866,2022-09-17,2022-09-20,CUST-380,Amanda Holloway,Corporate,West,California,Furniture,Chairs,Chair,668.53,4,0.03,125.9,Standard Class,September,2022
+ORD-1867,2023-01-31,2023-02-03,CUST-277,Kathleen Wright,Consumer,Central,Florida,Office Supplies,Binders,Binder,944.75,8,0.13,226.05,First Class,January,2023
+ORD-1868,2024-07-02,2024-07-06,CUST-710,Kara Carpenter,Home Office,Central,New York,Office Supplies,Binders,Binder,347.99,4,0.29,51.35,First Class,July,2024
+ORD-1869,2022-05-12,2022-05-16,CUST-271,Darren Parker,Consumer,Central,Illinois,Office Supplies,Storage,Storage,870.04,10,0.11,199.74,Same Day,May,2022
+ORD-1870,2023-01-16,2023-01-19,CUST-351,Alexandra Warren,Consumer,West,Maharashtra,Technology,Machines,Printer,808.65,2,0.05,92.62,Standard Class,January,2023
+ORD-1871,2023-11-05,2023-11-07,CUST-576,John Sullivan,Home Office,Central,Texas,Technology,Phones,Phone,1563.44,2,0.0,293.39,First Class,November,2023
+ORD-1872,2022-06-03,2022-06-08,CUST-761,Dean Ramirez,Corporate,South,New York,Technology,Machines,Printer,1211.57,9,0.07,196.51,Standard Class,June,2022
+ORD-1873,2024-05-12,2024-05-13,CUST-227,Kimberly Clark,Corporate,West,Illinois,Furniture,Tables,Table,118.33,8,0.15,29.35,Standard Class,May,2024
+ORD-1874,2025-03-25,2025-03-26,CUST-572,Amber Brown,Corporate,West,Florida,Office Supplies,Storage,Storage,488.12,1,0.09,87.24,First Class,March,2025
+ORD-1875,2024-04-30,2024-05-06,CUST-408,Cassandra Harris,Corporate,Central,New York,Office Supplies,Paper,Paper,688.03,1,0.02,47.49,Same Day,April,2024
+ORD-1876,2024-07-19,2024-07-23,CUST-969,Autumn Mcintosh,Home Office,East,New York,Furniture,Bookcases,Bookcase,997.76,1,0.12,188.87,First Class,July,2024
+ORD-1877,2024-06-11,2024-06-13,CUST-274,Michael Key,Consumer,West,Maharashtra,Furniture,Tables,Table,114.71,1,0.04,28.53,Standard Class,June,2024
+ORD-1878,2022-08-15,2022-08-16,CUST-411,Casey Johnson,Consumer,Central,New York,Office Supplies,Paper,Paper,1869.54,1,0.08,386.97,Same Day,August,2022
+ORD-1879,2022-10-31,2022-11-07,CUST-698,Bobby Williams,Corporate,South,Maharashtra,Technology,Phones,Phone,1851.22,10,0.14,139.32,First Class,October,2022
+ORD-1880,2024-09-15,2024-09-17,CUST-194,Derrick Sanchez,Corporate,Central,Maharashtra,Office Supplies,Art,Pen,1164.21,8,0.29,133.16,First Class,September,2024
+ORD-1881,2024-10-09,2024-10-10,CUST-317,Amber Erickson,Consumer,West,Florida,Technology,Phones,Phone,1325.77,4,0.21,86.21,Same Day,October,2024
+ORD-1882,2024-11-18,2024-11-25,CUST-420,Kyle Wilkinson,Corporate,South,Maharashtra,Furniture,Furnishings,Sofa,226.98,4,0.24,45.92,Second Class,November,2024
+ORD-1883,2024-07-15,2024-07-22,CUST-735,Deborah Pope,Home Office,West,Florida,Office Supplies,Paper,Paper,1829.97,4,0.28,232.62,Second Class,July,2024
+ORD-1884,2022-07-29,2022-07-31,CUST-572,Crystal Perry,Consumer,East,Texas,Furniture,Bookcases,Bookcase,857.73,5,0.29,141.91,First Class,July,2022
+ORD-1885,2023-06-28,2023-06-29,CUST-663,Sharon Armstrong,Consumer,Central,Florida,Technology,Phones,Phone,548.18,8,0.2,77.03,Second Class,June,2023
+ORD-1886,2024-01-28,2024-01-29,CUST-150,Nicholas Hart,Home Office,South,Maharashtra,Furniture,Furnishings,Sofa,1014.34,9,0.1,140.25,Same Day,January,2024
+ORD-1887,2024-10-07,2024-10-12,CUST-543,Larry Shepherd,Consumer,East,Maharashtra,Furniture,Bookcases,Bookcase,395.11,3,0.18,61.6,Second Class,October,2024
+ORD-1888,2024-12-25,2024-12-26,CUST-382,Jennifer Chang,Consumer,South,Florida,Furniture,Tables,Table,248.07,1,0.17,24.25,Same Day,December,2024
+ORD-1889,2023-02-21,2023-02-24,CUST-752,Jennifer Simmons,Corporate,Central,Maharashtra,Furniture,Tables,Table,1473.17,5,0.15,124.05,First Class,February,2023
+ORD-1890,2023-05-04,2023-05-06,CUST-422,Michael Sweeney,Home Office,East,Texas,Furniture,Tables,Table,1016.42,10,0.14,112.89,Second Class,May,2023
+ORD-1891,2022-02-12,2022-02-14,CUST-370,Mrs. Molly Williams,Consumer,West,Maharashtra,Technology,Accessories,Monitor,300.83,1,0.2,40.79,First Class,February,2022
+ORD-1892,2024-08-25,2024-08-26,CUST-146,Hannah Martin,Consumer,Central,Texas,Office Supplies,Binders,Binder,1939.69,10,0.0,435.74,Second Class,August,2024
+ORD-1893,2025-01-22,2025-01-25,CUST-779,Jennifer Williams,Corporate,Central,New York,Furniture,Chairs,Chair,217.99,6,0.14,42.94,Same Day,January,2025
+ORD-1894,2024-09-18,2024-09-19,CUST-376,Timothy Greene,Home Office,East,Texas,Furniture,Bookcases,Bookcase,616.25,6,0.27,126.27,Same Day,September,2024
+ORD-1895,2024-06-01,2024-06-04,CUST-311,Richard Watson,Home Office,East,Texas,Furniture,Tables,Table,727.24,1,0.07,144.14,Same Day,June,2024
+ORD-1896,2024-12-15,2024-12-17,CUST-371,Kristina Guerrero,Home Office,Central,New York,Office Supplies,Paper,Paper,1931.6,9,0.27,270.14,Same Day,December,2024
+ORD-1897,2024-12-01,2024-12-07,CUST-451,Austin Santiago,Home Office,East,Florida,Office Supplies,Storage,Storage,1891.63,5,0.09,110.13,Same Day,December,2024
+ORD-1898,2024-08-13,2024-08-19,CUST-253,Nicole Pope,Home Office,Central,Illinois,Office Supplies,Binders,Binder,591.05,1,0.15,110.59,Second Class,August,2024
+ORD-1899,2023-08-03,2023-08-10,CUST-707,Jason Hopkins,Consumer,East,Florida,Technology,Accessories,Monitor,590.75,5,0.0,34.38,Standard Class,August,2023
+ORD-1900,2023-08-04,2023-08-11,CUST-979,Kelly Jimenez,Home Office,West,California,Furniture,Furnishings,Sofa,717.47,1,0.01,55.64,Standard Class,August,2023
+ORD-1901,2023-12-28,2023-12-30,CUST-931,Andrea Young,Home Office,South,Florida,Furniture,Tables,Table,875.46,2,0.09,49.4,Same Day,December,2023
+ORD-1902,2023-10-23,2023-10-30,CUST-692,Jacob Adkins,Consumer,West,New York,Furniture,Bookcases,Bookcase,1841.98,10,0.09,299.84,Second Class,October,2023
+ORD-1903,2024-08-02,2024-08-07,CUST-287,Bryan Prince,Corporate,South,California,Technology,Phones,Phone,616.1,2,0.09,145.04,Second Class,August,2024
+ORD-1904,2024-08-17,2024-08-20,CUST-537,Phillip Ramirez,Corporate,South,Florida,Office Supplies,Storage,Storage,1394.38,9,0.28,268.45,Same Day,August,2024
+ORD-1905,2023-09-12,2023-09-19,CUST-348,Jacqueline Carroll,Home Office,Central,Texas,Furniture,Chairs,Chair,1915.83,7,0.03,149.66,Standard Class,September,2023
+ORD-1906,2024-11-26,2024-11-30,CUST-959,Terry Mitchell,Consumer,East,California,Furniture,Furnishings,Sofa,269.35,1,0.14,54.57,Standard Class,November,2024
+ORD-1907,2023-11-10,2023-11-17,CUST-162,Jorge Ayala,Consumer,East,Maharashtra,Office Supplies,Paper,Paper,680.3,2,0.25,110.95,Second Class,November,2023
+ORD-1908,2022-11-13,2022-11-16,CUST-743,Zachary Tate,Corporate,East,Florida,Office Supplies,Art,Pen,1132.86,8,0.04,259.44,Second Class,November,2022
+ORD-1909,2023-05-22,2023-05-24,CUST-206,Paul Lawrence,Corporate,East,Illinois,Furniture,Chairs,Chair,20.07,10,0.26,3.09,Same Day,May,2023
+ORD-1910,2023-04-27,2023-05-04,CUST-968,Glenn Holmes,Home Office,Central,Illinois,Technology,Machines,Laptop,1853.57,5,0.12,456.98,Same Day,April,2023
+ORD-1911,2023-05-08,2023-05-10,CUST-623,Margaret Conway,Home Office,West,Florida,Office Supplies,Paper,Paper,876.06,1,0.06,187.22,Same Day,May,2023
+ORD-1912,2024-03-12,2024-03-16,CUST-814,Richard Gordon,Consumer,South,Florida,Technology,Machines,Printer,1341.72,10,0.15,246.26,Same Day,March,2024
+ORD-1913,2023-09-13,2023-09-14,CUST-760,John Frank,Home Office,South,California,Furniture,Chairs,Chair,581.18,2,0.17,30.34,Standard Class,September,2023
+ORD-1914,2024-01-03,2024-01-08,CUST-976,Ross Romero,Home Office,West,New York,Furniture,Furnishings,Sofa,1767.2,8,0.08,435.35,Same Day,January,2024
+ORD-1915,2023-11-26,2023-11-30,CUST-832,Samantha Adams,Consumer,Central,Maharashtra,Office Supplies,Paper,Paper,365.5,3,0.11,70.85,Standard Class,November,2023
+ORD-1916,2023-01-05,2023-01-10,CUST-825,Terry Hill,Home Office,Central,Texas,Technology,Machines,Laptop,1834.0,8,0.11,264.74,Standard Class,January,2023
+ORD-1917,2022-11-22,2022-11-24,CUST-198,Mr. Paul Green,Home Office,East,Florida,Office Supplies,Binders,Binder,1177.3,7,0.02,65.82,Same Day,November,2022
+ORD-1918,2024-02-26,2024-03-04,CUST-530,Gabriel Davis,Consumer,East,Illinois,Technology,Phones,Phone,1963.03,4,0.03,443.94,Standard Class,February,2024
+ORD-1919,2022-03-02,2022-03-04,CUST-428,Andrew Thomas,Consumer,South,Florida,Furniture,Chairs,Chair,1696.67,2,0.13,211.85,Second Class,March,2022
+ORD-1920,2023-02-17,2023-02-23,CUST-265,James Anderson,Corporate,West,California,Office Supplies,Art,Pen,407.52,8,0.13,43.69,First Class,February,2023
+ORD-1921,2024-04-15,2024-04-20,CUST-659,Bradley Morrow,Consumer,Central,Texas,Office Supplies,Paper,Paper,423.01,3,0.27,51.57,Same Day,April,2024
+ORD-1922,2025-02-18,2025-02-25,CUST-241,Robert Garcia,Consumer,South,Florida,Furniture,Tables,Table,1149.33,8,0.15,139.41,Same Day,February,2025
+ORD-1923,2023-04-18,2023-04-19,CUST-715,Jeffrey Sharp,Home Office,Central,California,Furniture,Chairs,Chair,271.84,9,0.09,20.0,Second Class,April,2023
+ORD-1924,2023-08-13,2023-08-14,CUST-647,Don Miller,Home Office,West,Illinois,Technology,Machines,Printer,793.04,6,0.02,177.87,Standard Class,August,2023
+ORD-1925,2023-06-23,2023-06-29,CUST-130,Tiffany Garcia,Consumer,Central,Florida,Technology,Machines,Laptop,1100.96,2,0.17,261.35,Standard Class,June,2023
+ORD-1926,2023-11-07,2023-11-14,CUST-779,Wendy Lowe,Consumer,West,Florida,Furniture,Bookcases,Bookcase,1778.3,1,0.04,283.49,First Class,November,2023
+ORD-1927,2022-06-15,2022-06-20,CUST-590,Melissa Lowery,Consumer,Central,Maharashtra,Office Supplies,Paper,Paper,704.77,2,0.28,119.55,First Class,June,2022
+ORD-1928,2023-09-14,2023-09-21,CUST-970,Amanda Perry,Consumer,East,California,Furniture,Chairs,Chair,1003.26,4,0.2,136.75,First Class,September,2023
+ORD-1929,2024-02-12,2024-02-18,CUST-228,Richard Alvarado,Corporate,South,Illinois,Furniture,Furnishings,Sofa,1370.24,1,0.17,82.8,Second Class,February,2024
+ORD-1930,2023-02-01,2023-02-04,CUST-547,Edward Decker,Consumer,West,Texas,Furniture,Furnishings,Sofa,253.63,10,0.29,31.33,First Class,February,2023
+ORD-1931,2022-01-31,2022-02-07,CUST-837,Anthony Skinner,Consumer,East,California,Office Supplies,Paper,Paper,469.71,9,0.17,116.58,First Class,January,2022
+ORD-1932,2023-05-16,2023-05-19,CUST-232,Jacqueline Barrera,Home Office,South,Florida,Furniture,Furnishings,Sofa,377.58,1,0.09,64.37,First Class,May,2023
+ORD-1933,2024-01-02,2024-01-09,CUST-325,Deborah Mccall,Corporate,Central,New York,Office Supplies,Paper,Paper,171.23,9,0.06,32.71,Standard Class,January,2024
+ORD-1934,2022-08-02,2022-08-03,CUST-454,Emily Hamilton,Corporate,South,New York,Office Supplies,Art,Pen,1063.15,5,0.1,168.28,First Class,August,2022
+ORD-1935,2023-03-08,2023-03-09,CUST-481,Megan Wells,Home Office,West,California,Furniture,Tables,Table,1686.02,9,0.07,334.48,Second Class,March,2023
+ORD-1936,2022-03-11,2022-03-14,CUST-384,Benjamin Brooks,Home Office,South,New York,Office Supplies,Storage,Storage,1306.82,8,0.29,70.91,First Class,March,2022
+ORD-1937,2024-02-27,2024-03-02,CUST-145,Katherine Mcfarland,Consumer,West,Florida,Furniture,Bookcases,Bookcase,1712.06,7,0.15,381.03,Second Class,February,2024
+ORD-1938,2022-02-23,2022-02-28,CUST-872,Steven Wilson,Corporate,Central,Illinois,Office Supplies,Storage,Storage,1074.33,5,0.01,217.66,Second Class,February,2022
+ORD-1939,2022-04-27,2022-05-04,CUST-211,Shane Rice,Home Office,South,Maharashtra,Furniture,Bookcases,Bookcase,1457.06,10,0.13,197.45,Standard Class,April,2022
+ORD-1940,2024-02-20,2024-02-24,CUST-863,Tiffany Jones,Consumer,West,California,Office Supplies,Storage,Storage,859.19,10,0.23,87.65,Standard Class,February,2024
+ORD-1941,2025-03-15,2025-03-19,CUST-139,Amanda Murray DDS,Home Office,Central,New York,Office Supplies,Binders,Binder,189.36,4,0.23,20.67,Standard Class,March,2025
+ORD-1942,2023-10-20,2023-10-27,CUST-370,Michael Bell,Consumer,South,Florida,Office Supplies,Binders,Binder,1569.2,10,0.0,174.78,First Class,October,2023
+ORD-1943,2023-03-23,2023-03-27,CUST-159,Bryan Jones,Home Office,East,New York,Technology,Machines,Laptop,943.55,6,0.14,206.51,Standard Class,March,2023
+ORD-1944,2023-04-11,2023-04-17,CUST-278,Mr. Eric Vaughn,Consumer,East,Texas,Furniture,Furnishings,Sofa,376.01,5,0.08,56.02,First Class,April,2023
+ORD-1945,2022-03-27,2022-04-01,CUST-834,Kaitlin Chavez,Consumer,East,Maharashtra,Office Supplies,Paper,Paper,384.83,9,0.26,63.87,Standard Class,March,2022
+ORD-1946,2023-04-26,2023-04-29,CUST-211,Jennifer Mosley,Consumer,South,California,Technology,Machines,Laptop,1363.21,6,0.16,80.36,First Class,April,2023
+ORD-1947,2022-05-27,2022-06-02,CUST-536,Jill Lee,Corporate,West,California,Furniture,Tables,Table,665.06,6,0.25,123.84,Standard Class,May,2022
+ORD-1948,2023-08-26,2023-08-31,CUST-131,Jeffrey Walker,Consumer,Central,California,Office Supplies,Binders,Binder,683.27,7,0.27,85.37,Standard Class,August,2023
+ORD-1949,2024-11-06,2024-11-13,CUST-695,Frank Keller,Home Office,Central,Texas,Furniture,Chairs,Chair,230.34,4,0.24,35.05,Same Day,November,2024
+ORD-1950,2022-06-10,2022-06-11,CUST-329,Bonnie Clark,Home Office,South,Illinois,Office Supplies,Paper,Paper,1320.98,3,0.11,329.67,First Class,June,2022
+ORD-1951,2023-02-04,2023-02-11,CUST-689,Stephen Pope,Corporate,West,New York,Office Supplies,Paper,Paper,1222.06,9,0.16,138.57,Second Class,February,2023
+ORD-1952,2024-04-19,2024-04-22,CUST-181,Thomas Martin,Corporate,East,New York,Technology,Phones,Phone,922.53,2,0.21,128.23,Same Day,April,2024
+ORD-1953,2022-09-14,2022-09-19,CUST-350,Paula Ali,Corporate,West,Illinois,Office Supplies,Art,Pen,908.96,7,0.07,195.94,Standard Class,September,2022
+ORD-1954,2022-10-31,2022-11-05,CUST-606,Julie Nguyen,Home Office,West,Texas,Technology,Machines,Printer,641.41,2,0.12,96.86,Same Day,October,2022
+ORD-1955,2024-08-20,2024-08-26,CUST-203,Jasmine Johnson,Consumer,East,Florida,Furniture,Tables,Table,259.16,5,0.23,49.83,First Class,August,2024
+ORD-1956,2024-03-05,2024-03-09,CUST-462,William Martinez,Consumer,South,Maharashtra,Office Supplies,Art,Pen,1980.07,3,0.15,308.62,Second Class,March,2024
+ORD-1957,2022-04-03,2022-04-04,CUST-856,Amber Gonzales,Corporate,South,Florida,Office Supplies,Binders,Binder,255.68,6,0.18,44.32,Same Day,April,2022
+ORD-1958,2024-11-09,2024-11-10,CUST-255,Susan Ayala,Consumer,Central,Maharashtra,Office Supplies,Storage,Storage,592.8,8,0.21,116.6,Same Day,November,2024
+ORD-1959,2022-07-18,2022-07-20,CUST-404,Tom Reyes,Corporate,Central,California,Technology,Machines,Printer,888.4,9,0.22,94.05,Same Day,July,2022
+ORD-1960,2023-03-08,2023-03-12,CUST-631,George Cox,Corporate,Central,California,Technology,Machines,Printer,780.45,3,0.29,45.57,Standard Class,March,2023
+ORD-1961,2022-12-13,2022-12-16,CUST-365,Samantha Ward,Home Office,East,Texas,Technology,Phones,Phone,254.73,5,0.15,24.13,Standard Class,December,2022
+ORD-1962,2022-03-23,2022-03-28,CUST-650,Lee Williams,Consumer,East,Florida,Furniture,Chairs,Chair,429.55,9,0.23,23.83,First Class,March,2022
+ORD-1963,2022-09-16,2022-09-23,CUST-564,Kimberly Harrison,Corporate,East,Maharashtra,Technology,Phones,Phone,578.04,10,0.13,80.33,First Class,September,2022
+ORD-1964,2022-08-27,2022-08-30,CUST-922,Emily Vasquez,Consumer,West,Maharashtra,Technology,Accessories,Monitor,996.65,2,0.26,247.78,First Class,August,2022
+ORD-1965,2022-06-01,2022-06-07,CUST-804,Donald Walker,Corporate,East,Florida,Technology,Phones,Phone,1023.98,5,0.14,201.83,First Class,June,2022
+ORD-1966,2022-03-14,2022-03-20,CUST-742,Bobby Orr,Consumer,West,Texas,Office Supplies,Binders,Binder,396.99,9,0.2,89.53,Same Day,March,2022
+ORD-1967,2024-10-14,2024-10-17,CUST-234,Robert Odom,Consumer,East,Illinois,Furniture,Tables,Table,545.27,3,0.15,47.67,Second Class,October,2024
+ORD-1968,2022-03-21,2022-03-25,CUST-804,Jeffrey Chapman,Corporate,South,Maharashtra,Furniture,Furnishings,Sofa,153.18,9,0.18,29.41,Second Class,March,2022
+ORD-1969,2023-08-22,2023-08-28,CUST-596,Julie Jackson,Corporate,South,Illinois,Office Supplies,Binders,Binder,978.78,3,0.26,213.51,Standard Class,August,2023
+ORD-1970,2023-08-12,2023-08-16,CUST-557,Jason Harris,Corporate,West,Maharashtra,Office Supplies,Storage,Storage,604.93,4,0.03,136.82,Same Day,August,2023
+ORD-1971,2024-03-26,2024-04-01,CUST-231,Mitchell Anderson,Corporate,South,Illinois,Furniture,Tables,Table,940.18,6,0.2,112.37,Same Day,March,2024
+ORD-1972,2024-04-17,2024-04-18,CUST-675,Tasha Wagner,Corporate,Central,Maharashtra,Office Supplies,Art,Pen,77.35,5,0.15,17.63,Standard Class,April,2024
+ORD-1973,2023-07-04,2023-07-08,CUST-845,Roberta Lambert,Consumer,Central,Maharashtra,Technology,Accessories,Monitor,1621.88,7,0.12,377.04,First Class,July,2023
+ORD-1974,2022-08-14,2022-08-19,CUST-725,William Davis,Corporate,West,Illinois,Technology,Accessories,Monitor,831.43,10,0.26,130.7,First Class,August,2022
+ORD-1975,2023-12-24,2023-12-31,CUST-884,Brandon Cox,Home Office,East,Maharashtra,Office Supplies,Paper,Paper,1608.78,2,0.23,187.68,First Class,December,2023
+ORD-1976,2024-03-21,2024-03-28,CUST-835,Sean Evans,Consumer,Central,Texas,Office Supplies,Art,Pen,736.95,4,0.3,160.38,Standard Class,March,2024
+ORD-1977,2022-02-11,2022-02-18,CUST-639,Jamie Rodriguez,Consumer,South,Florida,Technology,Accessories,Monitor,446.92,4,0.28,25.57,First Class,February,2022
+ORD-1978,2022-03-11,2022-03-14,CUST-867,Ryan Wilson,Consumer,South,Maharashtra,Furniture,Bookcases,Bookcase,616.9,4,0.19,115.74,Same Day,March,2022
+ORD-1979,2024-04-30,2024-05-01,CUST-115,Scott Rowe,Home Office,West,California,Furniture,Bookcases,Bookcase,1726.73,2,0.02,335.72,Same Day,April,2024
+ORD-1980,2023-07-16,2023-07-20,CUST-307,Ashley Mendoza,Consumer,Central,Maharashtra,Furniture,Bookcases,Bookcase,1573.85,7,0.15,86.07,Same Day,July,2023
+ORD-1981,2024-09-16,2024-09-19,CUST-819,John Flores,Home Office,West,Florida,Technology,Machines,Printer,870.48,4,0.29,141.19,First Class,September,2024
+ORD-1982,2025-03-29,2025-03-30,CUST-506,Ashley Serrano,Consumer,South,New York,Technology,Accessories,Monitor,1903.89,9,0.21,267.41,Same Day,March,2025
+ORD-1983,2022-06-21,2022-06-22,CUST-674,Eric Austin,Consumer,West,Florida,Office Supplies,Paper,Paper,1292.78,6,0.04,227.51,Second Class,June,2022
+ORD-1984,2023-04-22,2023-04-23,CUST-885,Kristy Maldonado,Corporate,Central,Florida,Furniture,Tables,Table,818.33,8,0.16,178.34,Standard Class,April,2023
+ORD-1985,2024-04-12,2024-04-19,CUST-105,Samantha Long,Corporate,West,Illinois,Office Supplies,Binders,Binder,1671.96,1,0.1,272.63,Same Day,April,2024
+ORD-1986,2024-11-19,2024-11-24,CUST-979,Brandon Lee,Home Office,East,California,Office Supplies,Storage,Storage,639.77,4,0.1,122.69,Same Day,November,2024
+ORD-1987,2022-12-07,2022-12-09,CUST-548,Dan Martin,Consumer,East,Florida,Office Supplies,Paper,Paper,763.86,1,0.05,152.49,Same Day,December,2022
+ORD-1988,2022-08-29,2022-09-02,CUST-401,Alexis Mcgee,Home Office,Central,Illinois,Furniture,Furnishings,Sofa,296.93,9,0.13,15.4,Standard Class,August,2022
+ORD-1989,2023-02-23,2023-03-02,CUST-728,Rebecca Bell,Home Office,Central,Illinois,Office Supplies,Binders,Binder,1136.34,3,0.04,175.74,Standard Class,February,2023
+ORD-1990,2022-10-05,2022-10-07,CUST-636,John Dodson,Home Office,South,California,Technology,Accessories,Monitor,437.02,6,0.28,84.79,Standard Class,October,2022
+ORD-1991,2023-01-20,2023-01-22,CUST-810,Adam Rollins,Consumer,South,New York,Technology,Phones,Phone,317.69,2,0.3,16.24,First Class,January,2023
+ORD-1992,2023-04-08,2023-04-11,CUST-743,Samuel Jackson,Consumer,West,New York,Furniture,Furnishings,Sofa,1197.02,2,0.11,193.72,Standard Class,April,2023
+ORD-1993,2023-02-19,2023-02-20,CUST-706,Abigail Stout,Consumer,East,Maharashtra,Technology,Machines,Printer,747.2,7,0.28,121.21,Second Class,February,2023
+ORD-1994,2024-02-24,2024-02-27,CUST-689,Jean Jacobson,Home Office,Central,Maharashtra,Technology,Phones,Phone,540.62,2,0.04,83.51,Same Day,February,2024
+ORD-1995,2022-10-28,2022-10-30,CUST-268,Jessica Harris,Corporate,East,New York,Furniture,Tables,Table,25.29,4,0.3,1.73,First Class,October,2022
+ORD-1996,2023-09-12,2023-09-17,CUST-878,Adam Cole,Consumer,West,Illinois,Furniture,Tables,Table,1033.18,8,0.13,149.13,Same Day,September,2023
+ORD-1997,2024-12-22,2024-12-23,CUST-719,Tammy Wood,Consumer,West,Maharashtra,Technology,Accessories,Monitor,1418.36,6,0.09,218.99,Standard Class,December,2024
+ORD-1998,2023-05-29,2023-06-04,CUST-223,Jamie Jones,Home Office,South,Maharashtra,Office Supplies,Art,Pen,1682.95,9,0.13,318.11,Standard Class,May,2023
+ORD-1999,2024-05-18,2024-05-20,CUST-731,Kimberly Martinez,Home Office,West,Florida,Furniture,Chairs,Chair,1734.95,8,0.23,206.8,Standard Class,May,2024
+ORD-2000,2023-09-28,2023-10-01,CUST-196,Justin Butler,Corporate,Central,Illinois,Furniture,Chairs,Chair,407.76,6,0.16,20.85,First Class,September,2023
